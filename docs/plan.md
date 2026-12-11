@@ -16,3 +16,14 @@ Phases
 6. Upkeep: refresh the catalogue from a new ERP export, rebuild, release.
 
 Effort: see `estimate.md` (an estimate, not a quote).
+
+## Owner's direction, 11 December 2026 evening (plan not yet rewritten - continue Sunday 13 December)
+
+- Build a NEW app named "DermaRite Medical", even without the old app's code or store access, and try to remove the
+  old app or compete with it in parallel. This replaces "release as an update to the existing listing" as the main
+  path. Removing the old listing still depends on whoever holds the old store accounts (see `store-strategy.md`).
+- Stay with the language and style of the new site and the catalogs; the app makes the existing content accessible
+  rather than inventing new content. Understand the old app's purpose and improve on it per the CEO's request.
+- Content sources: 2026 catalog and the Publitas ebooks (see `catalog-2026.md`), the site, and the active item list.
+- People: the data specialist at DermaRite and DermaRite's marketing manager (Penina) for images and content.
+- Still to do: rewrite the phases above for this direction and write the recommendation.

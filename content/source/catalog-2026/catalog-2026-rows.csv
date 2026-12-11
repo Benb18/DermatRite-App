@@ -1,0 +1,163 @@
+Page,Product,Reorder,Size,Packaging
+6,PrevaDRM Vitamin Repair,00101,4 OZ,24/Case
+7,SafeWash,00245,7.4 OZ,12/Case
+8,DermaKlenz PLUS,00257,8 OZ,6/Case
+9,StingFree,00236,2 OZ Spray,12/Case
+9,StingFree,00237,Pads,50/Box 500/Case
+9,StingFree,11238,1mL Wand,25 Wands/Box
+9,StingFree,11239,3mL Wand,25 Wands/Box
+9,DermaPrep,81050,Pads,50/Box 1000/Case
+10,Wound Gel,11245,1 OZ Tube,72/Case
+11,DermaSyn/Ag,00510,1.5 OZ,12/Case
+12,AquaDerm,00322E,2"x2",10/Box
+12,AquaDerm,00324E,4"x4",10/Box
+13,DermaGauze,00240E,2"x2",15/Box
+13,DermaGauze,00250E,4"x4",15/Box
+14,ComfiTel,56230,2"x3",10/Box
+14,ComfiTel,56340,3"x4",10/Box
+14,ComfiTel,56470,4"x7",10/Box
+15,SilverDerm 7,00550E,4"x4",10/Box
+16,Petrolatum Gauze Dressing,23390,3"x9",50/Box
+16,Petrolatum Gauze Dressing,23318,3"x18",12/Box
+16,Petrolatum Gauze Dressing,23636,6"x36",12/Box
+17,Xeroform Gauze Dressing,24180,1"x8",50/Box
+17,Xeroform Gauze Dressing,24220,2"x2",25/Box
+17,Xeroform Gauze Dressing,24440,4"x4",25/Box
+17,Xeroform Gauze Dressing,24590,5"x9",50/Box
+18,Oil Emulsion Dressing,22330,3"x3",50/Box
+18,Oil Emulsion Dressing,22380,3"x8",24/Box
+18,Oil Emulsion Dressing,22316,3"x16",36/Box
+18,Oil Emulsion Dressing,22590,5"x9",12/Box
+19,DermaView Roll,15411,4"x11yds.,1 Roll/Box
+19,DermaView,00251E,4"x5",50/Box
+20,DermaView II,00252E,2.37"x2.75",100/Box
+20,DermaView II,00253E,4"x4.5",50/Box
+20,DermaView II,00254E,6"x8.375",10/Box
+20,DermaView II,16812,8"x12",10/Box
+21,DermaView II Island,16220,2"x2.75",50/Box
+21,DermaView II Island,16340,3.5"x4",25/Box
+21,DermaView II Island,16660,6"x6",25/Box
+22,DermaDress,00276E,4"x4",10/Box
+22,DermaDress,12410,4"x10",10/Box
+22,DermaDress,00277E,6"x6",10/Box
+22,DermaDress,00278E,6"x8",10/Box
+23,Sterile Bordered Gauze,11450,4"x5",25/Box
+23,Sterile Bordered Gauze,11480,4"x8",25/Box
+23,Sterile Bordered Gauze,11410,4"x10",25/Box
+23,Sterile Bordered Gauze,11414,4"x14",25/Box
+23,Sterile Bordered Gauze,00263E,6"x6",25/Box
+23,Sterile Bordered Gauze,00261E,2"x2",50/Box
+23,Sterile Bordered Gauze,11230,2"x3.75",50/Box
+23,Sterile Bordered Gauze,11364,3.6"x4",50/Box
+23,Sterile Bordered Gauze,00262E,4"x4",25/Box
+24,ComfortGauze Border,42262,4"x4",25/Box
+24,ComfortGauze Border,42263,6"x6",25/Box
+25,Bordered Gauze,00255,4"x4",100/Bag
+25,Bordered Gauze,00256,6"x6",100/Bag
+26,DermaFilm,00279E,Sacral 6"x7",5/Box
+26,DermaFilm,00219E,X-Thin Clear with Grid 4"x4",10/Box
+26,DermaFilm,00312E,X-Thin Clear with Grid 6"x6",5/Box
+26,DermaFilm,00239E,High Density HD 4"x4",5/Box
+26,DermaFilm,00229E,Thin with Border 2"x2",20/Box
+26,DermaFilm,00259E,Thin with Border 4"x4",10/Box
+26,DermaFilm,00306E,Thin with Border 6"x6",5/Box
+28,DermaHoney Soft,11105,.5 OZ Tube,14/Case
+28,DermaHoney Soft,11107,1.75 OZ Tube,12/Case
+29,DermaHoney Border,33304,4"x4",10/Box
+30,DermaHoney Tulle,22204,4"x4",10/Box
+31,L-Mesitran Honey Soft,20301US,.5 OZ Tube,14/Case
+31,L-Mesitran Honey Soft,20501US,1.75 OZ Tube,12/Case
+32,DermaCol 100 Gel,003311,1 OZ Tube,6/Case
+33,DermaCol 100,00300E,1 Gram,10/Box
+34,DermaCol 100 Sheet,003321,2"x2",10/Box
+34,DermaCol 100 Sheet,003341,4"x4",10/Box
+34,DermaCol 100 Sheet,003371,7"x7",10/Box
+35,DermaCol,00302E,2"x2",10/Box
+35,DermaCol,00303E,4"x4",10/Box
+36,DermaCol/Ag,00502E,2"x2",10/Box
+36,DermaCol/Ag,00503E,4"x4",10/Box
+37,DermaGinate,00260E,2"x2",10/Box
+37,DermaGinate,00270E,4.25"x4.25",10/Box
+37,DermaGinate,00272E,4"x8",5/Box
+37,DermaGinate,00275E,12" Rope,5/Box
+37,DermaGinate,00274E,12" Fluffy Rope,5/Box
+38,DermaGinate/Ag,00520E,2"x2",10/Box
+38,DermaGinate/Ag,00525E,4"x5",10/Box
+38,DermaGinate/Ag,00535E,4"x8",5/Box
+38,DermaGinate/Ag,00530E,12" Rope,5/Box
+39,AquaRite Extra CMC,40220,2"x2",10/Box
+39,AquaRite Extra CMC,40450,4"x5",10/Box
+40,HydraLock SA,60330,3"x3",10/Box
+40,HydraLock SA,60440,4"x4",10/Box
+40,HydraLock SA,60610,6"x10",10/Box
+40,HydraLock SA,60770,7.87"x7.87",10/Box
+41,HydraLock SA Border,63440,4"x4",10/Box
+41,HydraLock SA Border,63550,5"x5",10/Box
+41,HydraLock SA Border,63770,7"x7",10/Box
+42,ComfortFoam,44220,2"x2",10/Box
+42,ComfortFoam,44330,3"x3",10/Box
+42,ComfortFoam,00315E,4"x4",10/Box
+42,ComfortFoam,44450,4"x5",10/Box
+42,ComfortFoam,44480,4"x8",5/Box
+42,ComfortFoam,00316E,6"x6",10/Box
+42,ComfortFoam,44680,6"x8",5/Box
+42,ComfortFoam,44880,8"x8",5/Box
+43,ComfortFoam Border,43220,2"x2",10/Box
+43,ComfortFoam Border,43250,2"x5",10/Box
+43,ComfortFoam Border,43330,3"x3",10/Box
+43,ComfortFoam Border,00317E,4"x4",10/Box
+43,ComfortFoam Border,43480,4"x8",5/Box
+43,ComfortFoam Border,43412,4"x12",5/Box
+43,ComfortFoam Border,00318E,6"x6",10/Box
+43,ComfortFoam Border,43680,6"x8",5/Box
+43,ComfortFoam Border,43770,7"x7",5/Box
+43,ComfortFoam Border,43580,Heel/Elbow 5"x8",5/Box
+43,ComfortFoam Border,43880,Sacral Sm. 7.2"x7.2",5/Box
+43,ComfortFoam Border,43990,Sacral Lg. 9"x9",5/Box
+44,ComfortFoam Border Lite,47220,2"x2",10/Box
+44,ComfortFoam Border Lite,47330,3"x3",10/Box
+44,ComfortFoam Border Lite,47440,4"x4",10/Box
+45,ComfortFoam/Ag,49450,4"x5",10/Box
+45,ComfortFoam/Ag,49660,6"x6",10/Box
+46,ComfortFoam/Ag Border,48220,2"x2",10/Box
+46,ComfortFoam/Ag Border,48440,4"x4",10/Box
+46,ComfortFoam/Ag Border,48660,6"x6",10/Box
+47,DermaBlue+ Foam,76020214,2"x2",10/Box
+47,DermaBlue+ Foam,76040414,4"x4",10/Box
+47,DermaBlue+ Foam,76040514,4"x5",10/Box
+47,DermaBlue+ Foam,75081614,8"x16",5/Box
+48,DermaBlue+ Foam Transfer,76040418,4"x4",10/Box
+48,DermaBlue+ Foam Transfer,76040518,4"x5",10/Box
+49,Bordered Foam Fenestrated,00288E,4" Round Fenestrated,10/Box
+49,Bordered Foam,00298E,4"x4",10/Box
+49,Bordered Foam,00297E,6"x6",10/Box
+50,DermaFoam,00290E,2"x2",10/Box
+50,DermaFoam,00291E,4"x4.25",10/Box
+50,DermaFoam,00292E,6"x6",10/Box
+50,DermaFoam,00293E,Heel/Elbow,5/Box
+50,DermaFoam Tracheostomy,45330,3.5"x3.5",10/Box
+51,HydraFoam,00294E,2"x2",10/Box
+51,HydraFoam,00295E,4"x4.25",10/Box
+51,HydraFoam,00296E,6"x6",10/Box
+52,DermaLevin,00280E,4"x4",10/Box
+52,DermaLevin,00285E,6"x6",10/Box
+53,RiteFix,68211,2"x11yds.,1 Roll/Box
+53,RiteFix,68411,4"x11yds.,1 Roll/Box
+53,RiteFix,68611,6"x11yds.,1 Roll/Box
+53,ComfiTape,69250,2"x5yds.,1 Roll/Box
+54,StayStrips,72183,1/8"x3",5 Strips/Pouch 50 Pouches/Box
+54,StayStrips,72253,1/4"x3",3 Strips/Pouch 50 Pouches/Box
+54,StayStrips,72254,1/4"x4",10 Strips/Pouch 50 Pouches/Box
+54,StayStrips,72540,1/2"x4",6 Strips/Pouch 50 Pouches/Box
+54,Adhesive Tape Remover Pads,82100,Pads,100/Box 1000/Case
+55,FlexPress 4,79000,,1 Kit/Box
+56,FlexPress 2,79202,,1 Kit/Case
+57,FlexPress 2 Lite,79200,,1 Kit/Case
+58,UnnaRite,78310Z,3"x10yds.,1/Box
+58,UnnaRite,78410Z,4"x10yds.,1/Box
+58,UnnaRite C,78310ZC,3"x10yds.,1/Box
+58,UnnaRite C,78410ZC,4"x10yds.,1/Box
+59,ProHeal,PRO1000,30 OZ Bottle,6/Case
+60,ProHeal Critical Care,PRO3000,30 OZ Bottle,4/Case
+61,FiberHeal,PRO7000,30 OZ Bottle,6/Case
+62,UTIHeal,PRO6000,30 OZ Bottle,4/Case

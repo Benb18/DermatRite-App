@@ -30,7 +30,7 @@ have no download links: Bordered Foam, Bordered Foam Fenestrated, ComfortFoam Bo
 - https://ebook.dermaritemedical.com/dermarite-medical-catalog-2026/ - 62 pages, with a
   "Download PDF" control in the viewer. The PDF is not in this repository; download it from the
   viewer and add it under `docs/reference/catalog-2026/`.
-- Only the cover and pages 2-3 were read. The catalog groups wound care into 19 groups, the site
+- On 11 December 2026 the ordering tables of all pages were read as text (see `catalog-2026.md`); at first only the cover and pages 2-3 were read. The catalog groups wound care into 19 groups, the site
   menu into 16. DermaRite should say which grouping the app follows.
 - Resource Library on the site: a "DermaBlue + Foam" e-book, a "Dynamic Duo" PDF and a
   "Value-Based Care" PDF.
