@@ -22,6 +22,38 @@ camera later.
   operating. Whether the Apple developer account and the app rights moved to Sion is an open
   question (see `docs/access-checklist.md`).
 
+## What the live app looks like (owner's iPhone screenshots, 11 December 2026)
+
+The four screenshots are in `docs/reference/`. They show the structure, not the full content.
+
+- Home: brand panel on the top half, then two tiles (Selection Wizard, Browse Products) and two
+  rows (Help, About). Bottom bar on inner screens: home, wizard, browse, help - icons only.
+- Wizard: one form, not a step-by-step flow. Six drop-down fields: Wound Type, Pressure Ulcer
+  Stage, Exudate, Color, Status, Depth, then a NEXT button. "Pressure Ulcer Stage" was shown with
+  Wound Type set to "Pressure Ulcer"; whether it appears for other wound types is not known.
+  A "Wound Images" link sits at the top right.
+- The values seen in the fields (one example each) are not the option lists. The option lists,
+  the results screen and the rules behind them have not been seen.
+- Browse: a search field and expandable categories. On the phone the list started with
+  "Adhesive Remover"; the older iPad store screenshot started with "4 Bandage Compression
+  System". The category list in `content/content.json` comes from that older screenshot and
+  must be checked against the current app.
+- Product details open as a sheet: product name, package photo, an "Available in" list of
+  sizes, and a description paragraph. The reorder number is visible only inside the package
+  photo, not as text.
+
+UX gaps visible in these screens (things to fix in the rebuild):
+
+- Help and About labels and the tile labels are light grey on a light background.
+- The bottom bar has icons without text labels.
+- The wizard needs up to six drop-downs opened one by one, with no explanation of the terms
+  next to the fields.
+- Product details have no item numbers as text, no way to share, and no link back to why the
+  wizard suggested the product.
+
+The product texts and sizes in the screenshots are DermaRite's existing content. Do not type
+them into the content file from the pictures; wait for DermaRite's file and approval.
+
 Not known: who built the old app, what it was built with, and where its source code is.
 This repository does not depend on it.
 
