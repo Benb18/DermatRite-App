@@ -13,14 +13,23 @@ Status as of 11 December 2026. Nothing below has been confirmed yet.
 
 ## 2. Google Play
 
-- [ ] An organisation developer account. Google requires a D-U-N-S number for it.
-- [ ] No Android version of the app was found; confirm there never was one.
+- [ ] An Android version is listed on Google Play: package `com.dermarite.android`, developer
+      "DermaRite Industries", updated 23 August 2023 (checked 11 December 2026).
+- [ ] Who holds that Google Play developer account today, and can we get a role on it? Google
+      accepts an update to the existing listing only with the same package name and the same
+      signing key.
+- [ ] If not: a new organisation developer account. Google requires a D-U-N-S number for it.
 
 ## 3. Content
 
 - [ ] The wizard's questions and rules, as a file.
-- [ ] The current product list: names, categories, sizes, item numbers, descriptions.
+- [ ] Approval of the draft product list copied from dermaritemedical.com (60 products, in
+      `content/site-catalog.draft.json`), with corrections for the errors listed in
+      `docs/site-research.md`.
+- [ ] Which grouping the app follows: the site's 16 wound care subcategories or the 2026
+      catalog's 19 groups.
 - [ ] Product images and any wound images, with the right to use them.
+- [ ] The brand guide: logo files, colours and font names.
 - [ ] Help and About texts, and the disclaimer wording.
 
 ## 4. Clinical and regulatory owner

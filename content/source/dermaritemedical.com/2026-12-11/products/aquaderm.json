@@ -1,0 +1,97 @@
+{
+  "slug": "aquaderm",
+  "url": "https://dermaritemedical.com/aquaderm/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "AquaDerm™ Hydrogel Sheet Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Hydrogels",
+    "AquaDerm™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Hydrogels",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/hydrogels/",
+  "image_alts": [
+    "AquaDerm™ Hydrogel Sheet Dressing / Photo 1",
+    "AquaDerm™ Hydrogel Sheet Dressing / Photo 2",
+    "AquaDerm™ Hydrogel Sheet Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4\"x4\"",
+      "00324E",
+      "10/Box"
+    ],
+    [
+      "2\"x2\"",
+      "00322E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "AquaDerm hydrogel dressing is cool and soothing to help reduce local pain in superficial wounds. Absorbs exudate while supporting moist wound healing for lightly exuding wounds. Transparent for easy monitoring of wound site. Easy to apply."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Aquaderm.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/AquaDerm-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Provides soothing coolness",
+    "Non-traumatic, one-piece removal",
+    "Supports moist wound healing",
+    "Bacteria and fluid barrier",
+    "Absorbs minor exudate",
+    "Conforms easily",
+    "Transparent – easy to monitor wound",
+    "Can be cut to fit wound site"
+  ],
+  "indications_intro": "For the management of partial and full thickness wounds that are dry or have minimal exudate, including:",
+  "indications": [
+    "Pressure ulcers",
+    "Minor burns",
+    "Radiation tissue damage"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B00IDNS39G"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaGauze™",
+      "url": ""
+    },
+    {
+      "name": "DermaSyn® Ag",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle line under the H1 on this page (H1 itself is the long name; last breadcrumb item is the short name 'AquaDerm™'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot; their subtitles are: DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'."
+}

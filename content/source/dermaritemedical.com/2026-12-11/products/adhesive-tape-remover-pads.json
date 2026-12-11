@@ -1,0 +1,87 @@
+{
+  "slug": "adhesive-tape-remover-pads",
+  "url": "https://dermaritemedical.com/adhesive-tape-remover-pads/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Adhesive Tape Remover Pads",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Skin Prep",
+    "Adhesive Tape Remover Pads"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Skin Prep",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/skin-prep/",
+  "image_alts": [
+    "Adhesive Tape Remover Pads / Photo 1",
+    "Adhesive Tape Remover Pads / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "Pads",
+      "82100",
+      "100/Box 1000/Case"
+    ]
+  ],
+  "description": [
+    "Adhesive Tape Remover Pads help to painlessly remove medical adhesive tape and tape residue from skin."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Adhesive-Tape-Remover-Pads.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Adhesive-Tape-Remover-Pads1.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Individually wrapped",
+    "Reduces pain caused during tape removal",
+    "Non-irritating",
+    "Not made with natural rubber latex"
+  ],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "Removes Medical Adhesive Tape & Residue Easily"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B077RQLQS6"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "SafeWash™",
+      "url": ""
+    }
+  ],
+  "notes": "No Indications section on this page. Subtitle line under the H1 stored in other_sections. Packaging cell shows two lines (100/Box, 1000/Case) joined by a space in the snapshot. Healthcare Providers and Industry Supply Partners purchase options are clickable elements with no link URL in the snapshot. Related item 'SafeWash™' (subtitle: 'Sterile Saline Wound Wash') has no URL in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'."
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "dermablue-foam-transfer",
+  "url": "https://dermaritemedical.com/dermablue-foam-transfer/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Silver Dressings",
+    "DermaBlue+™ Foam Transfer"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Silver Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/silver-dressings/",
+  "image_alts": [
+    "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing / Photo 1",
+    "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing / Photo 2",
+    "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4x4",
+      "76040418",
+      "10/Box"
+    ],
+    [
+      "4x5",
+      "76040518",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "DermaBlue+ Foam Transfer works even where other dressings fail. DermaBlue+ Foam Transfer combines triple action antimicrobial protection with a unique micro-pore foam that wicks exudate away from the wound and kills over 99% of bacteria within, helping to disrupt the formation of biofilm and aiding in the healing of even the most challenging chronic wounds.",
+    "DermaBlue+ Foam Transfer is a moderately absorbent vertically-wicking foam primary dressing embedded with three proven antimicrobials. DermaBlue+ Foam transfer provides sustained exudate management and broad spectrum antimicrobial protection for up to 3 days.",
+    "Use on moderately exuding partial to full thickness wounds, including pressure and leg ulcers, diabetic foot ulcers, graft wounds, donor sites, and surgical wounds."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-Transfer.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-2-page-Sell-Sheet-4.7.21.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Sustained broad spectrum antimicrobial/antifungal protection within the dressing.",
+    "Up to 3 day wear time.",
+    "Ready to use – no need to hydrate.",
+    "Can be cut to fit, layered, and can be used for wounds with tunneling or undermining.",
+    "Thinner profile for managing wounds with less exudate.",
+    "Highly hydrophilic – capillary wicking action draws exudate vertically.",
+    "Conforms easily to awkward to dress areas."
+  ],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "With Methylene Blue, Gentian Violet, and Silver"
+      ],
+      "items": []
+    },
+    {
+      "heading": "[unheaded bullet list at the end of the description block, before the download links]",
+      "paragraphs": [],
+      "items": [
+        "Methylene Blue, Gentian Violet, and Silver Zirconium Phosphate work together to provide sustained, broad spectrum antimicrobial protection for up to 3 days",
+        "Helps inhibit the growth of biofilm by absorbing exudate and killing the microbes within",
+        "Provides an optimal wound healing environment"
+      ]
+    },
+    {
+      "heading": "[video in image gallery, slide 4 / 4 - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's DermaBlue Wound Dressing",
+        "https://www.youtube.com/watch?v=zUykLTRmBZ8"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "Bordered Foam™",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™ Tracheostomy",
+      "url": ""
+    },
+    {
+      "name": "DermaLevin®",
+      "url": ""
+    },
+    {
+      "name": "HydraFoam™",
+      "url": ""
+    },
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate® Ag",
+      "url": ""
+    },
+    {
+      "name": "DermaSyn® Ag",
+      "url": ""
+    },
+    {
+      "name": "SilverDerm 7®",
+      "url": ""
+    }
+  ],
+  "notes": "Layout differs from the standard page. (1) No 'Indications:' heading: the use statement is an italic paragraph inside the description block (stored as the 3rd description string; indications fields left empty). (2) The description block ends with an unheaded 3-item bullet list, stored in other_sections. (3) Subtitle line under the H1 stored in other_sections. (4) Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. The video title names 'DermaBlue Wound Dressing' (same video as on the dermablue-foam page). Size cells have no inch marks on this page ('4x4'). Source capitalisation copied as shown: 'DermaBlue+ Foam transfer' (lowercase t) in the 2nd description paragraph. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Sales Sheet PDF is the same file as on the dermablue-foam page. H1 has no ™; breadcrumb short name is 'DermaBlue+™ Foam Transfer'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+}

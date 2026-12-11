@@ -1,0 +1,98 @@
+{
+  "slug": "comfortgauze-border",
+  "url": "https://dermaritemedical.com/comfortgauze-border/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "ComfortGauze Border Gauze Dressing with Silicone Adhesive",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Gauzes",
+    "ComfortGauze™ Border"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Gauzes",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/gauzes/",
+  "image_alts": [
+    "ComfortGauze Border Gauze Dressing with Silicone Adhesive / Photo 1",
+    "ComfortGauze Border Gauze Dressing with Silicone Adhesive / Photo 2",
+    "ComfortGauze Border Gauze Dressing with Silicone Adhesive / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4” x 4”",
+      "42262",
+      "25/Box"
+    ],
+    [
+      "6” x 6”",
+      "42263",
+      "25/Box"
+    ]
+  ],
+  "description": [
+    "DermaRite Medical’s ComfortGauze™ Border offers the simple and reliable protection and absorption of bordered gauze, with the addition of a gentle, silicone, adhesive layer that makes dressing removal safer and more comfortable for compromised or at-risk skin."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortGauze-Border.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortGauze-Border_Sell-Sheet_DR.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Ideal dressing for daily use",
+    "Promotes comfort and safety for fragile skin",
+    "Self-adherent silicone adhesive contact surface and border help to maintain a moist healing environment and prevent external contamination",
+    "Latex free and gentle on sensitive skin",
+    "Soft and flexible, low-profile border",
+    "Easy removal"
+  ],
+  "indications_intro": "For the management of acute or chronic partial and full thickness wounds with minimal to moderate exudate.",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Latex Free"
+      ],
+      "items": []
+    },
+    {
+      "heading": "[video in image gallery, slide 4 / 4 - no heading on page]",
+      "paragraphs": [
+        "ComfortGauze Border",
+        "https://www.youtube.com/watch?v=o06K0FWZFak"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B0FHQLY2W8"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [],
+  "notes": "No 'You may also like' section on this page (related is empty). Extra headed section 'Additional Information:' stored in other_sections. Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); the video title and watch URL as shown in the embedded player are stored in other_sections. Indications section is a single paragraph with no list (stored in indications_intro). Size cells have spaces around the x on this page ('4” x 4”'). No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortGauze™ Border'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'."
+}

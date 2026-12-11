@@ -1,0 +1,113 @@
+{
+  "slug": "dermadress",
+  "url": "https://dermaritemedical.com/dermadress/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaDress Waterproof Composite Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Composite Dressings",
+    "DermaDress™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Composite Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/composite-dressings/",
+  "image_alts": [
+    "DermaDress Waterproof Composite Dressing / Photo 1",
+    "DermaDress Waterproof Composite Dressing / Photo 2",
+    "DermaDress Waterproof Composite Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4”x4”",
+      "00276E",
+      "10/Box"
+    ],
+    [
+      "4”x10”",
+      "12410",
+      "10/Box"
+    ],
+    [
+      "6”x6”",
+      "00277E",
+      "10/Box"
+    ],
+    [
+      "6”x8”",
+      "00278E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "DermaDress is a sterile multi-layered waterproof composite dressing. The low adherent contact layer protects the wound. Semi-occlusive layer prevents external contamination. A non-woven adhesive tape holds the dressing in place and maintains a moist wound environment."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermadress.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaDress-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Self-adherent",
+    "Flexible and conformable",
+    "Bacterial and fluid barrier",
+    "Non-linting",
+    "One piece removal",
+    "Compatible with topicals"
+  ],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Used for the management of acute or chronic partial- and full-thickness wounds/ulcers with minimal to heavy drainage."
+      ],
+      "items": []
+    },
+    {
+      "heading": "[video in image gallery, slide 4 / 4 - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's DermaDress Wound Dressing",
+        "https://www.youtube.com/watch?v=gwvUMLyvlq4"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B00AAWRU9W"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaView II™ Island",
+      "url": ""
+    }
+  ],
+  "notes": "No 'Indications:' section on this page: the use statement sits under the heading 'Additional Information:' and is stored in other_sections (indications fields left empty). Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks, copied as shown. Reorder number for 4”x10” is '12410' (different format from the other rows, copied as shown). No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaDress™'. Only one related item. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaView II™ Island - 'Transparent Film Dressing with Pad'."
+}

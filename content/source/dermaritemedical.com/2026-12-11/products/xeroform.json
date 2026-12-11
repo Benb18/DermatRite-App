@@ -1,0 +1,138 @@
+{
+  "slug": "xeroform",
+  "url": "https://dermaritemedical.com/xeroform/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Xeroform Gauze Dressing with Petrolatum",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Gauzes",
+    "Xeroform"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Gauzes",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/gauzes/",
+  "image_alts": [
+    "Xeroform Gauze Dressing with Petrolatum / Photo 1",
+    "Xeroform Gauze Dressing with Petrolatum / Photo 2",
+    "Xeroform Gauze Dressing with Petrolatum / Photo 3",
+    "Xeroform Gauze Dressing with Petrolatum / Photo 4"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "1”x8”",
+      "24180",
+      "50/Box"
+    ],
+    [
+      "2”x2”",
+      "24220",
+      "25/Box"
+    ],
+    [
+      "4”x4”",
+      "24440",
+      "25/Box"
+    ],
+    [
+      "5”x9”",
+      "24590",
+      "50/Box"
+    ]
+  ],
+  "description": [
+    "Xeroform Gauze Dressing is a fine mesh gauze occlusive dressing impregnated with petrolatum and 3% Xeroform (Bismuth Tribromophenate). Xeroform is made for use on low exudating wounds. Non-adherent primary dressing maintains a moist wound environment. Clings and conforms to all body contours. This product is available in a variety of sizes."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Xeroform-Gauze-Dressing.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Xeroform-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [],
+  "indications_intro": "For use as a primary dressing on low to non-exudating wounds, including:",
+  "indications": [
+    "donor sites",
+    "lacerations",
+    "burns",
+    "abrasions",
+    "skin graft sites"
+  ],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's XeroForm Wound Dressing",
+        "https://www.youtube.com/watch?v=N8nPVe85zmE"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJPQV9W"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "Bordered Gauze",
+      "url": ""
+    },
+    {
+      "name": "DermaGauze™",
+      "url": ""
+    },
+    {
+      "name": "Oil Emulsion Wound Dressing",
+      "url": ""
+    },
+    {
+      "name": "Petrolatum Gauze",
+      "url": ""
+    },
+    {
+      "name": "Sterile Bordered Gauze™",
+      "url": ""
+    },
+    {
+      "name": "ComfiTape™ Silicone Adhesive Tape",
+      "url": ""
+    },
+    {
+      "name": "RiteFix™",
+      "url": ""
+    },
+    {
+      "name": "StayStrips™",
+      "url": ""
+    },
+    {
+      "name": "Dermaview™ Roll",
+      "url": ""
+    }
+  ],
+  "notes": "No 'Key Benefits' section on this page. Gallery has 5 slides: 4 photos plus a YouTube video as slide 5 (thumbnail alt 'YouTube Icon'); the video title and watch URL are in other_sections (the video title spells it 'XeroForm'). Sizes use curly inch marks (”) as on the page. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+}

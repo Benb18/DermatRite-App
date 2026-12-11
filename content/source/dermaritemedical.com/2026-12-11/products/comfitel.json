@@ -1,0 +1,129 @@
+{
+  "slug": "comfitel",
+  "url": "https://dermaritemedical.com/comfitel/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "ComfiTel Silicone Contact Layer Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Silicone Dressings",
+    "ComfiTel™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Silicone Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/silicone-dressings/",
+  "image_alts": [
+    "ComfiTel Silicone Contact Layer Dressing / Photo 1",
+    "ComfiTel Silicone Contact Layer Dressing / Photo 2",
+    "ComfiTel Silicone Contact Layer Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "3\"x4\"",
+      "56340",
+      "10/Box"
+    ],
+    [
+      "4\"x7\"",
+      "56470",
+      "10/Box"
+    ],
+    [
+      "2\"x3\"",
+      "56230",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "ComfiTel is a silicone wound dressing that adheres gently to intact skin, but not to wounds. The porous mesh design allows wound exudate to pass through to absorbent dressing materials. Helps reduce pain and risk of damage to the wound. Comfortable and conformable.",
+    "Allows for more frequent dressing changes while protecting from wound trauma."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Comfitel.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTel-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Minimizes pain and potential trauma during dressing removal",
+    "Semi-transparent for easy wound assesment.",
+    "Does not contain latex"
+  ],
+  "indications_intro": "Use as a protective barrier between wound and outer dressing for a variety of wounds, including:",
+  "indications": [
+    "Venous ulcers",
+    "Pressure ulcers",
+    "Dry to heavily exudating abrasions",
+    "Surgical/trauma wounds",
+    "1st and 2nd degree burns",
+    "Cuts and lacerations"
+  ],
+  "other_sections": [
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Non absorbent."
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B073PHLM8T"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "ComfiTape™ Silicone Adhesive Tape",
+      "url": ""
+    },
+    {
+      "name": "SilverDerm 7®",
+      "url": ""
+    }
+  ],
+  "notes": "Extra headed section 'Additional Information:' stored in other_sections. Key Benefits item 2 reads 'assesment.' on the page (source spelling, copied exactly). Size cells use straight quotes (\") on this page. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfiTel™'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+}

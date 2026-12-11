@@ -1,0 +1,128 @@
+{
+  "slug": "bordered-foam",
+  "url": "https://dermaritemedical.com/bordered-foam/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Bordered Foam Waterproof Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Foams",
+    "Bordered Foam™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Foams",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/foams/",
+  "image_alts": [
+    "Bordered Foam Waterproof Dressing / Photo 1",
+    "Bordered Foam Waterproof Dressing / Photo 2",
+    "Bordered Foam Waterproof Dressing / Photo 3",
+    "Bordered Foam Waterproof Dressing / Photo 4"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4”x4”",
+      "00298E",
+      "10/Box"
+    ],
+    [
+      "6”x6”",
+      "00297E",
+      "10/Box"
+    ],
+    [
+      "4” Round Fenestrated",
+      "00288E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "Bordered Foam is an island dressing consisting of a highly absorbent primary hydrophilic foam layer with a waterproof, adhesive backing. Maintains a moist wound environment. Hydrophilic foam’s wicking ability decreases maceration issues. Conforms easily to awkward-to-dress areas. Protects and cushions the wound. Fenestrated version available for tube sites."
+  ],
+  "downloads": [],
+  "key_benefits": [
+    "Absorbs up to 20x its weight in fluids",
+    "Mild compression and absorption to manage hypergranulation",
+    "Hydrophilic foam’s wicking ability decreases maceration",
+    "Protects & cushions wound",
+    "Waterproof composite secondary layer keeps dressing in place and prevents contamination",
+    "Conforms easily to awkward-to-dress areas",
+    "Not made with natural rubber latex"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "For the management of exudating partial and full thickness wounds.",
+    "Bordered Foam Round Fenestrated is indicated for partial and full thickness wounds at peritubular surgical wound sites, peritubular hypergranulation."
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJTS5FZ"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™ Tracheostomy",
+      "url": ""
+    },
+    {
+      "name": "DermaLevin®",
+      "url": ""
+    },
+    {
+      "name": "HydraFoam™",
+      "url": ""
+    }
+  ],
+  "notes": "No download links (SDS / Sales Sheet) on this page. Indications section has no intro paragraph, only a 2-item list. No subtitle line under the H1 (last breadcrumb item is the short name 'Bordered Foam™'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+}

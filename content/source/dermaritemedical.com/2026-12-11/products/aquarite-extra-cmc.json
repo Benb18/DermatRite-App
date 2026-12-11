@@ -1,0 +1,105 @@
+{
+  "slug": "aquarite-extra-cmc",
+  "url": "https://dermaritemedical.com/aquarite-extra-cmc/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "AquaRite Extra CMC™ Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Alginates",
+    "AquaRite Extra CMC™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Alginates",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/alginates/",
+  "image_alts": [
+    "AquaRite Extra CMC™ Wound Dressing / Photo 1",
+    "AquaRite Extra CMC™ Wound Dressing / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "40220",
+      "10/Box"
+    ],
+    [
+      "4”x5”",
+      "40450",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "AquaRite Extra CMC™ Wound Dressing is a highly absorbent dressing that forms a strong clear gel when exposed to wound exudate. The gel formation traps debris and bacteria and retains it inside the fiber dressing. AquaRite Extra CMC’s gel has enhanced conformability to wound bed surfaces and maintains its structure even when saturated, facilitating removal. It is a soft, conformable non-woven dressing made from sodium carboxymethyl cellulose (CMC) and strengthening cellulose fibers. The high vertical absorption of exudate into the fiber dressing protects the wound and surrounding skin from maceration. Secure with appropriate secondary dressing.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/AquaRite-SDS.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/AquaRite-Sell-Sheet_5.3.17.DR_.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Soothing gel traps debris",
+    "Creates a moist wound environment",
+    "May be left in place for up to 7 days",
+    "Rope form for loosely packing deep wounds",
+    "Can be used under compression",
+    "Conformable",
+    "Can be cut to fit wound site",
+    "Retains structure even when saturated"
+  ],
+  "indications_intro": "For the management of moderate to heavily exuding acute or chronic partial or full thickness wounds, including:",
+  "indications": [
+    "Pressure ulcers (Stage II – IV)",
+    "Leg ulcers",
+    "Diabetic ulcers",
+    "Surgical wounds",
+    "Traumatic wounds (abrasions, lacerations)",
+    "Donor sites",
+    "Exuding oncology wounds"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJPQZM3"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaGinate®",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate® Ag",
+      "url": ""
+    },
+    {
+      "name": "HydraLock™ SA",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle line under the H1 (last breadcrumb item is the short name 'AquaRite Extra CMC™'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaGinate® - 'Calcium Alginate Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'."
+}

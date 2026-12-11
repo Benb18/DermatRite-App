@@ -1,0 +1,124 @@
+{
+  "slug": "dermafilm",
+  "url": "https://dermaritemedical.com/dermafilm/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaFilm Hydrocolloid Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Hydrocolloids",
+    "DermaFilm®"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Hydrocolloids",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/hydrocolloids/",
+  "image_alts": [
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 1",
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 2",
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 3",
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 4",
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 5",
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 6",
+    "DermaFilm Hydrocolloid Wound Dressing / Photo 7"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "High Density HD 4”x4”",
+      "00239E",
+      "5/Box"
+    ],
+    [
+      "Thin with Border 2\"x2\"",
+      "00229E",
+      "20/Box"
+    ],
+    [
+      "Thin with Border 4”x4”",
+      "00259E",
+      "10/Box"
+    ],
+    [
+      "Thin with Border 6”x6”",
+      "00306E",
+      "5/Box"
+    ],
+    [
+      "Sacral 6”x7”",
+      "00279E",
+      "5/Box"
+    ],
+    [
+      "X-Thin Clear with Grid 4”x4”",
+      "00219E",
+      "10/Box"
+    ],
+    [
+      "X-Thin Clear with Grid 6”x6”",
+      "00312E",
+      "5/Box"
+    ]
+  ],
+  "description": [
+    "The DermaFilm family of hydrocolloid wound dressings includes high density, thin and extra thin versions as well as specialty shapes for the sacrum and heel/elbow. DermaFilm dressings maintain a moist wound environment that remains permeable to moisture vapor. Along with their superior conformability, DermaFilm dressings are easy to apply and come off cleanly.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFilm.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFilm-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Mild adhesive surface area adheres to periwound skin, but won’t stick to wound bed",
+    "Supports moist wound healing & autolytic debridement",
+    "Provides thermal insulation and protection",
+    "Comfortable and conformable",
+    "Can be safely worn for several days, depending on wound condition and exudate levels"
+  ],
+  "indications_intro": "May be used as a primary or secondary dressing. For the management of low exudating wounds, including:",
+  "indications": [
+    "non-infected wounds",
+    "partial thickness ulcers",
+    "full-thickness ulcers"
+  ],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery, slide 8 / 8 - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's DermaFilm HD Wound Dressing",
+        "https://www.youtube.com/watch?v=V3uyKczqyO8"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B00OACMHFK"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [],
+  "notes": "NO 'You may also like' section on this page (related left empty); the page goes from 'Purchase Options For:' straight to 'Recently viewed items'. Image gallery has 8 slides: 7 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. The Size column holds variant name + size in one cell (e.g. 'High Density HD 4”x4”'). Mixed quote characters copied exactly: row 2 uses straight quotes ('Thin with Border 2\"x2\"'), all other rows use curly quotes (”). Source oddities: description mentions specialty shapes for 'the sacrum and heel/elbow' but the sizes table has a Sacral row and no heel/elbow row; indications list items are lowercase; 'low exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ®; breadcrumb short name is 'DermaFilm®'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot."
+}

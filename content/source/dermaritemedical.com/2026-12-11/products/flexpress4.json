@@ -1,0 +1,88 @@
+{
+  "slug": "flexpress4",
+  "url": "https://dermaritemedical.com/flexpress4/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "FlexPress4 Four Layer Compression Bandage System",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Compression",
+    "FlexPress4™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Compression",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/compression/",
+  "image_alts": [
+    "FlexPress4 Four Layer Compression Bandage System / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "",
+      "79000",
+      "4 Kits/Case"
+    ]
+  ],
+  "description": [
+    "FlexPress4 is a complete compression bandage kit. It contains 4 unique compression wraps as well as adhesive strips to secure the wraps. It is effective in the management of edema related to venous leg ulcers and other associated conditions for individuals with appropriate arterial circulation and ankle circumference. May be worn for up to 7 days.",
+    "Includes:\nLayer 1 – Padding Bandage (4” x 3.8yds.) – Soft and absorbent. Protects bony prominences from excessive pressure.\nLayer 2 – Conforming Bandage (4” x 4.9yds.) – Elastic and highly conformable. Provides additional absorption.\nLayer 3 – Compression Bandage (4” x 9.5yds.) – Provides gentle compression.\nLayer 4 – Cohesive Bandage (4” x 6.5yds.) – Provides additional compression while holding the layers securely in place."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Flexpress-4.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-4-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Graduated compression of lower leg aids venous blood return",
+    "Absorbent for exudate management",
+    "All-in-one kit to expedite dressing changes",
+    "May be safely worn for up to 7 days",
+    "Not made with natural rubber latex"
+  ],
+  "indications_intro": "Therapeutic compression for the management of venous leg ulcers and associated conditions.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJTS97Z"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "FlexPress 2 Lite™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite C™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite™",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'FlexPress4™'. Only 1 photo. The Size cell of the single table row is EMPTY on the page (stored as empty string). The second description paragraph is ONE paragraph on the page: plain 'Includes:' followed by four entries whose lead-ins are bold ('Layer 1 – Padding Bandage', 'Layer 2 – Conforming Bandage', 'Layer 3 – Compression Bandage', 'Layer 4 – Cohesive Bandage'), each followed by plain text; it is stored as a single string with '\\n' before each Layer entry - the exact line-break positions are inferred from the snapshot structure, the words are exact. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'; UnnaRite™ - 'Unna Boot Dressing with Zinc'. (FlexPress2™ is not among this page's related cards.)"
+}

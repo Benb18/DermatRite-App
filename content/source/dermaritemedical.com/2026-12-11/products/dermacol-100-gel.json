@@ -1,0 +1,123 @@
+{
+  "slug": "dermacol-100-gel",
+  "url": "https://dermaritemedical.com/dermacol-100-gel/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaCol™ 100 Gel",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Collagens",
+    "DermaCol™ 100 Gel"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Collagens",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/collagens/",
+  "image_alts": [
+    "DermaCol™ 100 Gel / Photo 1",
+    "DermaCol™ 100 Gel / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "1 oz. Tube",
+      "003311",
+      "6/Case"
+    ]
+  ],
+  "description": [
+    "DermaCol™ 100 Gel is 100% non-hydrolyzed type 1 bovine native collagen. It protects and retains significantly more native triple helical protein structure, thus allowing superior stability of the molecule and scaffolding through all four phases of wound healing.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2026/07/DermaCol-Gel-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Viscous gel is easy to apply",
+    "More native triple helical protein structure provides superior stability of the molecule and scaffolding through all phases of wound healing"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "Pressure Ulcers Stage 2, 3, 4",
+    "Partial and full thickness wounds"
+  ],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "100% Collagen Wound Gel"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Key Features:",
+      "paragraphs": [],
+      "items": [
+        "100% non-hydrolyzed type 1 bovine native collagen",
+        "Viscous gel",
+        "Proprietary process retains significantly more native triple helical protein structure"
+      ]
+    },
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Wear Time: Daily, or as directed by a qualified healthcare professional",
+        "Low absorbency."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Surgical Dressings Insurance Guidelines",
+      "paragraphs": [
+        "*The information presented above is sourced from the Noridian DME MAC and the CMS Surgical Dressings Local Coverage Determination (L33831). DermaRite Medical is not responsible for interpreting the language provided from these sources. Nothing provided by DermaRite Medical is intended to serve as, nor shall it be considered medical advice, consultation, or treatment. DermaRite Medical provides only general information and education about the company’s products. Treatment and billing decisions are solely the responsibility of the organizations providing medical treatment and supplies."
+      ],
+      "items": [
+        "A6011"
+      ]
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaCol™",
+      "url": ""
+    },
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaCol™ 100",
+      "url": ""
+    },
+    {
+      "name": "DermaCol™ 100 Sheet",
+      "url": ""
+    }
+  ],
+  "notes": "Layout differs from the standard page. (1) H1 is the short name only ('DermaCol™ 100 Gel'); the descriptive line '100% Collagen Wound Gel' is a subtitle under the H1, stored in other_sections. (2) Only ONE download link (Sales Sheet); no SDS link on the page. (3) Extra headed section 'Key Features:' sits before 'Key Benefits:', stored in other_sections. (4) 'Indications:' has a list but no intro paragraph. (5) 'Additional Information:' has two paragraphs. (6) 'Surgical Dressings Insurance Guidelines' is a separate block AFTER 'Purchase Options For:' with a one-item list (code 'A6011') followed by a disclaimer paragraph; in other_sections the item is the list and the paragraph is the text that follows it on the page. Bold lead-ins on the page (bold shown here in *asterisks* only in this note, not in the stored text): Key Features - '*100% non-hydrolyzed* type 1 bovine native collagen', '*Viscous gel*', '*Proprietary process* retains ...'; Key Benefits - '*Viscous gel* is easy to apply', '*More native triple helical protein structure* provides ...'; Additional Information - '*Wear Time:* Daily, or ...'. The space between each bold lead-in and the text after it is assumed (snapshot gives them as separate runs). Source oddities: description says 'all four phases of wound healing' while the 2nd Key Benefit says 'all phases of wound healing'; browser page title reads 'DermaCol 100 Gel 00331 - ...' while the Reorder cell on the page is '003311'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol™ - 'Collagen Matrix Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'."
+}

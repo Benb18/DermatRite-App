@@ -1,0 +1,120 @@
+{
+  "slug": "dermacol",
+  "url": "https://dermaritemedical.com/dermacol/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaCol™ Collagen Matrix Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Collagens",
+    "DermaCol™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Collagens",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/collagens/",
+  "image_alts": [
+    "DermaCol™ Collagen Matrix Dressing / Photo 1",
+    "DermaCol™ Collagen Matrix Dressing / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4”x4”",
+      "00303E",
+      "10/Box"
+    ],
+    [
+      "2”x2”",
+      "00302E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "DermaCol is an advanced wound care dressing made of collagen, sodium alginate, carboxyl methylcellulose and ethylenediamine-tetraacetic acid (EDTA). Transforms into a soft gel sheet when in contact with wound exudates. Maintains a moist wound environment, and creates ideal conditions for healing. May be trimmed and layered for management of deep wounds.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermacol.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol-and-DermaCol_Ag-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Maintains a moist wound environment that aids in the formation of granulation tissue and epithelialization.",
+    "CMC and sodium alginate absorb excess wound exudate for optimal moisture balance.",
+    "Dual MMP inhibition to help initiate healing in stalled/chronic wounds and encourage granulation:",
+    "Collagen matrix attracts MMPs, protecting granulation tissue.",
+    "EDTA removes zinc to inhibit MMP activity."
+  ],
+  "indications_intro": "For the management of full and partial thickness wounds, including:",
+  "indications": [
+    "Pressure ulcers",
+    "Diabetic ulcers",
+    "Mixed vascular ulcers",
+    "Venous ulcers",
+    "Donor & graft sites",
+    "Abrasions",
+    "Traumatic wounds healing by secondary intention",
+    "Dehisced surgical wounds",
+    "First & Second degree burns"
+  ],
+  "other_sections": [
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Medium absorbency."
+      ],
+      "items": []
+    },
+    {
+      "heading": "[video in image gallery, slide 3 / 3 - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's DermaCol Wound Dressing",
+        "https://www.youtube.com/watch?v=6kiQnM8gaT4"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaCol™ 100",
+      "url": ""
+    },
+    {
+      "name": "DermaCol™ 100 Sheet",
+      "url": ""
+    }
+  ],
+  "notes": "Key Benefits has a NESTED list: key_benefits items 4 and 5 ('Collagen matrix attracts MMPs...' and 'EDTA removes zinc...') are sub-bullets of item 3 ('Dual MMP inhibition ... granulation:'); the page has 3 top-level bullets. Extra headed section 'Additional Information:' (after Indications) stored in other_sections. Image gallery has 3 slides: 2 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks, copied as shown. Source wording copied as shown: 'carboxyl methylcellulose'. No subtitle line under the H1. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Sales Sheet PDF is the same file as on the dermacol-ag page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'."
+}

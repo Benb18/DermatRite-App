@@ -1,0 +1,98 @@
+{
+  "slug": "bordered-gauze",
+  "url": "https://dermaritemedical.com/bordered-gauze/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Bordered Gauze Adhesive Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Gauzes",
+    "Bordered Gauze"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Gauzes",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/gauzes/",
+  "image_alts": [
+    "Bordered Gauze Adhesive Dressing / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4”x4”",
+      "00255",
+      "100/Bag"
+    ],
+    [
+      "6”x6”",
+      "00256",
+      "100/Bag"
+    ]
+  ],
+  "description": [
+    "Bordered Gauze is an absorptive dressing consisting of three layers: low adherent layer protects the wound surface, absorbent gauze layer absorbs exudate, and a non-woven adhesive tape holds the dressing in place and maintains a moist wound environment. Soft and flexible. Easily conforms to difficult to dress wound sites. Gentle on skin. Ideal for daily use as a primary or secondary dressing."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Bordered-Gauze.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Bordered-Gauze-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Non-linting low adherent gauze protects wound bed",
+    "Adhesive backing helps prevent external contamination",
+    "deal secondary dressing for daily use"
+  ],
+  "indications_intro": "For the management of acute or chronic partial and full thickness wounds/ulcers with minimal to moderate exudate.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJPQX15"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaGauze™",
+      "url": ""
+    },
+    {
+      "name": "Oil Emulsion Wound Dressing",
+      "url": ""
+    },
+    {
+      "name": "Petrolatum Gauze",
+      "url": ""
+    },
+    {
+      "name": "Sterile Bordered Gauze™",
+      "url": ""
+    },
+    {
+      "name": "Xeroform",
+      "url": ""
+    }
+  ],
+  "notes": "Third Key Benefits item reads 'deal secondary dressing for daily use' on the page (apparent source typo for 'Ideal'; copied exactly as shown, not corrected). Indications section is a single paragraph with no list (stored in indications_intro). No subtitle line under the H1 (last breadcrumb item is the short name 'Bordered Gauze'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+}

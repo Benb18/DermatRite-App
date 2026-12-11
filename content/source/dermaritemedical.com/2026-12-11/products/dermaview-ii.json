@@ -1,0 +1,111 @@
+{
+  "slug": "dermaview-ii",
+  "url": "https://dermaritemedical.com/dermaview-ii/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaView II Transparent Semipermeable Adhesive Film Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Transparent Films",
+    "DermaView II™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Transparent Films",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/transparent-films/",
+  "image_alts": [
+    "DermaView II Transparent Semipermeable Adhesive Film Dressing / Photo 1",
+    "DermaView II Transparent Semipermeable Adhesive Film Dressing / Photo 2",
+    "DermaView II Transparent Semipermeable Adhesive Film Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2.37\"x2.75\"",
+      "00252E",
+      "100/Box"
+    ],
+    [
+      "4\"x4.5\"",
+      "00253E",
+      "50/Box"
+    ],
+    [
+      "4\"x10\"",
+      "16410",
+      "10/Box"
+    ],
+    [
+      "6\"x8.375\"",
+      "00254E",
+      "10/Box"
+    ],
+    [
+      "8\"x12\"",
+      "16812",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "DermaView II is a moisture-vapor permeable transparent dressing that aids in the prevention of bacterial contamination. Conforms to awkward dressing sites. Transparent dressing permits evaluation of wound progress. Waterproof. Picture frame border allows for easy application to hard to conform to areas."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermaview-II-1.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaView-II-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Transparent for evaluation of wound progress",
+    "Conformable",
+    "Picture-frame border for easy application."
+  ],
+  "indications_intro": "May be used as a primary or secondary dressing. For the management of minimally exudating wounds, including:",
+  "indications": [
+    "non-infected wounds",
+    "partial thickness ulcers",
+    "full-thickness ulcers"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GK49GT5"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaView II™ Island",
+      "url": ""
+    },
+    {
+      "name": "DermaView™",
+      "url": ""
+    },
+    {
+      "name": "Dermaview™ Roll",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. H1 has no ™ ('DermaView II ...') while the breadcrumb shows 'DermaView II™'. Sizes use straight double quotes (\") on this page. Indications list items are lowercase on the page; only the third Key Benefits item ends with a period - copied as shown. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ Island - 'Transparent Film Dressing with Pad'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner' (related card spells it 'Dermaview' with lowercase v)."
+}

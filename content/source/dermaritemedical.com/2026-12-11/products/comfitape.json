@@ -1,0 +1,123 @@
+{
+  "slug": "comfitape",
+  "url": "https://dermaritemedical.com/comfitape/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "ComfiTape™ Silicone Adhesive Tape",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Silicone Dressings",
+    "ComfiTape™ Silicone Adhesive Tape"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Silicone Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/silicone-dressings/",
+  "image_alts": [
+    "ComfiTape™ Silicone Adhesive Tape / Photo 1",
+    "ComfiTape™ Silicone Adhesive Tape / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x5 yds",
+      "69250",
+      "1 Roll/Box"
+    ]
+  ],
+  "description": [
+    "ComfiTape™ is a flexible, waterproof, non-woven tape with a unique silicone adhesive that sticks securely to intact skin but not to moist wounds. Tan colored tape blends in with skin to preserve patient dignity. Non-sterile. Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTape.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTape-Sell-Sheet_1.23.17_DR.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Adheres gently and securely to intact skin",
+    "Easy to tear to the right size",
+    "Won’t stick to wound bed",
+    "Easy removal"
+  ],
+  "indications_intro": "Use to secure wound dressings, catheters, and other medical devices.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GK7R6PF"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfiTel™",
+      "url": ""
+    },
+    {
+      "name": "Oil Emulsion Wound Dressing",
+      "url": ""
+    },
+    {
+      "name": "Petrolatum Gauze",
+      "url": ""
+    },
+    {
+      "name": "RiteFix™",
+      "url": ""
+    },
+    {
+      "name": "StayStrips™",
+      "url": ""
+    },
+    {
+      "name": "Xeroform",
+      "url": ""
+    },
+    {
+      "name": "Dermaview™ Roll",
+      "url": ""
+    }
+  ],
+  "notes": "Indications section is a single paragraph with no list (stored in indications_intro). No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+}

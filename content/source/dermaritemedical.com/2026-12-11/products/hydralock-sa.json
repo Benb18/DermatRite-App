@@ -1,0 +1,121 @@
+{
+  "slug": "hydralock-sa",
+  "url": "https://dermaritemedical.com/hydralock-sa/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "HydraLock SA Super Absorbent Dressing with Non-Adherent",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Superabsorbent",
+    "HydraLock™ SA"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Superabsorbent",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/superabsorbent/",
+  "image_alts": [
+    "HydraLock SA Super Absorbent Dressing with Non-Adherent / Photo 1",
+    "HydraLock SA Super Absorbent Dressing with Non-Adherent / Photo 2",
+    "HydraLock SA Super Absorbent Dressing with Non-Adherent / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "3x3",
+      "60330",
+      "10/Box"
+    ],
+    [
+      "4x4",
+      "60440",
+      "10/Box"
+    ],
+    [
+      "6x10",
+      "60610",
+      "10/Box"
+    ],
+    [
+      "7.87x7.87",
+      "60770",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "HydraLock SA is a super absorbent dressing consisting of a non-adherent contact layer and a waterproof backing that prevents strikethrough. It rapidly absorbs wound exudate into the super absorbent polymer core in order to minimize the risk for maceration while supporting a moist wound environment conducive to autolytic debridement, normalization of wound bed temperature, and the formation of granulation tissue and epithelialization. HydraLock SA must be secured in place with tape or other preferred securement methods."
+  ],
+  "downloads": [
+    {
+      "label": "Download MSDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/HydraLocks-SA.pdf"
+    },
+    {
+      "label": "Download Sell Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/HydraLock_SA-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Super absorbent core for moderate to highly exudating wounds",
+    "Non-adherent contact layer won’t stick to wounds",
+    "Waterproof backing prevents strikethrough",
+    "Assists with moist wound healing and autolysis",
+    "Minimizes the risk of maceration",
+    "Supports formation of granulation tissue and epithelialization"
+  ],
+  "indications_intro": "For the management of moderate to heavily exudating partial to full thickness wounds, including:",
+  "indications": [
+    "pressure ulcers",
+    "leg ulcers",
+    "diabetic ulcers",
+    "surgical wounds",
+    "traumatic wounds",
+    "graft & donor sites",
+    "lacerations & abrasions"
+  ],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "Contact Layer & Waterproof Backing"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B01ETFIA5S"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "AquaRite Extra CMC™",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate®",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate® Ag",
+      "url": ""
+    }
+  ],
+  "notes": "The product title is split on the page: the H1 is 'HydraLock SA Super Absorbent Dressing with Non-Adherent' and the subtitle line under it continues 'Contact Layer & Waterproof Backing' (stored in other_sections); image alts use the truncated H1 text. H1 has no ™ while the breadcrumb shows 'HydraLock™ SA'. Sizes have NO unit marks on the page ('3x3', '4x4', '6x10', '7.87x7.87') - copied as shown. Download labels differ from other pages: 'Download MSDS Sheet' and 'Download Sell Sheet'; the MSDS filename is 'HydraLocks-SA.pdf' and both files are under /2025/09/. Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® - 'Calcium Alginate Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'."
+}

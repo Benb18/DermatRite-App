@@ -1,0 +1,99 @@
+{
+  "slug": "utiheal",
+  "url": "https://dermaritemedical.com/utiheal/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "UTIHeal Liquid Cranberry Urinary Tract Health",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Medical Foods",
+    "UTIHeal®"
+  ],
+  "category": "Medical Foods",
+  "subcategory": "",
+  "subcategory_url": "",
+  "image_alts": [
+    "UTIHeal Liquid Cranberry Urinary Tract Health / Photo 1",
+    "UTIHeal Liquid Cranberry Urinary Tract Health / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "30 OZ Bottle",
+      "PRO6000",
+      "4/Case"
+    ]
+  ],
+  "description": [
+    "UTI Heal is a medical food designed to create an ‘unfriendly’ environment that helps displace E. coli and other organisms from the urinary tract. The concentrated cranberry-based formula contains Vitamin C, D-Mannose, Erythritol and FOS (inulin) for a healthier urinary tract system. Use under medical supervision."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/UTIHeal-Liquid-Cranberry-SupplementRev00.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/UtiHeal_2pg_11.19_web.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Great taste and ready to serve",
+    "Helps prevent antibiotic resistance",
+    "1 ounce dose",
+    "Liquid formulation has better absorption than tablets",
+    "No known drug/food interactions",
+    "Low glycemic index – does not increase blood sugars",
+    "Thin liquid consistency",
+    "Soy, lactose and gluten free",
+    "May be administered orally or via feeding tube"
+  ],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "Liquid Cranberry - Helps Promote Urinary Tract Health"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GK1R3JZ"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "FiberHeal®",
+      "url": ""
+    },
+    {
+      "name": "ProHeal® Critical Care",
+      "url": ""
+    },
+    {
+      "name": "ProHeal® Protein Supplement",
+      "url": ""
+    }
+  ],
+  "notes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. Source oddity kept as-is: the description writes the name as two words, 'UTI Heal', while the H1 and breadcrumb write 'UTIHeal' / 'UTIHeal®'; the description uses curly single quotes around ‘unfriendly’. H1 has no ®. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'."
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "bordered-foam-fenestrated",
+  "url": "https://dermaritemedical.com/bordered-foam-fenestrated/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Bordered Foam Fenestrated Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Foams",
+    "Bordered Foam™ Fenestrated"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Foams",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/foams/",
+  "image_alts": [
+    "Bordered Foam Fenestrated Wound Dressing / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4” Round Fenestrated",
+      "00288E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "Bordered Foam™ is available in a round, fenestrated version with a radial slit and starburst opening for convenient application to tube sites."
+  ],
+  "downloads": [],
+  "key_benefits": [],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "With Radial Slit And Starburst Opening"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJTS5FZ"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "Bordered Foam™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    }
+  ],
+  "notes": "Short page: no download links, no Key Benefits section, no Indications section. Subtitle line under the H1 stored in other_sections. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'."
+}

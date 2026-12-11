@@ -1,0 +1,91 @@
+{
+  "slug": "flexpress-2-lite",
+  "url": "https://dermaritemedical.com/flexpress-2-lite/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "FlexPress 2 Lite Two Layer Compression Bandage System",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Compression",
+    "FlexPress 2 Lite™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Compression",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/compression/",
+  "image_alts": [
+    "FlexPress 2 Lite Two Layer Compression Bandage System / Photo 1",
+    "FlexPress 2 Lite Two Layer Compression Bandage System / Photo 2",
+    "FlexPress 2 Lite Two Layer Compression Bandage System / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "--",
+      "79200",
+      "4 Kits/Case"
+    ]
+  ],
+  "description": [
+    "FlexPress 2 Lite, part of the DermaPress Compression Systems line, is a complete bandage kit consisting of 1 foam padding bandage and 1 cohesive compression bandage. FlexPress 2 Lite may be worn for up to 7 days, providing effective compression for the management of edema related to venous leg ulcers and associated conditions with adequate arterial circulation and ankle circumference.",
+    "Includes:\nLayer 1 – Foam Padding Bandage (4”x 3.8yds.) (10cm x 3.5m) – Soft and absorbent. Protects bony prominences from excessive pressure.\nLayer 2 – Compression Bandage (4”x 5.5yds.) (10cm x 5m) – stretched Provides gentle compression.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexpressPress-2Lite-2-Layers-Bandage.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-Lite-2_1.6.20_DR.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Provides light to moderate compression of lower leg to assist with edema management and venous blood return",
+    "Absorbent for exudate management",
+    "All-in-one kit to expedite dressing changes",
+    "May be safely worn for up to 7 days",
+    "2 layer system is slimmer, cooler and fits more easily into standard or orthotic footwear"
+  ],
+  "indications_intro": "For the management of edema related to venous leg ulcers and associated conditions.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B0DV5QWSWJ"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "FlexPress4™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite C™",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'FlexPress 2 Lite™'. Size cell is literally '--' on the page. The second description paragraph is one paragraph with line breaks: bold 'Includes:' then the two Layer lines; the breaks are kept as '\\n' inside the single string. Source wording copied as-is and possibly a typo: 'Layer 2 – Compression Bandage (4”x 5.5yds.) (10cm x 5m) – stretched Provides gentle compression.' Dimensions use a curly quote (”) with a space after the x ('4”x 3.8yds.'). Indications is a single paragraph (stored in indications_intro). SDS filename is 'FlexpressPress-2Lite-2-Layers-Bandage.pdf'. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite™ - 'Unna Boot Dressing with Zinc'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'."
+}

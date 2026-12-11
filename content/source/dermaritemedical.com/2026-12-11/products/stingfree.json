@@ -1,0 +1,113 @@
+{
+  "slug": "stingfree",
+  "url": "https://dermaritemedical.com/stingfree/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "StingFree Alcohol-Free Liquid Skin Prep",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Skin Prep",
+    "StingFree™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Skin Prep",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/skin-prep/",
+  "image_alts": [
+    "StingFree Alcohol-Free Liquid Skin Prep / Photo 1",
+    "StingFree Alcohol-Free Liquid Skin Prep / Photo 2",
+    "StingFree Alcohol-Free Liquid Skin Prep / Photo 3",
+    "StingFree Alcohol-Free Liquid Skin Prep / Photo 4",
+    "StingFree Alcohol-Free Liquid Skin Prep / Photo 5"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2 oz Spray",
+      "00236",
+      "12/Case"
+    ],
+    [
+      "Pads",
+      "00237",
+      "50/Box 500/Case"
+    ],
+    [
+      "1mL Wand",
+      "11238",
+      "25 Wands/Box"
+    ],
+    [
+      "3mL Wand",
+      "11239",
+      "25 Wands/Box"
+    ]
+  ],
+  "description": [
+    "New formulation – now dries faster and with improved protection! StingFree offers no-sting, alcohol-free protection for up to 72 hours. Forms a quick-drying transparent protective film between skin and contaminants. Aids in the prevention of skin maceration."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Sting-Free-Rev-03.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/StingFree-Sell-Sheet_5.20.21_DR.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Provides up to 72-hours of protection",
+    "Will not clog incontinence briefs or absorbent pads",
+    "Wand specific: Convenient; precise application",
+    "Wand specific: Easy-to-use, wand prevents contact with gloved hand",
+    "Wand specific: May be used with silicone adhesive dressings"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "Protect periwound skin.",
+    "To protect against excessive moisture due to wound exudate, tube drainage or incontinence.",
+    "To prevent skin stripping from adhesives.",
+    "To decrease friction damage over bony prominences.",
+    "To form an extra barrier over intact skin in fragile areas as seen with Stage 1 pressure ulcers, suspected Deep Tissue Injury and blood blisters."
+  ],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery - no heading on page]",
+      "paragraphs": [
+        "How to Use DermaRite's StingFree Spray",
+        "https://www.youtube.com/watch?v=0Y-xtbVnvz8"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B01MYU55N2"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaPrep™",
+      "url": ""
+    }
+  ],
+  "notes": "Gallery has 6 slides: 5 photos plus a YouTube video as slide 6 (thumbnail alt 'YouTube Icon'); the video title and watch URL are in other_sections. In the description the words 'New formulation' are bold (strong) on the page; the space between 'New formulation' and the dash is assumed from the snapshot's element boundary. Indications has a list only, no intro paragraph. Sizes table mixes formats (spray, pads, wands); the Pads packaging cell reads '50/Box 500/Case' in one cell (may be two lines on the page). H1 has no ™ while the breadcrumb shows 'StingFree™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related item (1 card) has no URL in the snapshot; its subtitle is: DermaPrep™ - 'Liquid Barrier Skin Prep/Protectant'."
+}

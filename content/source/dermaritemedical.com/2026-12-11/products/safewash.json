@@ -1,0 +1,98 @@
+{
+  "slug": "safewash",
+  "url": "https://dermaritemedical.com/safewash/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "SafeWash Sterile Saline Wound Wash",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Cleansers",
+    "SafeWash™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Cleansers",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/wound-cleansers/",
+  "image_alts": [
+    "SafeWash Sterile Saline Wound Wash / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "7.4 OZ",
+      "00245",
+      "12/Case"
+    ]
+  ],
+  "description": [
+    "SafeWash is a sterile saline wound wash spray containing 0.9% sodium chloride. Delivers safe irrigation pressure to remove bacteria and debris painlessly. Revolutionary point-and-spray technology sprays even upside down. Preservative free and drug free. Contains no CFC`s."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Safe-Wash.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Safewash-Saline-Comp.-SS.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Helps dislodge bacteria and debris",
+    "Can be used upside down for hard to reach places",
+    "Gentle and painless"
+  ],
+  "indications_intro": "To cleanse wounds, scrapes, and minor burns.",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "Key Features:",
+      "paragraphs": [],
+      "items": [
+        "Point and spray technology",
+        "Non-stinging",
+        "Preservative and drug free"
+      ]
+    },
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Before use, expel a short stream of SafeWash™ Saline to clear nozzle."
+      ],
+      "items": [
+        "STEP 1 To dispense, simply aim nozzle and press.",
+        "STEP 2 Flush affected area with SafeWash™ Saline. Adjust distance as necessary.",
+        "STEP 3 Reapply as often as needed or as directed by a qualified health professional."
+      ]
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJTS5KD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "Adhesive Tape Remover Pads",
+      "url": ""
+    }
+  ],
+  "notes": "Page order of headed sections: Key Features: (in other_sections), Key Benefits:, Indications:, Additional Information: (in other_sections). Indications is a single paragraph with no list, stored in indications_intro. Source oddity kept as-is: description ends 'Contains no CFC`s.' with a backtick instead of an apostrophe. H1 has no ™ ('SafeWash Sterile Saline Wound Wash') while the breadcrumb and body text show 'SafeWash™'. Breadcrumb subcategory label is 'Cleansers' but its URL slug is /wound-care/wound-cleansers/. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related item (1 card) has no URL in the snapshot; its subtitle is: Adhesive Tape Remover Pads - 'Removes Medical Adhesive Tape & Residue Easily'."
+}

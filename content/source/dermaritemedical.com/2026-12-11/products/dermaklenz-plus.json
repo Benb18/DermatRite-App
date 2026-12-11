@@ -1,0 +1,124 @@
+{
+  "slug": "dermaklenz-plus",
+  "url": "https://dermaritemedical.com/dermaklenz-plus/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaKlenz PLUS Antimicrobial Wound Cleanser",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Cleansers",
+    "DermaKlenz™ PLUS"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Cleansers",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/wound-cleansers/",
+  "image_alts": [
+    "DermaKlenz PLUS Antimicrobial Wound Cleanser / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "8 OZ",
+      "00257",
+      "6/Case"
+    ]
+  ],
+  "description": [
+    "DermaKlenz™ PLUS is a gentle, antimicrobial spray cleanser that helps prevent infections* and promotes healing. Contains a non-cytotoxic concentration of hypochlorous acid (HOCL), similar to what is produced in the human immune system.",
+    "* Physical wound irrigation and physical removal of microorganisms help create and promote the optimal healing environment for minor skin irritations."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaKlenz-Plus-SDS.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaKlenzPlus_6.27.24.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Removes debris and foreign material",
+    "Removes bioburden to promote healing",
+    "Reduces odor",
+    "No rinsing necessary",
+    "Ideal for sensitive skin"
+  ],
+  "indications_intro": "For hygienic management of wounds such as Stage I-IV pressure injuries, partial and full thickness wounds, diabetic foot and leg ulcers, post-surgical wounds, first and second-degree burns, grafted and donor sites, and minor irritations of the skin, in addition to moistening and lubricating absorbent wound dressings prior to removal.",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery - no heading on page]",
+      "paragraphs": [
+        "DermaKlenz Plus Video final",
+        "https://www.youtube.com/watch?v=QIpB2vRl9Bk"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Key Ingredients:",
+      "paragraphs": [
+        "Ionized water (99.918%), Sodium chloride (0.06%), Hypochlorous acid (0.018%), Hypochlorite ion (0.004%)."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Directions for Use",
+      "paragraphs": [
+        "Apply DermaKlenz™ PLUS Antimicrobial Wound Cleanser directly on and around the wound to remove dirt and debris. Thoroughly clean the wound.\nApplication tips: spray DermaKlenz™ PLUS directly on the wound, or on a gauze pad for wound cleansing."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Warnings & Side Effects",
+      "paragraphs": [
+        "Warning: Not for injection. For external use only. Keep out of the reach of children.\nPossible side effects: there may be a temporary burning or stinging sensation when first applied to broken skin. Do not use in case of known hypersensitivity or intolerance to any constituent."
+      ],
+      "items": []
+    },
+    {
+      "heading": "Storage, Handling & Disposal",
+      "paragraphs": [
+        "Store at room temperature in the original sealed container away from direct sunlight and heat. Do not freeze. Do not use after expiration date. No special handling or disposal considerations required.",
+        "Reorder #00257 | UPC 714196002570 | Rx only | Made in USA | Distributed by SionBrands LLC"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
+      "items": [
+        "01 What is the active ingredient?",
+        "02 How do I use DermaKlenz PLUS Antimicrobial Wound Cleanser?",
+        "03 Will it sting?",
+        "04 Can it help remove dressings?",
+        "05 How should it be stored?"
+      ]
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B0DGMTKKQ9"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [],
+  "notes": "No subtitle under the H1. H1 has no ™ ('DermaKlenz PLUS ...') while breadcrumb and body text use 'DermaKlenz™ PLUS' - copied as shown. Image gallery has 1 photo plus a YouTube video slide (thumbnail alt 'YouTube Icon'); video title and watch URL stored in other_sections. Indications is a single paragraph (stored in indications_intro). In 'Directions for Use' and 'Warnings & Side Effects' each section is one paragraph containing a line break; the break is kept as '\\n' inside the single string. The last line under 'Storage, Handling & Disposal' ('Reorder #00257 | UPC ...') is a separate paragraph with no heading of its own. FAQ is a collapsed accordion: 5 numbered questions visible, answers not in the snapshot. No 'You may also like' section on this page (only 'Recently viewed items', which is browser-session content and was not recorded). Purchase options: only Patients & Caregivers has a link."
+}

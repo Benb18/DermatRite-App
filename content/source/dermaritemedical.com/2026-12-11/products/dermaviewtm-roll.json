@@ -1,0 +1,116 @@
+{
+  "slug": "dermaviewtm-roll",
+  "url": "https://dermaritemedical.com/dermaviewtm-roll/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Dermaview Roll Semipermeable Transparent Adhesive Film Roll",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Transparent Films",
+    "Dermaview™ Roll"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Transparent Films",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/transparent-films/",
+  "image_alts": [
+    "Dermaview Roll Semipermeable Transparent Adhesive Film Roll / Photo 1",
+    "Dermaview Roll Semipermeable Transparent Adhesive Film Roll / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2\"x11 yds.",
+      "15211",
+      "1 Roll/Box"
+    ],
+    [
+      "4\"x11 yds.",
+      "15411",
+      "1 Roll/Box"
+    ]
+  ],
+  "description": [
+    "Use to secure and monitor primary wound dressing. Available in two widths. Easy-release S-curve liner for convenient application. Waterproof.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermaview-4.22.21-updated.pdf"
+    }
+  ],
+  "key_benefits": [],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "With Grid And Easy Release Liner"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GK3SJXL"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaView II™",
+      "url": ""
+    },
+    {
+      "name": "DermaView II™ Island",
+      "url": ""
+    },
+    {
+      "name": "DermaView™",
+      "url": ""
+    },
+    {
+      "name": "ComfiTape™ Silicone Adhesive Tape",
+      "url": ""
+    },
+    {
+      "name": "Oil Emulsion Wound Dressing",
+      "url": ""
+    },
+    {
+      "name": "Petrolatum Gauze",
+      "url": ""
+    },
+    {
+      "name": "RiteFix™",
+      "url": ""
+    },
+    {
+      "name": "StayStrips™",
+      "url": ""
+    },
+    {
+      "name": "Xeroform",
+      "url": ""
+    }
+  ],
+  "notes": "Sparse page: NO 'Key Benefits', NO 'Indications' and no other headed sections - only H1 + subtitle, 2 photos, sizes table, two description paragraphs, one download, purchase options and related products. Only an SDS download (no Sales Sheet); the SDS URL is the same file as on the DermaView page (Dermaview-4.22.21-updated.pdf). Spelling 'Dermaview' (lowercase v) is used in the H1, breadcrumb and image alts on this page; H1 has no ™ while the breadcrumb shows 'Dermaview™ Roll'. URL slug is 'dermaviewtm-roll'. Sizes use straight double quotes (\"). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 9 cards, not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView II™ Island - 'Transparent Film Dressing with Pad'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+}

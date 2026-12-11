@@ -1,0 +1,126 @@
+{
+  "slug": "dermaginate",
+  "url": "https://dermaritemedical.com/dermaginate/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaGinate Calcium Alginate Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Alginates",
+    "DermaGinate®"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Alginates",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/alginates/",
+  "image_alts": [
+    "DermaGinate Calcium Alginate Dressing / Photo 1",
+    "DermaGinate Calcium Alginate Dressing / Photo 2",
+    "DermaGinate Calcium Alginate Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "00260E",
+      "10/Box"
+    ],
+    [
+      "4.25”x4.25”",
+      "00270E",
+      "10/Box"
+    ],
+    [
+      "4”x8”",
+      "00272E",
+      "5/Box"
+    ],
+    [
+      "12” Rope",
+      "00275E",
+      "5/Box"
+    ],
+    [
+      "12” Fluffy Rope",
+      "00274E",
+      "5/Box"
+    ]
+  ],
+  "description": [
+    "DermaGinate is a calcium alginate wound dressing for moderate to highly exudating wounds. Conforms readily to any wound bed. Gels on contact with moisture. Highly absorbent. Assists in maintaining a moist wound healing environment. Derived from natural seaweed."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermaginate.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinate-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Absorbs exudate while minimizing the risk of maceration",
+    "Supports moist wound healing and autolytic debridement",
+    "Biocompatible",
+    "Hemostatic",
+    "Conforms easily",
+    "Not made with natural rubber latex"
+  ],
+  "indications_intro": "Primary dressing for moderate to highly exudating wounds, including:",
+  "indications": [
+    "Pressure ulcers",
+    "Leg ulcers",
+    "Diabetic ulcers",
+    "Surgical wounds",
+    "Donor sites",
+    "Lacerations and abrasions"
+  ],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery, slide 4 / 4 - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's DermaGinate Wound Dressing",
+        "https://www.youtube.com/watch?v=9ae22vY_oj8"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B01HLC7PJS"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "AquaRite Extra CMC™",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate® Ag",
+      "url": ""
+    },
+    {
+      "name": "HydraLock™ SA",
+      "url": ""
+    }
+  ],
+  "notes": "Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks; rows 4 and 5 are rope formats ('12” Rope', '12” Fluffy Rope'). Table row order copied as shown (00275E before 00274E). 'Not made with natural rubber latex' appears here as a Key Benefits bullet. H1 reads '... Calcium Alginate Dressing' while the browser page title reads '... Calcium Alginate Wound Dressing'. 'highly exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ®; breadcrumb short name is 'DermaGinate®'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'."
+}

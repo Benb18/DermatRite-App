@@ -1,0 +1,137 @@
+{
+  "slug": "dermafoam",
+  "url": "https://dermaritemedical.com/dermafoam/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaFoam Waterproof Foam Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Foams",
+    "DermaFoam™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Foams",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/foams/",
+  "image_alts": [
+    "DermaFoam Waterproof Foam Wound Dressing / Photo 1",
+    "DermaFoam Waterproof Foam Wound Dressing / Photo 2",
+    "DermaFoam Waterproof Foam Wound Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "00290E",
+      "10/Box"
+    ],
+    [
+      "4”x4.25”",
+      "00291E",
+      "10/Box"
+    ],
+    [
+      "6”x6”",
+      "00292E",
+      "10/Box"
+    ],
+    [
+      "Heel/Elbow",
+      "00293E",
+      "5/Box"
+    ]
+  ],
+  "description": [
+    "DermaFoam is a highly absorbent, waterproof sterile foam dressing suitable for moderate to highly exudating wounds. Foam is bonded to a semi-permeable polyurethane outer film that allows the wound to breathe while maintaining an ideal moist wound environment. The outer layer also helps prevent bacterial contamination. Conforms easily to awkward-to-dress areas. Protects and cushions the wound."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-Comp.-SS.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Supports moist wound healing and autolytic debridement",
+    "Excellent exudate management to minimize maceration",
+    "Supports normalization of wound bed temperature",
+    "Absorption, support and cushioning help manage",
+    "hypergranulation tissue",
+    "Not made with natural rubber latex"
+  ],
+  "indications_intro": "A primary dressing that may be used for the management of acute or chronic partial and full thickness wounds/ulcers with moderate to heavy exudate.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJTS976"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "Bordered Foam™",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™ Tracheostomy",
+      "url": ""
+    },
+    {
+      "name": "DermaLevin®",
+      "url": ""
+    },
+    {
+      "name": "HydraFoam™",
+      "url": ""
+    }
+  ],
+  "notes": "SOURCE ODDITY in Key Benefits, copied exactly as the page shows it: items 4 and 5 ('Absorption, support and cushioning help manage' / 'hypergranulation tissue') are TWO separate list items on the page but read as one sentence broken across two bullets; not merged. 'Indications:' is a single paragraph with no list, stored in indications_intro. 'Not made with natural rubber latex' appears here as a Key Benefits bullet, not as a description paragraph. Size cells use curly quotes (”) as inch marks; row 4 size is the text 'Heel/Elbow' with no dimensions. 'highly exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaFoam™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+}

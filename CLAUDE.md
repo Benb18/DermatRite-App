@@ -16,7 +16,9 @@ camera later.
 - Wizard: the user answers questions about the wound and gets suggested DermaRite dressings.
 - Browse: a searchable catalogue. The iPad screenshot shows 21 categories; they are in
   `content/content.json`. Treat that list as copied from a screenshot, not as an approved list.
-- iPhone and iPad only, English only, free. Last version 4.2.7, 17 May 2022.
+- iPhone and iPad version: English only, free. Last version 4.2.7, 17 May 2022.
+- An Android version is also listed on Google Play (`com.dermarite.android`, developer
+  "DermaRite Industries", updated 23 August 2023; checked 11 December 2026).
 - Product and image updates shipped as new app versions, so content was probably bundled.
 - The listing is under DermaRite Industries, LLC. That company's website says it is no longer
   operating. Whether the Apple developer account and the app rights moved to Sion is an open
@@ -52,7 +54,8 @@ UX gaps visible in these screens (things to fix in the rebuild):
   wizard suggested the product.
 
 The product texts and sizes in the screenshots are DermaRite's existing content. Do not type
-them into the content file from the pictures; wait for DermaRite's file and approval.
+them into the content file from the pictures. Product content now comes from the public site as
+a draft (see Structure); it still needs DermaRite's approval before release.
 
 Not known: who built the old app, what it was built with, and where its source code is.
 This repository does not depend on it.
@@ -60,8 +63,12 @@ This repository does not depend on it.
 ## Hard rules
 
 - Never invent clinical content. No wizard questions, rules, product claims, indications,
-  sizes or regulatory statements unless they come from a file DermaRite supplied. If content is
-  missing, leave it empty and say so.
+  sizes or regulatory statements unless they come from a file DermaRite supplied or from the
+  saved pages of DermaRite's own site. If content is missing, leave it empty and say so.
+- Do not correct or rewrite the site's product text here. Fixes go to DermaRite as a list
+  (`docs/site-research.md`) and come back as approved content.
+- The draft notice stays on the Browse and product screens until `status` in the catalogue file
+  is `approved`.
 - Content ships only after a named clinical owner at DermaRite approves it. Record that in
   `approvedBy` and `approvedOn` in the content file.
 - The disclaimer in `content/content.json` is copied from the current App Store listing. It
@@ -81,14 +88,22 @@ This repository does not depend on it.
 - `src/data/wizard.ts` - rule matching. A rule matches when every answer it lists equals the
   user's answer.
 - `src/screens/` - Home, Wizard, Browse, Info (Help and About).
-- `src/theme.ts` - placeholder colours until the approved brand palette arrives.
+- `content/site-catalog.draft.json` - DRAFT catalogue of 60 products copied from
+  dermaritemedical.com on 11 December 2026 (sizes, reorder numbers, descriptions, benefits,
+  indications, file links). Built by `scripts/build-site-catalog.mjs` from the page files in
+  `content/source/`. The Browse screen reads it and shows a draft notice on every screen.
+- `src/data/siteCatalog.ts` - model and grouping for that draft catalogue.
+- `src/theme.ts` - colours sampled from the site and the 2026 catalog. See
+  `docs/design-language.md`. Fonts are not verified; the app uses the system font.
+- `docs/site-research.md` - what was collected from the site, and the errors in the source text
+  that DermaRite must review.
 - `App.tsx` - in-memory navigation for the skeleton. Move to Expo Router when building real
   screens.
 
 ## Planned improvements, in order
 
-1. Load the real product list and wizard rules once DermaRite supplies them.
-2. Product pages with images, sizes and item numbers, and search across products.
+1. Get the wizard rules from DermaRite, and their approval of the draft catalogue.
+2. Product images, and links from product pages to the SDS and sales sheet files.
 3. Wizard: progress indicator, back step, a results page that explains why each dressing matched.
 4. Accessibility: text scaling, contrast, 44pt touch targets, screen-reader labels.
 5. Content updates without a store release.

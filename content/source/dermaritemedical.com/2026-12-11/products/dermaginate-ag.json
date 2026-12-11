@@ -1,0 +1,132 @@
+{
+  "slug": "dermaginate-ag",
+  "url": "https://dermaritemedical.com/dermaginate-ag/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaGinate Ag Alginate Dressing with Silver",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Alginates",
+    "DermaGinate® Ag"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Alginates",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/alginates/",
+  "image_alts": [
+    "DermaGinate Ag Alginate Dressing with Silver / Photo 1",
+    "DermaGinate Ag Alginate Dressing with Silver / Photo 2",
+    "DermaGinate Ag Alginate Dressing with Silver / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "00520E",
+      "10/Box"
+    ],
+    [
+      "4”x5”",
+      "00525E",
+      "10/Box"
+    ],
+    [
+      "4”x8”",
+      "00535E",
+      "5/Box"
+    ],
+    [
+      "12” Rope",
+      "00530E",
+      "5/Box"
+    ]
+  ],
+  "description": [
+    "DermaGinate/Ag is an alginate wound dressing with antibacterial silver for moderate to highly exudating wounds. For use on infected wounds or wounds suspected of infection. Highly absorbent. Conforms readily to any wound bed."
+  ],
+  "downloads": [],
+  "key_benefits": [
+    "Absorbs moderate to heavy exudate",
+    "Allows for intact removal of gelled alginate",
+    "Assists with moist wound healing and autolysis",
+    "Assists with bioburden management of infected wounds",
+    "Silver protects against microbial contamination of the dressing, helping to control odor",
+    "White to off-white color won’t mask exudate assessment"
+  ],
+  "indications_intro": "A primary dressing for the management of moderate to heavily exudating partial to full thickness wounds, including:",
+  "indications": [
+    "postoperative wounds",
+    "trauma wounds",
+    "pressure ulcers",
+    "leg ulcers",
+    "diabetic ulcers",
+    "grafts",
+    "donor sites"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "AquaRite Extra CMC™",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate®",
+      "url": ""
+    },
+    {
+      "name": "HydraLock™ SA",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaSyn® Ag",
+      "url": ""
+    },
+    {
+      "name": "SilverDerm 7®",
+      "url": ""
+    }
+  ],
+  "notes": "NO download links on this page (no SDS Sheet, no Sales Sheet link in the content area); downloads left empty. Naming differs within the page, copied as shown: H1 'DermaGinate Ag Alginate Dressing with Silver', description 'DermaGinate/Ag' (with slash), breadcrumb 'DermaGinate® Ag', browser page title '... Alginate Dressing with Antibacterial Silver'. Breadcrumb subcategory is 'Alginates' (other silver products sit under 'Silver Dressings'). Indications list items are lowercase. Size cells use curly quotes (”); row 4 is '12” Rope'. Table row order copied as shown (00535E before 00530E). 'highly exudating' / 'heavily exudating' copied as shown. No subtitle line under the H1. No video in the gallery. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® - 'Calcium Alginate Dressing'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+}

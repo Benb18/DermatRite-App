@@ -1,0 +1,92 @@
+{
+  "slug": "dermaprep",
+  "url": "https://dermaritemedical.com/dermaprep/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaPrep Liquid Barrier Skin Prep Protectant",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Skin Prep",
+    "DermaPrep™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Skin Prep",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/skin-prep/",
+  "image_alts": [
+    "DermaPrep Liquid Barrier Skin Prep Protectant / Photo 1",
+    "DermaPrep Liquid Barrier Skin Prep Protectant / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "Pads",
+      "81050",
+      "50/Box 1000/Case"
+    ]
+  ],
+  "description": [
+    "DermaPrep Liquid Barrier Skin Protectant forms a long-lasting waterproof film designed to shield peri-wound skin from bodily fluids, adhesives, and frictional forces. It helps reduce the risk of pain and skin damage during tape and adhesive removal."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaPrep.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaPrep-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Applies and removes easily",
+    "Improves dressing adhesion",
+    "Reduces the risk of skin trauma during tape and adhesive removal"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "To protect against excessive moisture due to wound exudate, tube drainage or incontinence.",
+    "To prevent skin stripping from adhesives.",
+    "To decrease friction damage over bony prominences.",
+    "To form an extra barrier over intact skin in fragile areas as seen with Stage 1 pressure ulcers, suspected Deep Tissue Injury and blood blisters."
+  ],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery - no heading on page]",
+      "paragraphs": [
+        "How to Use DermaRite's DermaPrep Liquid Skin Prep",
+        "https://www.youtube.com/watch?v=h945b_umtEk"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B072W7X4J3"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "StingFree™",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. H1 has no ™ ('DermaPrep Liquid Barrier Skin Prep Protectant') while the breadcrumb shows 'DermaPrep™'; the description says 'DermaPrep Liquid Barrier Skin Protectant' (without 'Prep') - copied as shown. Image gallery has 2 photos plus a YouTube video slide (thumbnail alt 'YouTube Icon'); video title and watch URL stored in other_sections. Packaging cell reads '50/Box 1000/Case' as a single cell in the snapshot (probably two lines on the page: '50/Box' and '1000/Case'). Indications has a list only, no intro paragraph. Purchase options: only Patients & Caregivers has a link. Related card is not a link; subtitle: StingFree™ - 'Alcohol-Free Liquid Skin Prep & Shield'."
+}

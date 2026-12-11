@@ -1,0 +1,89 @@
+{
+  "slug": "prevadrm-vitamin-repair",
+  "url": "https://dermaritemedical.com/prevadrm-vitamin-repair/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "PrevaDRM™ Vitamin Repair",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "PrevaDRM Skin Care",
+    "PREVADRM™ Vitamin Repair"
+  ],
+  "category": "PrevaDRM Skin Care",
+  "subcategory": "",
+  "subcategory_url": "",
+  "image_alts": [
+    "PrevaDRM™ Vitamin Repair / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4 oz",
+      "00101",
+      "24/Case"
+    ]
+  ],
+  "description": [],
+  "downloads": [
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2026/10/PrevaDRM-Vitamin-Repair-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Six ingredients. Maximum intention. Minimal complexity",
+    "Ointment-level protection",
+    "Forms an occlusive barrier that seals out wetness and shields irritated skin",
+    "Easy to apply, with the comfortable feel of a cream",
+    "Water-free, concentrated formula provides long-lasting protection",
+    "Light, pleasant fragrance"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "For prevention and treatment of skin damage caused by exposure to incontinence.",
+    "Reduces risk of Incontinence-Associated Dermatitis by blocking irritants and moisture.",
+    "Protects chafed skin or minor irritation associated with diaper rash."
+  ],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "White petrolatum ointment skin protectant enriched with vitamins A & D"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Key Features:",
+      "paragraphs": [],
+      "items": [
+        "White petrolatum ointment",
+        "Enriched with Vitamins A & D, lanolin, light mineral oil, lavender oil",
+        "A minimalist formula featuring six essential, thoughtfully selected ingredients and no unnecessary additives"
+      ]
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [],
+  "notes": "PrevaDRM Skin Care page: same template as wound care, no drug facts / ingredients / directions sections on the page. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/prevadrm-skin-care/. Last breadcrumb item is in capitals ('PREVADRM™ Vitamin Repair') while the H1 is 'PrevaDRM™ Vitamin Repair'. There is NO description paragraph on this page (description empty) - the content area starts with the Sales Sheet download; the only prose is the subtitle under the H1, stored in other_sections. Only ONE download (Sales Sheet); no SDS Sheet link. Page order of headed sections: Key Features: (other_sections), Key Benefits:, Indications: (list only, no intro paragraph). There is NO 'You may also like' section on this page (related empty). The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot."
+}

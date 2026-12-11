@@ -1,0 +1,128 @@
+{
+  "slug": "silverderm-7",
+  "url": "https://dermaritemedical.com/silverderm-7/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Contact Layers",
+    "SilverDerm 7®"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Contact Layers",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/contact-layers/",
+  "image_alts": [
+    "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing / Photo 1",
+    "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing / Photo 2",
+    "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "4\"x4\"",
+      "00550E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "SilverDerm 7® Antimicrobial Wound Contact Silver Dressings are sterile, porous, non-adherent, knitted nylon dressings plated with approximately 99% elemental silver and 1% silver oxide. SilverDerm 7 delivers antimicrobial silver ions in the dressing when activated by moisture. The silver ions kill wound bacteria held in the dressing and provides an antimicrobial barrier from bacterial penetration which may help reduce infection.",
+    "Allows exudate to flow from wounds into secondary dressing.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/SilverDerm7.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/SilverDerm-7-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Kills wound bacteria in the dressing.",
+    "Control of wound bacteria may reduce the risk of wound infection.",
+    "Reduces pain during dressing changes.",
+    "May be used for up to 7 days."
+  ],
+  "indications_intro": "For the management of infected and/or painful partial and full thickness wounds, including:",
+  "indications": [
+    "Traumatic wounds",
+    "Surgical wounds",
+    "Donor and graft sites",
+    "Incisions",
+    "Stage I-IV dermal ulcers (vascular, venous, pressure, and diabetic)",
+    "1st and 2nd degree burns",
+    "Orthopedic external pin sites",
+    "Vascular access or peripheral IV sites",
+    "Wound drain sites"
+  ],
+  "other_sections": [
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Non absorbent."
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate® Ag",
+      "url": ""
+    },
+    {
+      "name": "DermaSyn® Ag",
+      "url": ""
+    },
+    {
+      "name": "ComfiTel™",
+      "url": ""
+    }
+  ],
+  "notes": "Description is three paragraphs. H1 has no ® ('SilverDerm 7 ...') while the breadcrumb and first paragraph show 'SilverDerm 7®'. Source grammar kept as-is: 'The silver ions kill ... and provides an antimicrobial barrier'. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (8 cards) have no URLs in the snapshot; their subtitles are: ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; ComfiTel™ - 'Silicone Contact Layer Dressing'."
+}

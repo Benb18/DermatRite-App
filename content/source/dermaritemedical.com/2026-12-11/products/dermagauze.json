@@ -1,0 +1,118 @@
+{
+  "slug": "dermagauze",
+  "url": "https://dermaritemedical.com/dermagauze/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaGauze Hydrogel Impregnated Gauze Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Gauzes",
+    "DermaGauze™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Gauzes",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/gauzes/",
+  "image_alts": [
+    "DermaGauze Hydrogel Impregnated Gauze Dressing / Photo 1",
+    "DermaGauze Hydrogel Impregnated Gauze Dressing / Photo 2",
+    "DermaGauze Hydrogel Impregnated Gauze Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2\"x2\"",
+      "00240E",
+      "15/Box"
+    ],
+    [
+      "4\"x4\"",
+      "00250E",
+      "15/Box"
+    ]
+  ],
+  "description": [
+    "DermaGauze is a sterile gauze dressing impregnated with DermaSyn, our vitamin E enriched hydrogel wound dressing. Convenient for gentle packing of dry to minimally exudating wounds with depth. Assists in autolytic debridement, softening eschar and necrotic tissue."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGauze.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGauze-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Facilitates moist wound healing",
+    "Effective once-per-day replacement for saline gauze dressings",
+    "Supports autolytic debridement",
+    "One-piece removal"
+  ],
+  "indications_intro": "A primary dressing that may be used for the management of acute or chronic partial and full thickness wounds/ ulcers that are dry or have minimal exudate and wounds with tunneling or sinus tracts.",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[video in image gallery, slide 4 / 4 - no heading on page]",
+      "paragraphs": [
+        "How to Apply DermaRite's DermaGauze Wound Dressing",
+        "https://www.youtube.com/watch?v=dkELlTrIX7U"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B006HMJ51U"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "AquaDerm™",
+      "url": ""
+    },
+    {
+      "name": "DermaSyn® Ag",
+      "url": ""
+    },
+    {
+      "name": "Bordered Gauze",
+      "url": ""
+    },
+    {
+      "name": "Oil Emulsion Wound Dressing",
+      "url": ""
+    },
+    {
+      "name": "Petrolatum Gauze",
+      "url": ""
+    },
+    {
+      "name": "Sterile Bordered Gauze™",
+      "url": ""
+    },
+    {
+      "name": "Xeroform",
+      "url": ""
+    }
+  ],
+  "notes": "'Indications:' is a single paragraph with no list, stored in indications_intro. Source spacing copied exactly: 'wounds/ ulcers' (space after the slash). Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use straight quotes (\") as inch marks on this page. Breadcrumb subcategory is 'Gauzes' although the product is a hydrogel-impregnated gauze (aquaderm page lists it as related under Hydrogels). 'minimally exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaGauze™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; Bordered Gauze - 'Gauze Dressing with Adhesive Border'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+}

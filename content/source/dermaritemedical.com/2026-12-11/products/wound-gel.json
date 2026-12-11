@@ -1,0 +1,110 @@
+{
+  "slug": "wound-gel",
+  "url": "https://dermaritemedical.com/wound-gel/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Wound Gel",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Hydrogels",
+    "Wound Gel"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Hydrogels",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/hydrogels/",
+  "image_alts": [
+    "Wound Gel / Photo 1"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "1 oz. Tube",
+      "11245",
+      "72/Case"
+    ]
+  ],
+  "description": [
+    "DermaRite Medical Wound Gel is a non-sterile hydrogel intended to maintain a moist environment by donating moisture to dry or minimally exudating wounds."
+  ],
+  "downloads": [
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2026/08/Wound-Gel-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Soothing gel is non-irritating",
+    "Viscous, non-oily texture makes it easy to apply",
+    "Supports moist wound healing and autolytic debridement"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "Pressure Ulcers Stage 2, 3, 4",
+    "Partial and full thickness wounds"
+  ],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "Carbomer, Paraben & CHG free"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Key Features:",
+      "paragraphs": [],
+      "items": [
+        "Carbomer-free",
+        "CHG-free",
+        "Paraben-free",
+        "Non-cytotoxic formulation",
+        "Not made with natural rubber latex"
+      ]
+    },
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Wear Time: Up to 3 days"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "AquaDerm™",
+      "url": ""
+    },
+    {
+      "name": "DermaGauze™",
+      "url": ""
+    },
+    {
+      "name": "DermaSyn® Ag",
+      "url": ""
+    }
+  ],
+  "notes": "This page has a subtitle line under the H1 ('Carbomer, Paraben & CHG free'), stored in other_sections. Only ONE download on this page (Sales Sheet); there is no SDS Sheet link. Page order of headed sections: Key Features: (other_sections), Key Benefits:, Indications: (list only, no intro paragraph), Additional Information: (other_sections). In Additional Information the label 'Wear Time:' is bold (strong) on the page; the space after the colon is assumed from the snapshot's element boundary. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'."
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "dermasyn-ag",
+  "url": "https://dermaritemedical.com/dermasyn-ag/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaSyn Ag Antibacterial Silver Wound Gel",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Silver Dressings",
+    "DermaSyn® Ag"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Silver Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/silver-dressings/",
+  "image_alts": [
+    "DermaSyn Ag Antibacterial Silver Wound Gel / Photo 1",
+    "DermaSyn Ag Antibacterial Silver Wound Gel / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "1.5 OZ",
+      "00510",
+      "12/Case"
+    ]
+  ],
+  "description": [
+    "DermaSyn/Ag Antibacterial Silver Wound Gel is a water-based gel wound dressing for use in the management of first and second degree burns, wounds such as stasis ulcers, pressure ulcers, diabetic ulcers, lacerations, abrasions, skin tears, surgical incision sites, device insertion site wounds, graft sites, and donor sites. Contains silver that in laboratory tests has been shown to inhibit the growth of microorganisms."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaSyn-AG.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaSyn-Ag-Sell-Sheet-old.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Facilitates moist wound healing",
+    "Supports autolytic debridement",
+    "Antibacterial silver helps manage wound bioburden"
+  ],
+  "indications_intro": "A primary dressing that may be used for the management of acute or chronic partial and full thickness wounds/ulcers that are dry or have minimal exudate, including:",
+  "indications": [
+    "Pressure ulcers",
+    "Diabetic ulcers",
+    "Venous ulcers",
+    "Tissue trauma",
+    "Surgical incisions",
+    "Thermal burns"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "AquaDerm™",
+      "url": ""
+    },
+    {
+      "name": "DermaGauze™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaGinate® Ag",
+      "url": ""
+    },
+    {
+      "name": "SilverDerm 7®",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. Product name is written three ways on the page, copied as shown: H1 'DermaSyn Ag ...' (no ®), breadcrumb 'DermaSyn® Ag', description 'DermaSyn/Ag ...'. Sales Sheet download filename ends in '-old.pdf' (DermaSyn-Ag-Sell-Sheet-old.pdf). Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related ('You may also like') has 9 cards, not links; subtitles: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+}

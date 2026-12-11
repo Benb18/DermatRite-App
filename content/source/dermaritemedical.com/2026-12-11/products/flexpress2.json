@@ -1,0 +1,96 @@
+{
+  "slug": "flexpress2",
+  "url": "https://dermaritemedical.com/flexpress2/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "FlexPress2 Two Layer Compression Bandage System",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Compression",
+    "FlexPress2™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Compression",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/compression/",
+  "image_alts": [
+    "FlexPress2 Two Layer Compression Bandage System / Photo 1",
+    "FlexPress2 Two Layer Compression Bandage System / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "",
+      "79202",
+      "1 Kit/Case"
+    ]
+  ],
+  "description": [
+    "FlexPress 2, from DermaRite Medical’s DermaPress Compression Systems line, is a complete bandage kit consisting of 1 cohesive comfort compression bandage and 1 cohesive compression bandage. FlexPress 2 may be worn for up to 7 days, providing effective graduated compression for the management of edema related to venous leg ulcers and associated conditions with appropriate arterial circulation and ankle circumference.",
+    "Includes:\nLayer 1 – Cohesive Comfort Compression Bandage (4”x 7.1yds.) (10cm x 6.5m) – Soft contact layer provides gentle compression.\nLayer 2 – Cohesive Compression Bandage (4”x 8.9yds.) (10cm x 8.2m) – stretched Provides additional compression and holds the bandage securely in place.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Flexpress2-Layers-Bandage.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-2_6.17.20_DR.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Graduated compression of lower leg aids venous blood return",
+    "Absorbent for exudate management",
+    "All-in-one kit to expedite dressing changes",
+    "May be safely worn for up to 7 days",
+    "Two compression layers are easy to apply and provide full compression",
+    "Extra long length",
+    "2 layer system is slimmer, cooler and fits more easily into standard or orthotic footwear"
+  ],
+  "indications_intro": "For the management of edema related to venous leg ulcers and associated conditions.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B0BWM5V3J6"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "FlexPress 2 Lite™",
+      "url": ""
+    },
+    {
+      "name": "FlexPress4™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite C™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite™",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. Name is written 'FlexPress2' (no space, no ™) in the H1, 'FlexPress2™' in the breadcrumb and 'FlexPress 2' (with space) in the description - copied as shown. The Size cell of the single table row is EMPTY on the page (stored as empty string). The second description paragraph is one paragraph with line breaks: bold 'Includes:' then the two Layer lines; the breaks are kept as '\\n' inside the single string. Source wording copied as-is and possibly a typo: '... (10cm x 8.2m) – stretched Provides additional compression ...'. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'; UnnaRite™ - 'Unna Boot Dressing with Zinc'."
+}

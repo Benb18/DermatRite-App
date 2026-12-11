@@ -1,0 +1,104 @@
+{
+  "slug": "proheal-critical-care",
+  "url": "https://dermaritemedical.com/proheal-critical-care/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "ProHeal Critical Care Liquid Protein",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Medical Foods",
+    "ProHeal® Critical Care"
+  ],
+  "category": "Medical Foods",
+  "subcategory": "",
+  "subcategory_url": "",
+  "image_alts": [
+    "ProHeal Critical Care Liquid Protein / Photo 1",
+    "ProHeal Critical Care Liquid Protein / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "30 OZ Bottle",
+      "PRO3000",
+      "4/Case"
+    ]
+  ],
+  "description": [
+    "ProHeal Critical Care is a medical food developed for the dietary management of wounds and conditions requiring supplemental protein. ProHeal Critical Care is a liquid protein that contains a concentrated blend of hydrolyzed collagen and whey protein for maximum protein content and absorption. ProHeal Critical Care also includes vitamin C and L-arginine to support collagen synthesis and increased blood flow to wound areas, as well as zinc and copper, cofactors in connective tissue reproduction."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/ProHeal-Critical-Care-Cherry-Splash-Liquid-ProteinRev00.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/ProHeal_CC_2pg_11.19_web.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Great taste and ready to serve",
+    "Dual protein: collagen & whey protein",
+    "Provides all essential and non-essential amino acids",
+    "Hydrolyzed protein for rapid absorption and complete bioavailability",
+    "1 fluid ounce provides 17g of protein",
+    "100 calories per serving",
+    "Meets ADA requirements for L-Arginine, vitamin C, copper and zinc",
+    "Nectar-like consistency",
+    "Soy, lactose and gluten free",
+    "Sugar free",
+    "May be administered orally or via feeding tube",
+    "Diabetic patients: Less than 1/2 fruit exchange",
+    "Non-GMO",
+    "Dye-free"
+  ],
+  "indications_intro": "",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "Advanced Wound Recovery Formula"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GK7R6RZ"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "FiberHeal®",
+      "url": ""
+    },
+    {
+      "name": "ProHeal® Protein Supplement",
+      "url": ""
+    },
+    {
+      "name": "UTIHeal®",
+      "url": ""
+    }
+  ],
+  "notes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). The flavor is not stated in the page text; it appears only in the SDS file name ('Cherry-Splash') and on the bottle image. No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. H1 has no ® while the breadcrumb shows 'ProHeal® Critical Care'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'."
+}

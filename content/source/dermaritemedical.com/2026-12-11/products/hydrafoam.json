@@ -1,0 +1,130 @@
+{
+  "slug": "hydrafoam",
+  "url": "https://dermaritemedical.com/hydrafoam/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "HydraFoam Hydrophilic Foam Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Foams",
+    "HydraFoam™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Foams",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/foams/",
+  "image_alts": [
+    "HydraFoam Hydrophilic Foam Dressing / Photo 1",
+    "HydraFoam Hydrophilic Foam Dressing / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "00294E",
+      "10/Box"
+    ],
+    [
+      "4”x4.25”",
+      "00295E",
+      "10/Box"
+    ],
+    [
+      "6”x6”",
+      "00296E",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "HydraFoam is a highly absorbent hydrophilic dressing. Hydrophilic foam’s wicking ability decreases maceration issues. Maintains a moist wound environment. Conforms easily to awkward-to-dress areas. Protects and cushions the wound."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Hydrafoam.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/HydraFoam-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Supports moist wound healing and autolytic debridement",
+    "Excellent exudate management to minimize maceration",
+    "Supports normalization of wound bed temperature",
+    "Absorption, support and cushioning help manage hypergranulation tissue",
+    "Latex free"
+  ],
+  "indications_intro": "A primary dressing that may be used for the management of acute or chronic partial and full thickness wounds/ulcers with moderate to heavy exudate.",
+  "indications": [],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B005TLLF72"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "Bordered Foam™",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™ Tracheostomy",
+      "url": ""
+    },
+    {
+      "name": "DermaLevin®",
+      "url": ""
+    }
+  ],
+  "notes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'HydraFoam™'. Sizes use curly double quotes (”) on this page. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 11 cards, not links; subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'."
+}

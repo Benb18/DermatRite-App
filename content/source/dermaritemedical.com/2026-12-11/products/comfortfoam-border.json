@@ -1,0 +1,180 @@
+{
+  "slug": "comfortfoam-border",
+  "url": "https://dermaritemedical.com/comfortfoam-border/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "ComfortFoam Border Self-Adherent Soft Silicone Foam Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Silicone Dressings",
+    "ComfortFoam® Border"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Silicone Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/silicone-dressings/",
+  "image_alts": [
+    "ComfortFoam Border Self-Adherent Soft Silicone Foam Dressing / Photo 1",
+    "ComfortFoam Border Self-Adherent Soft Silicone Foam Dressing / Photo 2",
+    "ComfortFoam Border Self-Adherent Soft Silicone Foam Dressing / Photo 3",
+    "ComfortFoam Border Self-Adherent Soft Silicone Foam Dressing / Photo 4"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "43220",
+      "10/Box"
+    ],
+    [
+      "2”x5”",
+      "43250",
+      "10/Box"
+    ],
+    [
+      "3”x3”",
+      "43330",
+      "10/Box"
+    ],
+    [
+      "4”x4”",
+      "00317E",
+      "10/Box"
+    ],
+    [
+      "4”x8”",
+      "43480",
+      "5/Box"
+    ],
+    [
+      "4”x12”",
+      "43412",
+      "5/Box"
+    ],
+    [
+      "6”x6”",
+      "00318E",
+      "10/Box"
+    ],
+    [
+      "6”x8”",
+      "43680",
+      "5/Box"
+    ],
+    [
+      "7”x7”",
+      "43770",
+      "5/Box"
+    ],
+    [
+      "Heel (5”x8”)",
+      "43580",
+      "5/Box"
+    ],
+    [
+      "Sm. Sacral (7.2”x7.2”)",
+      "43880",
+      "5/Box"
+    ],
+    [
+      "Lg. Sacral (9”x9”)",
+      "43990",
+      "5/Box"
+    ]
+  ],
+  "description": [
+    "ComfortFoam® Border is a highly absorbent self-adherent silicone foam island dressing. This 5-layer dressing consists of a full contact surface of gentle silicone, fast absorbency foam that draws fluid away from the wound via a special combination of moisture-wicking and moisture-locking fiber layers toward the waterproof polyurethane film backing material. The silicone adhesive sticks to surrounding skin but not to the wound bed, minimizing pain and the risk of damage to the wound area. Supports normalization of wound bed temperature. Showerproof."
+  ],
+  "downloads": [],
+  "key_benefits": [
+    "Silicone adhesive is gentle to both wound bed and skin for  safe, easy removal",
+    "Low profile border for added adhesion and flexibility",
+    "Absorbs exudate while minimizing the risk of maceration",
+    "Border is showerproof and prevents exudate leakage",
+    "Supports moist wound healing",
+    "Provides thermal insulation and protection",
+    "Can be safely worn for several days, depending on wound condition and exudate levels"
+  ],
+  "indications_intro": "For the management of partial and full thickness wounds, including:",
+  "indications": [
+    "Pressure ulcers",
+    "Diabetic ulcers",
+    "Arterial ulcers",
+    "Venous ulcers",
+    "Traumatic wounds"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJR5BVW"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfiTel™",
+      "url": ""
+    },
+    {
+      "name": "ComfiTape™ Silicone Adhesive Tape",
+      "url": ""
+    },
+    {
+      "name": "Bordered Foam™",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™ Tracheostomy",
+      "url": ""
+    },
+    {
+      "name": "HydraFoam™",
+      "url": ""
+    }
+  ],
+  "notes": "No download links (SDS / Sales Sheet) on this page. Key Benefits item 1 contains a stray invisible control character (U+0083) between 'skin for' and 'safe' in the page source; it is preserved in the JSON string (strip it when displaying: 'skin for safe, easy removal' with the page's spacing 'for [U+0083] safe'). The 'You may also like' carousel lists this product itself ('ComfortFoam® Border') as item 4 of 12; kept as shown. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortFoam® Border'; the H1 has no ®). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+}

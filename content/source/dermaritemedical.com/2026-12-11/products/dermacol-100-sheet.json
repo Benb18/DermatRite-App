@@ -1,0 +1,114 @@
+{
+  "slug": "dermacol-100-sheet",
+  "url": "https://dermaritemedical.com/dermacol-100-sheet/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Collagens",
+    "DermaCol™ 100 Sheet"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Collagens",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/collagens/",
+  "image_alts": [
+    "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing / Photo 1",
+    "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing / Photo 2",
+    "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "2”x2”",
+      "003321",
+      "10/Box"
+    ],
+    [
+      "4”x4”",
+      "003341",
+      "10/Box"
+    ],
+    [
+      "7”x7”",
+      "003371",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "DermaCol™ 100 Sheet Collagen Wound Dressing is intended for the management of moderately to heavily exuding wounds and the control of minor bleeding. This Type 1 collagen provides a physiologically favorable environment that encourages wound healing. DermaCol™ 100 Sheet wound dressing is applied directly to the wound.",
+    "Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermacol-100.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol-100-Family-Sell-Sheet_7.2.19-DR.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Hemostatic agent to control minor bleeding",
+    "Provides a physiologically favorable environment to encourage wound healing",
+    "Maintains a moist wound environment that aids in the formation of granulation tissue and epithelialization",
+    "Collagen absorbs wound exudate that may impair tissue regeneration"
+  ],
+  "indications_intro": "For the management of moderately to heavily exuding wounds and to control minor bleeding:",
+  "indications": [
+    "Pressure ulcers",
+    "Venous stasis ulcers",
+    "Diabetic ulcers",
+    "Acute wounds",
+    "Trama and Surgical wounds",
+    "Partial-thickness burns"
+  ],
+  "other_sections": [
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "High absorbency."
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaCol/Ag™",
+      "url": ""
+    },
+    {
+      "name": "DermaCol™",
+      "url": ""
+    },
+    {
+      "name": "DermaCol™ 100",
+      "url": ""
+    }
+  ],
+  "notes": "Extra headed section 'Additional Information:' (after Indications) stored in other_sections. SOURCE TYPO copied exactly: indications item 5 reads 'Trama and Surgical wounds' (sic, 'Trama'). Source oddities: the SDS link points to the same PDF as the dermacol-100 (powder) page ('Dermacol-100.pdf'); this Sheet page has NO video in its gallery (3 photos), while the dermacol-100 powder page embeds a video titled for the Sheet. Size cells use curly quotes (”) as inch marks, copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaCol™ 100 Sheet'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'."
+}

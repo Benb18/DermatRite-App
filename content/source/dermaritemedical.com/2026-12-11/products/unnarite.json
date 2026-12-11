@@ -1,0 +1,100 @@
+{
+  "slug": "unnarite",
+  "url": "https://dermaritemedical.com/unnarite/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "UnnaRite Unna Boot Dressing with Zinc",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Compression",
+    "UnnaRite™"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Compression",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/compression/",
+  "image_alts": [
+    "UnnaRite Unna Boot Dressing with Zinc / Photo 1",
+    "UnnaRite Unna Boot Dressing with Zinc / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "3” x 10yds.",
+      "78310Z",
+      "1/Box"
+    ],
+    [
+      "4” x 10yds.",
+      "78410Z",
+      "1/Box"
+    ]
+  ],
+  "description": [
+    "UnnaRite Unna Boot Dressing with Zinc provides static semi-rigid compression while maintaining a moist wound healing environment. Provides gentle compression for venous leg ulcers and other associated conditions. May be safely worn for up to 7 days, depending on wound drainage."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Unna-Boot-Unnarite.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRite-and-UnnaRite-C-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Maintains a moist healing environment",
+    "Provides gentle compression for venous leg ulcers",
+    "May be safely worn for up to 7 days, depending on wound drainage",
+    "Not made with natural rubber latex."
+  ],
+  "indications_intro": "For venous leg ulcers and ambulatory compression for lower extremity edema.",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[second line under Indications: - no separate heading on page]",
+      "paragraphs": [
+        "Contraindicated for patients with a known sensitivity to zinc (and/or calamine – UnnaRite C)."
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B01CPF9P4E"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "FlexPress 2 Lite™",
+      "url": ""
+    },
+    {
+      "name": "FlexPress4™",
+      "url": ""
+    },
+    {
+      "name": "UnnaRite C™",
+      "url": ""
+    }
+  ],
+  "notes": "The 'Indications:' section is ONE paragraph with a line break and no list: line 1 is in indications_intro; line 2 is a contraindication statement with no heading of its own, stored in other_sections under a bracketed pseudo-heading (same split as unnarite-c, where the two lines are separate paragraphs). The contraindication line mentions 'calamine – UnnaRite C' on this zinc-only product page, copied as shown. The Sales Sheet PDF is the same file as on the UnnaRite C page. H1 has no ™ while the breadcrumb shows 'UnnaRite™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'."
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "oil-emulsion-wound-dressing",
+  "url": "https://dermaritemedical.com/oil-emulsion-wound-dressing/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "Oil Emulsion Nonadherent Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Gauzes",
+    "Oil Emulsion Wound Dressing"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Gauzes",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/gauzes/",
+  "image_alts": [
+    "Oil Emulsion Nonadherent Wound Dressing / Photo 1",
+    "Oil Emulsion Nonadherent Wound Dressing / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "3x3",
+      "22330",
+      "50/Box"
+    ],
+    [
+      "3x8",
+      "22380",
+      "24/Box"
+    ],
+    [
+      "3x16",
+      "22316",
+      "36/Box"
+    ],
+    [
+      "5x9",
+      "22590",
+      "12/Box"
+    ]
+  ],
+  "description": [
+    "Oil Emulsion Wound Dressing consists of a nonadherent gauze mesh impregnated with white petrolatum in an oil emulsion blend. This primary dressing permits the flow of exudate without sticking to the wound bed. Conforms to all body contours. Nonadherent, use beneath a secondary dressing to manage exudate and securement. Sterile. Not made with natural rubber latex."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Oil-Emulsion-Dressing-Rev00.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Oil-Emulsion-Sell-Sheet.pdf"
+    }
+  ],
+  "key_benefits": [],
+  "indications_intro": "For use as a primary dressing on low to non-exudating wounds, including:",
+  "indications": [
+    "donor sites",
+    "lacerations",
+    "burns",
+    "abrasions",
+    "skin graft sites"
+  ],
+  "other_sections": [],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B07GJTSLQZ"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "Bordered Gauze",
+      "url": ""
+    },
+    {
+      "name": "DermaGauze™",
+      "url": ""
+    },
+    {
+      "name": "Petrolatum Gauze",
+      "url": ""
+    },
+    {
+      "name": "Sterile Bordered Gauze™",
+      "url": ""
+    },
+    {
+      "name": "Xeroform",
+      "url": ""
+    },
+    {
+      "name": "ComfiTape™ Silicone Adhesive Tape",
+      "url": ""
+    },
+    {
+      "name": "RiteFix™",
+      "url": ""
+    },
+    {
+      "name": "StayStrips™",
+      "url": ""
+    },
+    {
+      "name": "Dermaview™ Roll",
+      "url": ""
+    }
+  ],
+  "notes": "No 'Key Benefits' section on this page. No subtitle line under the H1. Sizes are shown without inch marks (e.g. '3x3'), copied as on the page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+}

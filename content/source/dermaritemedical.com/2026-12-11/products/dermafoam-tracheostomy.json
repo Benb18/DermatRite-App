@@ -1,0 +1,128 @@
+{
+  "slug": "dermafoam-tracheostomy",
+  "url": "https://dermaritemedical.com/dermafoam-tracheostomy/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "DermaFoam Tracheostomy Foam Wound Dressing",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Foams",
+    "DermaFoam™ Tracheostomy"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Foams",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/foams/",
+  "image_alts": [
+    "DermaFoam Tracheostomy Foam Wound Dressing / Photo 1",
+    "DermaFoam Tracheostomy Foam Wound Dressing / Photo 2"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "3.5”x3.5”",
+      "45330",
+      "10/Box"
+    ]
+  ],
+  "description": [
+    "DermaFoam Tracheostomy is a highly absorbent, waterproof sterile foam dressing with a key hole opening for convenient application around tracheostomy sites. Foam is bonded to a semi-permeable polyurethane outer film that helps prevent bacterial contamination."
+  ],
+  "downloads": [
+    {
+      "label": "Download SDS Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermafoam-Tracheostomy.pdf"
+    },
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-Comp.-SS.pdf"
+    }
+  ],
+  "key_benefits": [
+    "Supports moist wound healing and autolytic debridement",
+    "Excellent exudate management to minimize maceration",
+    "Supports normalization of wound bed temperature",
+    "Absorption, support and cushioning help manage  Excellent exudate management to minimize maceration  Supports normalization of wound bed temperature hypergranulation tissue",
+    "Not made with natural rubber latex"
+  ],
+  "indications_intro": "A primary dressing that may be used for the management of acute or chronic partial and full thickness wounds/ulcers with moderate to heavy exudate.",
+  "indications": [],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "With Key-Hole Opening"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/dp/B073QCWTQL"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "ComfortFoam®",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam® Border Lite",
+      "url": ""
+    },
+    {
+      "name": "ComfortFoam/Ag™ Border",
+      "url": ""
+    },
+    {
+      "name": "Bordered Foam™",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam Transfer",
+      "url": ""
+    },
+    {
+      "name": "DermaBlue+™ Foam",
+      "url": ""
+    },
+    {
+      "name": "DermaFoam™",
+      "url": ""
+    },
+    {
+      "name": "DermaLevin®",
+      "url": ""
+    },
+    {
+      "name": "HydraFoam™",
+      "url": ""
+    }
+  ],
+  "notes": "SOURCE ERROR in Key Benefits item 4, copied exactly as the page delivers it: the bullet is a garbled paste that reads 'Absorption, support and cushioning help manage [U+0083] Excellent exudate management to minimize maceration [U+0083] Supports normalization of wound bed temperature hypergranulation tissue' - it contains two invisible control characters (U+0083, kept in the stored string as raw characters) and repeats bullets 2 and 3 inside the sentence 'Absorption, support and cushioning help manage ... hypergranulation tissue'. NOT cleaned up; needs a human decision before reuse (compare the dermafoam page, where the same sentence is split over two bullets). 'Indications:' is a single paragraph with no list, stored in indications_intro. Subtitle line under the H1 ('With Key-Hole Opening') stored in other_sections. Description says 'key hole opening' (two words) while the subtitle says 'Key-Hole'. Sales Sheet PDF is the same file as on the dermafoam page. Size cell uses curly quotes (”). H1 has no ™; breadcrumb short name is 'DermaFoam™ Tracheostomy'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+}

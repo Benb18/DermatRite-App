@@ -1,0 +1,124 @@
+{
+  "slug": "l-mesitran-honey-soft",
+  "url": "https://dermaritemedical.com/l-mesitran-honey-soft/",
+  "status": "ok",
+  "read_at_utc": "2026-12-11",
+  "name": "L-Mesitran® Honey Soft",
+  "breadcrumb": [
+    "Home",
+    "Products",
+    "Wound Care",
+    "Honey Dressings",
+    "L-Mesitran® Honey Soft"
+  ],
+  "category": "Wound Care",
+  "subcategory": "Honey Dressings",
+  "subcategory_url": "https://dermaritemedical.com/wound-care/honey-dressings/",
+  "image_alts": [
+    "L-Mesitran® Honey Soft / Photo 1",
+    "L-Mesitran® Honey Soft / Photo 2",
+    "L-Mesitran® Honey Soft / Photo 3"
+  ],
+  "sizes_columns": [
+    "Size",
+    "Reorder",
+    "Packaging"
+  ],
+  "sizes": [
+    [
+      "0.5 oz",
+      "20301US",
+      "14/Case"
+    ],
+    [
+      "1.75 oz",
+      "20501US",
+      "12/Case"
+    ]
+  ],
+  "description": [
+    "L-Mesitran Honey Soft is an over the counter (OTC) honey wound gel made of medical grade honey (40%), medical grade hypoallergenic lanolin, propylene glycol, PEG 4000 and Vitamins C & E."
+  ],
+  "downloads": [
+    {
+      "label": "Download Sales Sheet",
+      "url": "https://dermaritemedical.com/wp-content/uploads/2026/05/L-mesitran-Honey-Soft-Sell-Sheet.pdf"
+    },
+    {
+      "label": "Access E-BOOK",
+      "url": "https://ebook.dermaritemedical.com/dermahoney-ebook/"
+    }
+  ],
+  "key_benefits": [
+    "Faster Healing – Vitamins C & E support faster, healthier healing compared to 100% honey alone¹˒²",
+    "Anti-inflammatory benefits – soothes irritated skin",
+    "Easy to apply – thicker consistency than 100% honey",
+    "Hypoallergenic medical grade lanolin keeps wounds properly moisturized to support skin repair and minimize scabbing",
+    "Diabetic Use – Unlike other OTC Honey wound products, L-Mesitran is not known to affect blood sugar levels",
+    "Enhanced formulation reduces pain that may be associated with 100% honey products",
+    "Low pH inhibits bacterial growth"
+  ],
+  "indications_intro": "",
+  "indications": [
+    "L-Mesitran Honey Soft is an over the counter (OTC) wound gel that provides a moist environment conducive to wound healing and is indicated for light to moderately exuding wounds.",
+    "L-Mesitran Honey Soft is intended for the management of the following: Minor abrasions; Lacerations; Minor cuts; Minor scalds and burns."
+  ],
+  "other_sections": [
+    {
+      "heading": "[subtitle under H1 - no heading on page]",
+      "paragraphs": [
+        "Medical Grade Honey Wound Gel"
+      ],
+      "items": []
+    },
+    {
+      "heading": "Key Features:",
+      "paragraphs": [],
+      "items": [
+        "40% Medical Grade Honey, enhanced with",
+        "Vitamins C & E",
+        "Medilan™ hypoallergenic medical grade lanolin",
+        "PEG-4000 and propylene glycol"
+      ]
+    },
+    {
+      "heading": "Additional Information:",
+      "paragraphs": [
+        "Reapply when L-Mesitran Honey Soft gel is no longer visible"
+      ],
+      "items": []
+    }
+  ],
+  "purchase_options": [
+    {
+      "audience": "Patients & Caregivers",
+      "label": "Patients & Caregivers",
+      "url": "https://www.amazon.com/stores/DermaRite/page/4088F3F3-331F-4BE4-9825-07B60D79D3CD"
+    },
+    {
+      "audience": "Healthcare Providers",
+      "label": "Healthcare Providers",
+      "url": ""
+    },
+    {
+      "audience": "Industry Supply Partners",
+      "label": "Industry Supply Partners",
+      "url": ""
+    }
+  ],
+  "related": [
+    {
+      "name": "DermaHoney Border",
+      "url": ""
+    },
+    {
+      "name": "DermaHoney Soft",
+      "url": ""
+    },
+    {
+      "name": "DermaHoney Tulle",
+      "url": ""
+    }
+  ],
+  "notes": "H1 is the short name with ® ('L-Mesitran® Honey Soft'); subtitle under it stored in other_sections. Page has 'Key Features:' (stored in other_sections) in addition to 'Key Benefits:'. Nested list stored flat: in Key Features the single top-level item is '40% Medical Grade Honey, enhanced with' and the next three items ('Vitamins C & E', 'Medilan™ hypoallergenic medical grade lanolin', 'PEG-4000 and propylene glycol') are its level-2 sub-items. Bold lead-ins on the page (joined with the following plain text here): '40% Medical Grade Honey', and in Key Benefits 'Faster Healing', 'Anti-inflammatory benefits', 'Easy to apply', 'Hypoallergenic medical grade lanolin', 'Diabetic Use', 'Enhanced formulation reduces pain', 'Low pH'. Superscript reference marks '¹˒²' have no footnote text on the page. Indications is a list of two full-sentence items with no intro paragraph (both stored in indications). 'Additional Information:' is a single bold sentence with no final period. No SDS download on this page (Sales Sheet + E-BOOK only). No long-format section and no FAQ on this page (unlike DermaHoney Tulle). Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related cards are not links; subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Soft - 'Medical Grade Honey Wound Gel'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'."
+}
