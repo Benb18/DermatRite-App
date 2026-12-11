@@ -79,6 +79,13 @@ This repository does not depend on it.
   Work on a branch.
 - No secrets in the repository: no Apple or Google credentials, signing keys or tokens.
 
+## Data and release decisions (11 December 2026)
+
+- ERP is the source of truth for item numbers, sizes, pack and active status; the site for copy and documents; DermaRite's clinical owner for selection rules. See `docs/erp-crosscheck.md` and `docs/plan.md`.
+- Never store ERP quantities, values, sales or customer data in this repository.
+- Healogics private-label items stay out unless DermaRite says otherwise.
+- Release path and what happens to the old app: `docs/store-strategy.md`.
+
 ## Structure
 
 - `content/content.json` - all content: categories, products, wizard questions and rules.
