@@ -32,22 +32,18 @@ The rows were read from the PDF text through an automated text reader and have N
 images yet. Treat every row as unverified until that check is done. One known point to check on the page: page 41,
 item 63550 was read as 5'x5" (entered here as 5"x5").
 
-## Cross-check: catalog vs site vs active item list (item numbers only)
+## Cross-check: catalog vs site (reorder numbers)
 
-Script: join by reorder number. Site table = 157 reorder numbers on 60 product pages. Active list = item numbers
-only, from DermaRite's ERP report (no other ERP data is kept here).
+Script: join by reorder number. Site table = 157 reorder numbers on 60 product pages.
 
-- In both catalog and site: 150 numbers. In catalog, site and active list: 149.
-- In the catalog but not on the site (12, all in the active list): DermaLevin 00280E, 00285E;
+- In both catalog and site: 150 numbers.
+- In the catalog but not on the site (12): DermaLevin 00280E, 00285E;
   HydraLock SA Border 63440, 63550, 63770; RiteFix 68211, 68411, 68611; StayStrips 72183, 72253, 72254, 72540.
-- On the site but not in the catalog (7, none in the active list): 00241E, 15211, 16240, 16310, 16410, 23180,
-  72040414.
-- In the catalog but not in the active list (1): 43580 (ComfortFoam Border Heel/Elbow).
-- In the active list (non-Healogics) but not in the catalog (3): 00110, 00120, RULERS.
+- On the site but not in the catalog (7): 00241E, 15211, 16240, 16310, 16410, 23180, 72040414.
 - Packaging differs between catalog and site: FlexPress 4 79000 (catalog 1 Kit/Box, site 4 Kits/Case);
   FlexPress 2 Lite 79200 (catalog 1 Kit/Case, site 4 Kits/Case). Size wording differs only in notation elsewhere.
 
-Reading (to confirm with DermaRite, not a fact): the 2026 catalog looks closer to the active list than the site is.
+A check against DermaRite's internal item list is kept outside this public repository.
 
 ## Next steps (Sunday)
 
