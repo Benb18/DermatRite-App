@@ -71,3 +71,11 @@ The main ones:
 - Product images (the pages were read as text; image files were not downloaded).
 - SDS and sales sheet PDFs themselves - only their links.
 - The wizard's rules. The site does not publish them; they exist only inside the old app.
+
+## sionbrands.com (checked 12 December 2026)
+
+- Home page and https://www.sionbrands.com/dermarite-medical were read. Neither mentions or links to a DermaRite
+  app, a dressing selector, App Store or Google Play.
+- The DermaRite page links only to https://dermaritemedical.com ("Visit Official Site"); no catalog or ebook links.
+- Opportunity (owner's call): once the new app is live, add store badges and a short line about the app to the
+  DermaRite page on sionbrands.com, and a link to the 2026 catalog. Both sites are managed by Sion's own team.
