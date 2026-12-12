@@ -139,3 +139,11 @@ npm install
 npm run typecheck
 npx expo start        # then press w for web, or scan the code with Expo Go
 ```
+
+## The current app's full flow (owner's screen recording, 11 December 2026)
+
+See `docs/old-app-flow.md` and the stills in `docs/reference/old-app-video/`. The skeleton now follows that flow:
+bottom bar Home, Wizard, Browse, Help; a one-screen wizard with five blocks and nothing pre-selected; results as
+Best matches then Others. With no approved rules, results show only a labelled draft preview of site products
+whose indications name the chosen wound type. Never add selection rules, input checks or Help text that DermaRite
+has not supplied.

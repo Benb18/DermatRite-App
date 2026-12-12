@@ -22,6 +22,8 @@ export type Product = {
 export type WizardOption = {
   id: string;
   label: string;
+  /** Colour shown next to the label (wound colour question only). The label is always shown too. */
+  swatch?: string;
 };
 
 export type WizardQuestion = {
@@ -35,6 +37,8 @@ export type WizardRule = {
   id: string;
   when: Record<string, string>;
   productIds: string[];
+  /** Best matches are listed first, others after them, as in the current app's results screen. */
+  tier?: 'best' | 'other';
   /** Usage note supplied and approved by DermaRite. */
   note?: string;
 };
@@ -49,6 +53,8 @@ export type Content = {
   categories: Category[];
   products: Product[];
   wizard: {
+    /** Where the questions came from, and what still needs confirming. */
+    questionsSource?: string;
     questions: WizardQuestion[];
     rules: WizardRule[];
   };

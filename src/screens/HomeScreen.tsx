@@ -16,6 +16,7 @@ export function HomeScreen({ onNavigate }: Props) {
   return (
     <View style={styles.container}>
       <View style={styles.hero}>
+        <Text style={styles.brand}>DermaRite Medical</Text>
         <Text style={styles.title}>Wound Dressings Selection Guide</Text>
         <Text style={styles.subtitle}>Draft build - content pending approval</Text>
       </View>
@@ -38,7 +39,8 @@ export function HomeScreen({ onNavigate }: Props) {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: theme.background },
   hero: { backgroundColor: theme.primary, padding: 32, paddingTop: 72 },
-  title: { color: '#FFFFFF', fontSize: 26, fontWeight: '600' },
+  brand: { color: '#FFFFFF', fontSize: 30, fontWeight: '700', marginBottom: 8 },
+  title: { color: '#FFFFFF', fontSize: 20, fontWeight: '600' },
   subtitle: { color: '#FFFFFF', fontSize: 14, marginTop: 8, opacity: 0.85 },
   menu: { padding: 16, gap: 12 },
   button: {

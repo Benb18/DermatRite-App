@@ -67,7 +67,7 @@ export function BrowseScreen() {
   );
 }
 
-function ProductDetails({ product, onBack }: { product: SiteProduct; onBack: () => void }) {
+export function ProductDetails({ product, onBack }: { product: SiteProduct; onBack: () => void }) {
   return (
     <ScrollView style={styles.container} contentContainerStyle={styles.details}>
       <Pressable accessibilityRole="button" onPress={onBack} style={styles.back}>

@@ -4,31 +4,219 @@
   "approvedOn": "",
   "disclaimer": "The content in the app is provided for educational and informational purposes only and should not be considered medical advice for specific cases. Please consult a medical professional for medical advice.",
   "categories": [
-    { "id": "4-bandage-compression-system", "name": "4 Bandage Compression System" },
-    { "id": "adhesive-remover", "name": "Adhesive Remover" },
-    { "id": "alginate", "name": "Alginate" },
-    { "id": "alginate-gelling-fiber-superabsorptive", "name": "Alginate/Gelling Fiber/Superabsorptive" },
-    { "id": "collagen", "name": "Collagen" },
-    { "id": "collagen-filler-powder", "name": "Collagen (Filler, Powder)" },
-    { "id": "collagen-filler-silver", "name": "Collagen (Filler, Silver)" },
-    { "id": "collagen-matrix", "name": "Collagen (Matrix)" },
-    { "id": "composite", "name": "Composite" },
-    { "id": "composite-transparent", "name": "Composite (Transparent)" },
-    { "id": "contact-layer", "name": "Contact Layer" },
-    { "id": "contact-layer-silver", "name": "Contact Layer (Silver)" },
-    { "id": "foam", "name": "Foam" },
-    { "id": "gauze", "name": "Gauze" },
-    { "id": "hydrocolloid", "name": "Hydrocolloid" },
-    { "id": "hydrogel", "name": "Hydrogel" },
-    { "id": "impregnated-gauze", "name": "Impregnated Gauze" },
-    { "id": "skin-closure-strips", "name": "Skin Closure Strips" },
-    { "id": "skin-sealant-protectant", "name": "Skin Sealant/Protectant" },
-    { "id": "tape", "name": "Tape" },
-    { "id": "transparent-film", "name": "Transparent Film" }
+    {
+      "id": "4-bandage-compression-system",
+      "name": "4 Bandage Compression System"
+    },
+    {
+      "id": "adhesive-remover",
+      "name": "Adhesive Remover"
+    },
+    {
+      "id": "alginate",
+      "name": "Alginate"
+    },
+    {
+      "id": "alginate-gelling-fiber-superabsorptive",
+      "name": "Alginate/Gelling Fiber/Superabsorptive"
+    },
+    {
+      "id": "collagen",
+      "name": "Collagen"
+    },
+    {
+      "id": "collagen-filler-powder",
+      "name": "Collagen (Filler, Powder)"
+    },
+    {
+      "id": "collagen-filler-silver",
+      "name": "Collagen (Filler, Silver)"
+    },
+    {
+      "id": "collagen-matrix",
+      "name": "Collagen (Matrix)"
+    },
+    {
+      "id": "composite",
+      "name": "Composite"
+    },
+    {
+      "id": "composite-transparent",
+      "name": "Composite (Transparent)"
+    },
+    {
+      "id": "contact-layer",
+      "name": "Contact Layer"
+    },
+    {
+      "id": "contact-layer-silver",
+      "name": "Contact Layer (Silver)"
+    },
+    {
+      "id": "foam",
+      "name": "Foam"
+    },
+    {
+      "id": "gauze",
+      "name": "Gauze"
+    },
+    {
+      "id": "hydrocolloid",
+      "name": "Hydrocolloid"
+    },
+    {
+      "id": "hydrogel",
+      "name": "Hydrogel"
+    },
+    {
+      "id": "impregnated-gauze",
+      "name": "Impregnated Gauze"
+    },
+    {
+      "id": "skin-closure-strips",
+      "name": "Skin Closure Strips"
+    },
+    {
+      "id": "skin-sealant-protectant",
+      "name": "Skin Sealant/Protectant"
+    },
+    {
+      "id": "tape",
+      "name": "Tape"
+    },
+    {
+      "id": "transparent-film",
+      "name": "Transparent Film"
+    }
   ],
   "products": [],
   "wizard": {
-    "questions": [],
-    "rules": []
+    "questions": [
+      {
+        "id": "woundType",
+        "title": "Wound Type",
+        "options": [
+          {
+            "id": "pressure-ulcer",
+            "label": "Pressure Ulcer"
+          },
+          {
+            "id": "partial-thickness",
+            "label": "Partial Thickness"
+          },
+          {
+            "id": "full-thickness",
+            "label": "Full Thickness"
+          },
+          {
+            "id": "skin-tear",
+            "label": "Skin Tear"
+          },
+          {
+            "id": "venous-leg-ulcer",
+            "label": "Venous Leg Ulcer"
+          }
+        ]
+      },
+      {
+        "id": "exudate",
+        "title": "Exudate",
+        "options": [
+          {
+            "id": "none",
+            "label": "None"
+          },
+          {
+            "id": "light",
+            "label": "Light"
+          },
+          {
+            "id": "moderate",
+            "label": "Moderate"
+          },
+          {
+            "id": "heavy",
+            "label": "Heavy"
+          },
+          {
+            "id": "very-heavy",
+            "label": "Very Heavy"
+          }
+        ]
+      },
+      {
+        "id": "color",
+        "title": "Color",
+        "options": [
+          {
+            "id": "pink",
+            "label": "Pink",
+            "swatch": "#E8A0B4"
+          },
+          {
+            "id": "red",
+            "label": "Red",
+            "swatch": "#E00000"
+          },
+          {
+            "id": "yellow",
+            "label": "Yellow",
+            "swatch": "#F5E400"
+          },
+          {
+            "id": "black",
+            "label": "Black",
+            "swatch": "#111111"
+          },
+          {
+            "id": "brown",
+            "label": "Brown",
+            "swatch": "#8B5A2B"
+          }
+        ]
+      },
+      {
+        "id": "status",
+        "title": "Status",
+        "options": [
+          {
+            "id": "improving",
+            "label": "Improving"
+          },
+          {
+            "id": "delayed-healing",
+            "label": "Delayed Healing"
+          },
+          {
+            "id": "infection-risk",
+            "label": "Infection Risk"
+          },
+          {
+            "id": "fragile",
+            "label": "Fragile"
+          }
+        ]
+      },
+      {
+        "id": "depth",
+        "title": "Depth",
+        "options": [
+          {
+            "id": "shallow",
+            "label": "Shallow"
+          },
+          {
+            "id": "moderate",
+            "label": "Moderate"
+          },
+          {
+            "id": "deep",
+            "label": "Deep"
+          }
+        ]
+      }
+    ],
+    "rules": [],
+    "questionsSource": "Questions and options as shown in the current DermaRite app (owner's screen recording, 11 December 2026). Exudate options follow the app's own Help scale; the wizard's own exudate list was not fully visible in the recording. Colour names Yellow, Black and Brown are read from the colour of each chip, which has no text label in the current app. To be confirmed by DermaRite clinical before release."
   }
 }
