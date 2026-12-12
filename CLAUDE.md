@@ -96,10 +96,10 @@ This repository does not depend on it.
 
 ## Data and release decisions (11 December 2026)
 
-- ERP is the source of truth for item numbers, sizes, pack and active status; the site for copy and documents; DermaRite's clinical owner for selection rules. See `docs/erp-crosscheck.md` and `docs/plan.md`.
-- Never store ERP quantities, values, sales or customer data in this repository.
-- Healogics private-label items stay out unless DermaRite says otherwise.
-- Release path and what happens to the old app: `docs/store-strategy.md`.
+- ERP is the source of truth for item numbers, sizes, pack and active status; the site for copy and documents; DermaRite's clinical owner for selection rules. See `docs/plan.md`. Internal cross-checks stay outside this repository.
+- Never store ERP data, quantities, values, sales, customer data, estimates or budgets in this repository. It is public.
+- Private-label items stay out unless DermaRite says otherwise.
+- Release path and what happens to the old app: see `docs/plan.md` (store details are kept outside this public repository).
 
 ## Structure
 
