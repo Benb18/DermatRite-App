@@ -24,6 +24,21 @@ camera later.
   operating. Whether the Apple developer account and the app rights moved to Sion is an open
   question (see `docs/access-checklist.md`).
 
+## The old app's About screen (owner's iPhone screenshot, 12 December 2026)
+
+`docs/reference/current-app-about.png`. What it states, in its own words where quoted:
+- Title: "Interactive Wound Dressings Selection Guide".
+- Purpose: help select a dressing "based on wound: type, depth, color, exudate, amount, and status".
+  These are the wizard's inputs. The selection rules behind them are still unknown.
+- "Wound Images" in the upper right of the wizard shows examples of wound types.
+- Products can be browsed by scrolling or searched by keyword.
+- Part of the DermaRite "Educate.Prevent.Treat.Heal (D.E.P.T.H) Support program".
+- Disclaimer: educational and informational purposes only, not medical advice. Keep an approved
+  disclaimer in the new app; the wording must come from DermaRite.
+- Footer: (c)2021 DermaRite Industries LLC, with the old dermarite.com contact details (old company,
+  old domain). Do not reuse those contacts; the new app uses dermaritemedical.com contacts from DermaRite.
+- Open: who owns the wound images and whether the D.E.P.T.H program is still in use.
+
 ## What the live app looks like (owner's iPhone screenshots, 11 December 2026)
 
 The four screenshots are in `docs/reference/`. They show the structure, not the full content.
