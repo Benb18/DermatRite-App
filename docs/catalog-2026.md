@@ -1,6 +1,6 @@
-# 2026 catalog and Publitas publications (state on 11 December 2026, work paused)
+# 2026 catalog and Publitas publications (state on 12 December 2026)
 
-Status: PARTIAL. Work was stopped on the owner's request on 11 December 2026 and continues on Sunday 13 December.
+Status: catalog ordering tables VERIFIED page by page (12 December 2026). Other publications not read yet.
 
 ## Sources found
 
@@ -19,7 +19,7 @@ this repository: they could not be saved from the working environment. Add them 
 ## What was read
 
 - Catalog 2026: page structure and every ordering table (Size, Reorder #, Packaging), read from the PDF text.
-  Saved as `content/source/catalog-2026/catalog-2026-rows.csv` - 162 rows, 63 product names, pages 6-62.
+  Saved as `content/source/catalog-2026/catalog-2026-rows.csv` - 162 rows, 63 product names, printed pages 5-61.
   The catalog prints no HCPCS codes in the ordering tables.
 - DermaHoney ebook: table of contents only (comparison page, sell sheets and IFUs for Soft Gel, Tulle and Border,
   clinical takeaways summary, manufacturer certificate, reference papers, infographic).
@@ -28,9 +28,16 @@ this repository: they could not be saved from the working environment. Add them 
 
 ## Verification state
 
-The rows were read from the PDF text through an automated text reader and have NOT been checked against the page
-images yet. Treat every row as unverified until that check is done. One known point to check on the page: page 41,
-item 63550 was read as 5'x5" (entered here as 5"x5").
+12 December 2026: every one of the 162 rows was checked by eye against the page images in the Publitas viewer
+(spreads 4-5 to 60-61). Product, reorder number, size and packaging all match the printed pages.
+
+- The Page column now holds the PRINTED page number. The first text read was one page off throughout
+  (SafeWash was 7, it is printed on page 6); all rows were shifted by one.
+- Page 40, HydraLock SA Border 63550: the catalog itself prints 5'x5" (a typo); the CSV keeps 5"x5".
+- Pages with no ordering table: 26 ("Take the drip CHALLENGE" promo), the cover, contents and back pages.
+- FlexPress packaging confirmed on the printed pages: 79000 1 Kit/Box (page 54), 79202 1 Kit/Case (page 55),
+  79200 1 Kit/Case (page 56). The site shows 4 Kits/Case for 79000 and 79200, so catalog and site still differ:
+  DermaRite marketing has to say which is right.
 
 ## Cross-check: catalog vs site vs active item list (item numbers only)
 
@@ -49,9 +56,9 @@ only, from DermaRite's ERP report (no other ERP data is kept here).
 
 Reading (to confirm with DermaRite, not a fact): the 2026 catalog looks closer to the active list than the site is.
 
-## Next steps (Sunday)
+## Next steps
 
-1. Check the catalog rows against the page images, page by page; fix the CSV.
+1. Done 12 December 2026: catalog rows checked against the page images.
 2. Read the remaining publications; record per product which documents exist (sell sheet, IFU, SDS, video).
 3. Capture per catalog page the product description and indications exactly as printed (no rewording of clinical text).
 4. Look at sionbrands.com for anything that helps the app.
