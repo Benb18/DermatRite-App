@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, SectionList, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Image, Pressable, ScrollView, SectionList, StyleSheet, Text, TextInput, View } from 'react-native';
 import { catalogGroups, siteCatalog, type SiteProduct } from '../data/siteCatalog';
 import { lineColors, theme } from '../theme';
 
@@ -58,8 +58,21 @@ export function BrowseScreen() {
         )}
         renderItem={({ item }) => (
           <Pressable accessibilityRole="button" style={styles.row} onPress={() => setSelected(item)}>
-            <Text style={styles.rowTitle}>{item.shortName}</Text>
-            <Text style={styles.rowMeta}>{item.name}</Text>
+            {item.images[0] ? (
+              <Image
+                source={{ uri: item.images[0].src }}
+                accessibilityIgnoresInvertColors
+                accessible={false}
+                resizeMode="contain"
+                style={styles.thumb}
+              />
+            ) : (
+              <View style={[styles.thumb, styles.thumbEmpty]} />
+            )}
+            <View style={styles.rowText}>
+              <Text style={styles.rowTitle}>{item.shortName}</Text>
+              <Text style={styles.rowMeta}>{item.name}</Text>
+            </View>
           </Pressable>
         )}
       />
@@ -74,6 +87,25 @@ export function ProductDetails({ product, onBack }: { product: SiteProduct; onBa
         <Text style={styles.backText}>All products</Text>
       </Pressable>
       <Text style={styles.draft}>{draftNotice}</Text>
+      {product.images.length > 0 ? (
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.gallery}
+          accessibilityLabel={`${product.images.length} photos of ${product.shortName}`}
+        >
+          {product.images.map((image) => (
+            <View key={image.src} style={styles.galleryCard}>
+              <Image
+                source={{ uri: image.src }}
+                accessibilityLabel={image.alt || product.shortName}
+                resizeMode="contain"
+                style={styles.galleryImage}
+              />
+            </View>
+          ))}
+        </ScrollView>
+      ) : null}
       <Text accessibilityRole="header" style={styles.productName}>
         {product.name}
       </Text>
@@ -181,15 +213,32 @@ const styles = StyleSheet.create({
   sectionTitle: { flex: 1, color: theme.text, fontSize: 16, fontWeight: '600' },
   sectionCount: { color: theme.text, fontSize: 14 },
   row: {
+    flexDirection: 'row',
+    alignItems: 'center',
     backgroundColor: theme.surface,
     borderRadius: 12,
     borderWidth: 1,
     borderColor: theme.border,
-    padding: 14,
+    padding: 10,
     marginBottom: 8,
-    minHeight: 56,
-    justifyContent: 'center',
+    minHeight: 72,
   },
+  rowText: { flex: 1, marginLeft: 12 },
+  thumb: { width: 56, height: 56, borderRadius: 8, backgroundColor: theme.surface },
+  thumbEmpty: { backgroundColor: theme.field },
+  gallery: { paddingHorizontal: 16, paddingTop: 8, gap: 12 },
+  // One large rounded corner, as on the site's hero images.
+  galleryCard: {
+    width: 260,
+    height: 260,
+    backgroundColor: theme.surface,
+    borderRadius: 12,
+    borderBottomRightRadius: 48,
+    borderWidth: 1,
+    borderColor: theme.border,
+    overflow: 'hidden',
+  },
+  galleryImage: { width: '100%', height: '100%' },
   rowTitle: { color: theme.text, fontSize: 16, fontWeight: '600' },
   rowMeta: { color: theme.muted, fontSize: 14, marginTop: 2 },
   empty: { color: theme.muted, fontSize: 15, padding: 16 },

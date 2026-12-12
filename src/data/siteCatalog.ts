@@ -10,6 +10,9 @@ export type SiteSection = { heading: string; paragraphs?: string[]; items?: stri
 
 export type SiteDownload = { label: string; url: string };
 
+/** A product photo as published on the site. Address only; the file is not bundled yet. */
+export type SiteImage = { src: string; alt: string };
+
 export type SiteProduct = {
   id: string;
   lineId: string;
@@ -30,6 +33,8 @@ export type SiteProduct = {
   downloads: SiteDownload[];
   /** Oddities noticed in the source page that DermaRite should review. */
   sourceNotes: string;
+  /** Gallery photos in the site's order. Empty when none were collected. */
+  images: SiteImage[];
 };
 
 export type SiteCatalog = {
@@ -37,6 +42,8 @@ export type SiteCatalog = {
   readOn: string;
   status: 'draft' | 'approved';
   statusNote: string;
+  /** Where the image addresses came from and what still needs confirming. */
+  imagesNote?: string;
   lines: SiteLine[];
   subcategories: SiteSubcategory[];
   products: SiteProduct[];

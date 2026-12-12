@@ -3,6 +3,7 @@
   "readOn": "2026-12-11",
   "status": "draft",
   "statusNote": "Copied as published on the public DermaRite Medical site. Not reviewed or approved by DermaRite for use in the app. Invisible control characters were removed; typos and inconsistencies in the source are kept as found. See docs/site-research.md.",
+  "imagesNote": "Image addresses as published on dermaritemedical.com, collected 12 December 2026 by a page reader, partly from stored copies of the pages (September to December 2026). Not checked against the live pages. 11 products have none yet. Ask DermaRite marketing for the original image files and confirm the right to use them in the app before release.",
   "lines": [
     {
       "id": "wound-care",
@@ -165,7 +166,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Adhesive-Tape-Remover-Pads1.pdf"
         }
       ],
-      "sourceNotes": "No Indications section on this page. Subtitle line under the H1 stored in other_sections. Packaging cell shows two lines (100/Box, 1000/Case) joined by a space in the snapshot. Healthcare Providers and Industry Supply Partners purchase options are clickable elements with no link URL in the snapshot. Related item 'SafeWash™' (subtitle: 'Sterile Saline Wound Wash') has no URL in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'."
+      "sourceNotes": "No Indications section on this page. Subtitle line under the H1 stored in other_sections. Packaging cell shows two lines (100/Box, 1000/Case) joined by a space in the snapshot. Healthcare Providers and Industry Supply Partners purchase options are clickable elements with no link URL in the snapshot. Related item 'SafeWash™' (subtitle: 'Sterile Saline Wound Wash') has no URL in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Adhesive_Remover_DressingExposed.png",
+          "alt": "Adhesive Tape Remover Pads / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/adhesive_tape-1.png",
+          "alt": "Adhesive Tape Remover Pads / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "aquaderm",
@@ -221,7 +232,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/AquaDerm-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle line under the H1 on this page (H1 itself is the long name; last breadcrumb item is the short name 'AquaDerm™'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot; their subtitles are: DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'."
+      "sourceNotes": "No subtitle line under the H1 on this page (H1 itself is the long name; last breadcrumb item is the short name 'AquaDerm™'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot; their subtitles are: DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/aquaderm_curve.png",
+          "alt": "AquaDerm™ Hydrogel Sheet Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/AquaDerm_4x4.jpg",
+          "alt": "AquaDerm™ Hydrogel Sheet Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/AquaDerm_1.jpg",
+          "alt": "AquaDerm™ Hydrogel Sheet Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "aquarite-extra-cmc",
@@ -282,7 +307,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/AquaRite-Sell-Sheet_5.3.17.DR_.pdf"
         }
       ],
-      "sourceNotes": "No subtitle line under the H1 (last breadcrumb item is the short name 'AquaRite Extra CMC™'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaGinate® - 'Calcium Alginate Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'."
+      "sourceNotes": "No subtitle line under the H1 (last breadcrumb item is the short name 'AquaRite Extra CMC™'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaGinate® - 'Calcium Alginate Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/AquaRite_4x5_Dressing-1-scaled-1.jpg",
+          "alt": "AquaRite Extra CMC™ Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/AquaRite_4x5.png",
+          "alt": "AquaRite Extra CMC™ Wound Dressing / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "bordered-foam",
@@ -332,7 +367,8 @@
       ],
       "otherSections": [],
       "downloads": [],
-      "sourceNotes": "No download links (SDS / Sales Sheet) on this page. Indications section has no intro paragraph, only a 2-item list. No subtitle line under the H1 (last breadcrumb item is the short name 'Bordered Foam™'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "No download links (SDS / Sales Sheet) on this page. Indications section has no intro paragraph, only a 2-item list. No subtitle line under the H1 (last breadcrumb item is the short name 'Bordered Foam™'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": []
     },
     {
       "id": "bordered-foam-fenestrated",
@@ -369,7 +405,13 @@
         }
       ],
       "downloads": [],
-      "sourceNotes": "Short page: no download links, no Key Benefits section, no Indications section. Subtitle line under the H1 stored in other_sections. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'."
+      "sourceNotes": "Short page: no download links, no Key Benefits section, no Indications section. Subtitle line under the H1 stored in other_sections. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Bordered_Foam_Fenestrated-e1761042189901.png",
+          "alt": "Bordered Foam Fenestrated Wound Dressing / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "bordered-gauze",
@@ -416,7 +458,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Bordered-Gauze-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Third Key Benefits item reads 'deal secondary dressing for daily use' on the page (apparent source typo for 'Ideal'; copied exactly as shown, not corrected). Indications section is a single paragraph with no list (stored in indications_intro). No subtitle line under the H1 (last breadcrumb item is the short name 'Bordered Gauze'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+      "sourceNotes": "Third Key Benefits item reads 'deal secondary dressing for daily use' on the page (apparent source typo for 'Ideal'; copied exactly as shown, not corrected). Indications section is a single paragraph with no list (stored in indications_intro). No subtitle line under the H1 (last breadcrumb item is the short name 'Bordered Gauze'). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'.",
+      "images": []
     },
     {
       "id": "comfitape",
@@ -459,7 +502,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTape-Sell-Sheet_1.23.17_DR.pdf"
         }
       ],
-      "sourceNotes": "Indications section is a single paragraph with no list (stored in indications_intro). No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+      "sourceNotes": "Indications section is a single paragraph with no list (stored in indications_intro). No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTape_1inch-1-e1761042225325.jpg",
+          "alt": "ComfiTape™ Silicone Adhesive Tape / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/comfitape_2x5.png",
+          "alt": "ComfiTape™ Silicone Adhesive Tape / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "comfitel",
@@ -527,7 +580,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTel-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Extra headed section 'Additional Information:' stored in other_sections. Key Benefits item 2 reads 'assesment.' on the page (source spelling, copied exactly). Size cells use straight quotes (\") on this page. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfiTel™'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "Extra headed section 'Additional Information:' stored in other_sections. Key Benefits item 2 reads 'assesment.' on the page (source spelling, copied exactly). Size cells use straight quotes (\") on this page. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfiTel™'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTel-Dressing.jpg",
+          "alt": "ComfiTel Silicone Contact Layer Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTel-3x41-1.png",
+          "alt": "ComfiTel Silicone Contact Layer Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfiTel-4x7-1.png",
+          "alt": "ComfiTel Silicone Contact Layer Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "comfortfoam-ag",
@@ -586,7 +653,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam-AG-Sell-Sheet_5.15.17.DR_.pdf"
         }
       ],
-      "sourceNotes": "Only one download link (Sales Sheet); no SDS link on this page. Subtitle line under the H1 stored in other_sections. Description reads '0.25~0.35mg/cm2' in the accessibility snapshot (plain '2'; any superscript styling on the rendered page is not visible in the snapshot). Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. The 'You may also like' carousel lists this product itself ('ComfortFoam/Ag™') as item 4 of 17; kept as shown. H1 has no ™ and no slash ('ComfortFoam Ag'); breadcrumb short name is 'ComfortFoam/Ag™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "Only one download link (Sales Sheet); no SDS link on this page. Subtitle line under the H1 stored in other_sections. Description reads '0.25~0.35mg/cm2' in the accessibility snapshot (plain '2'; any superscript styling on the rendered page is not visible in the snapshot). Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. The 'You may also like' carousel lists this product itself ('ComfortFoam/Ag™') as item 4 of 17; kept as shown. H1 has no ™ and no slash ('ComfortFoam Ag'); breadcrumb short name is 'ComfortFoam/Ag™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam_Ag_dressing6x6-scaled-e1761042278763.webp",
+          "alt": "ComfortFoam Ag Silver Foam Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoamAG_4x5-scaled.webp",
+          "alt": "ComfortFoam Ag Silver Foam Dressing / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "comfortfoam-ag-border",
@@ -653,7 +730,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam-Ag-Border-Sell-Sheet_5.15.17.DR_.pdf"
         }
       ],
-      "sourceNotes": "Only one download link (Sales Sheet); no SDS link on this page. Subtitle line under the H1 stored in other_sections. Description writes 'ComfortFoam/Ag® Border' (®) while the breadcrumb writes 'ComfortFoam/Ag™ Border' (™); both copied as shown. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "Only one download link (Sales Sheet); no SDS link on this page. Subtitle line under the H1 stored in other_sections. Description writes 'ComfortFoam/Ag® Border' (®) while the breadcrumb writes 'ComfortFoam/Ag™ Border' (™); both copied as shown. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoamBorder_Ag_3.20-scaled.webp",
+          "alt": "ComfortFoam Ag Border Silver Foam Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/comfortfoam_ag_border_with_5_layers_3.jpg",
+          "alt": "ComfortFoam Ag Border Silver Foam Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam_Ag-Border_4x4-scaled.webp",
+          "alt": "ComfortFoam Ag Border Silver Foam Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "comfortfoam",
@@ -749,7 +840,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); the video title and watch URL as shown in the embedded player are stored in other_sections. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortFoam®'; the H1 has no ®). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); the video title and watch URL as shown in the embedded player are stored in other_sections. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortFoam®'; the H1 has no ®). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; ComfiTel™ - 'Silicone Contact Layer Dressing'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam_6x6_dressing.jpg",
+          "alt": "ComfortFoam Self-Adherent Soft Silicone Foam Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam_4x4.png",
+          "alt": "ComfortFoam Self-Adherent Soft Silicone Foam Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam-6x6-Isolated-copy.png",
+          "alt": "ComfortFoam Self-Adherent Soft Silicone Foam Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "comfortfoam-border",
@@ -847,7 +952,8 @@
       ],
       "otherSections": [],
       "downloads": [],
-      "sourceNotes": "No download links (SDS / Sales Sheet) on this page. Key Benefits item 1 contains a stray invisible control character (U+0083) between 'skin for' and 'safe' in the page source; it is preserved in the JSON string (strip it when displaying: 'skin for safe, easy removal' with the page's spacing 'for [U+0083] safe'). The 'You may also like' carousel lists this product itself ('ComfortFoam® Border') as item 4 of 12; kept as shown. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortFoam® Border'; the H1 has no ®). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "No download links (SDS / Sales Sheet) on this page. Key Benefits item 1 contains a stray invisible control character (U+0083) between 'skin for' and 'safe' in the page source; it is preserved in the JSON string (strip it when displaying: 'skin for safe, easy removal' with the page's spacing 'for [U+0083] safe'). The 'You may also like' carousel lists this product itself ('ComfortFoam® Border') as item 4 of 12; kept as shown. No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortFoam® Border'; the H1 has no ®). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": []
     },
     {
       "id": "comfortfoam-border-lite",
@@ -906,7 +1012,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortFoam-border-Lite.pdf"
         }
       ],
-      "sourceNotes": "Only one download link (SDS); no Sales Sheet link on this page. Key Benefits item 1 contains a stray 'ƒ' character (U+0192) between 'skin for' and 'safe' on the page (apparent source encoding artifact; copied exactly as shown, not corrected). H1 says 'ComfortFoam Border Thin Self-Adherent Silicone Foam' while breadcrumb/description call the product 'ComfortFoam® Border Lite'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "Only one download link (SDS); no Sales Sheet link on this page. Key Benefits item 1 contains a stray 'ƒ' character (U+0192) between 'skin for' and 'safe' on the page (apparent source encoding artifact; copied exactly as shown, not corrected). H1 says 'ComfortFoam Border Thin Self-Adherent Silicone Foam' while breadcrumb/description call the product 'ComfortFoam® Border Lite'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfiTel™ - 'Silicone Contact Layer Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": []
     },
     {
       "id": "comfortgauze-border",
@@ -972,7 +1079,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortGauze-Border_Sell-Sheet_DR.pdf"
         }
       ],
-      "sourceNotes": "No 'You may also like' section on this page (related is empty). Extra headed section 'Additional Information:' stored in other_sections. Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); the video title and watch URL as shown in the embedded player are stored in other_sections. Indications section is a single paragraph with no list (stored in indications_intro). Size cells have spaces around the x on this page ('4” x 4”'). No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortGauze™ Border'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'."
+      "sourceNotes": "No 'You may also like' section on this page (related is empty). Extra headed section 'Additional Information:' stored in other_sections. Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); the video title and watch URL as shown in the embedded player are stored in other_sections. Indications section is a single paragraph with no list (stored in indications_intro). Size cells have spaces around the x on this page ('4” x 4”'). No subtitle line under the H1 (last breadcrumb item is the short name 'ComfortGauze™ Border'; the H1 has no ™). Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortGauze-Border_4x4.png",
+          "alt": "ComfortGauze Border Gauze Dressing with Silicone Adhesive / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortGauze-Border_triple-layer-reverse.png",
+          "alt": "ComfortGauze Border Gauze Dressing with Silicone Adhesive / Photo 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/ComfortGauze-Border-resize-scaled.webp",
+          "alt": "ComfortGauze Border Gauze Dressing with Silicone Adhesive / Photo 3"
+        }
+      ]
     },
     {
       "id": "dermablue-foam",
@@ -1065,7 +1186,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-2-page-Sell-Sheet-4.7.21.pdf"
         }
       ],
-      "sourceNotes": "Layout differs from the standard page. (1) No 'Indications:' heading: the use statement is an italic paragraph inside the description block (stored as the 3rd description string; indications fields left empty). (2) Description strings 1 and 2 are two text runs inside ONE paragraph element on the page (apparently separated by a line break). (3) The description block ends with an unheaded 3-item bullet list, stored in other_sections. (4) Subtitle line under the H1 stored in other_sections. (5) Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells have no inch marks on this page ('2x2'), and '4x4' appears twice with different reorder numbers and packaging. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. The 'You may also like' carousel lists this product itself ('DermaBlue+™ Foam') as item 7 of 15; kept as shown. H1 has no ™; breadcrumb short name is 'DermaBlue+™ Foam'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "Layout differs from the standard page. (1) No 'Indications:' heading: the use statement is an italic paragraph inside the description block (stored as the 3rd description string; indications fields left empty). (2) Description strings 1 and 2 are two text runs inside ONE paragraph element on the page (apparently separated by a line break). (3) The description block ends with an unheaded 3-item bullet list, stored in other_sections. (4) Subtitle line under the H1 stored in other_sections. (5) Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells have no inch marks on this page ('2x2'), and '4x4' appears twice with different reorder numbers and packaging. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. The 'You may also like' carousel lists this product itself ('DermaBlue+™ Foam') as item 7 of 15; kept as shown. H1 has no ™; breadcrumb short name is 'DermaBlue+™ Foam'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-4x4_Isolated.jpg",
+          "alt": "DermaBlue+ Foam Antimicrobial Foam Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-4x4-Mock-Up.png",
+          "alt": "DermaBlue+ Foam Antimicrobial Foam Wound Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue_Triple-Action-Graphic.jpeg",
+          "alt": "DermaBlue+ Foam Antimicrobial Foam Wound Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermablue-foam-transfer",
@@ -1143,7 +1278,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-2-page-Sell-Sheet-4.7.21.pdf"
         }
       ],
-      "sourceNotes": "Layout differs from the standard page. (1) No 'Indications:' heading: the use statement is an italic paragraph inside the description block (stored as the 3rd description string; indications fields left empty). (2) The description block ends with an unheaded 3-item bullet list, stored in other_sections. (3) Subtitle line under the H1 stored in other_sections. (4) Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. The video title names 'DermaBlue Wound Dressing' (same video as on the dermablue-foam page). Size cells have no inch marks on this page ('4x4'). Source capitalisation copied as shown: 'DermaBlue+ Foam transfer' (lowercase t) in the 2nd description paragraph. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Sales Sheet PDF is the same file as on the dermablue-foam page. H1 has no ™; breadcrumb short name is 'DermaBlue+™ Foam Transfer'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "Layout differs from the standard page. (1) No 'Indications:' heading: the use statement is an italic paragraph inside the description block (stored as the 3rd description string; indications fields left empty). (2) The description block ends with an unheaded 3-item bullet list, stored in other_sections. (3) Subtitle line under the H1 stored in other_sections. (4) Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. The video title names 'DermaBlue Wound Dressing' (same video as on the dermablue-foam page). Size cells have no inch marks on this page ('4x4'). Source capitalisation copied as shown: 'DermaBlue+ Foam transfer' (lowercase t) in the 2nd description paragraph. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Sales Sheet PDF is the same file as on the dermablue-foam page. H1 has no ™; breadcrumb short name is 'DermaBlue+™ Foam Transfer'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-Transfer-4x4_Isolated.jpg",
+          "alt": "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue-Transfer-4x4-Mock-Up.png",
+          "alt": "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaBlue_Triple-Action-Graphic.jpeg",
+          "alt": "DermaBlue+ Foam Transfer Antimicrobial Foam Wound Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermacol-ag",
@@ -1221,7 +1370,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol-and-DermaCol_Ag-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Key Benefits has a NESTED list: key_benefits items 4 and 5 ('Collagen matrix attracts MMPs...' and 'EDTA removes zinc...') are sub-bullets of item 3 ('Dual MMP inhibition ... granulation:'); the page has 3 top-level bullets. Two extra headed sections stored in other_sections: 'Additional Information:' (inside the content block, after Indications) and 'Added benefits of antimicrobial silver' (a separate block placed AFTER 'Purchase Options For:' and before 'You may also like'). Size cells use curly quotes (”) as inch marks, copied as shown. Source wording copied as shown: 'carboxyl methylcellulose'. No subtitle line under the H1. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. The 'You may also like' carousel lists this product itself ('DermaCol/Ag™') as item 8 of 11; kept as shown. H1 has no ™; breadcrumb short name is 'DermaCol/Ag™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "Key Benefits has a NESTED list: key_benefits items 4 and 5 ('Collagen matrix attracts MMPs...' and 'EDTA removes zinc...') are sub-bullets of item 3 ('Dual MMP inhibition ... granulation:'); the page has 3 top-level bullets. Two extra headed sections stored in other_sections: 'Additional Information:' (inside the content block, after Indications) and 'Added benefits of antimicrobial silver' (a separate block placed AFTER 'Purchase Options For:' and before 'You may also like'). Size cells use curly quotes (”) as inch marks, copied as shown. Source wording copied as shown: 'carboxyl methylcellulose'. No subtitle line under the H1. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. The 'You may also like' carousel lists this product itself ('DermaCol/Ag™') as item 8 of 11; kept as shown. H1 has no ™; breadcrumb short name is 'DermaCol/Ag™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_Ag_Dressing.png",
+          "alt": "DermaCol/Ag Collagen Matrix Dressing with Silver / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_Ag_4x4_Isolated.png",
+          "alt": "DermaCol/Ag Collagen Matrix Dressing with Silver / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermacol",
@@ -1297,7 +1456,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol-and-DermaCol_Ag-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Key Benefits has a NESTED list: key_benefits items 4 and 5 ('Collagen matrix attracts MMPs...' and 'EDTA removes zinc...') are sub-bullets of item 3 ('Dual MMP inhibition ... granulation:'); the page has 3 top-level bullets. Extra headed section 'Additional Information:' (after Indications) stored in other_sections. Image gallery has 3 slides: 2 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks, copied as shown. Source wording copied as shown: 'carboxyl methylcellulose'. No subtitle line under the H1. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Sales Sheet PDF is the same file as on the dermacol-ag page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'."
+      "sourceNotes": "Key Benefits has a NESTED list: key_benefits items 4 and 5 ('Collagen matrix attracts MMPs...' and 'EDTA removes zinc...') are sub-bullets of item 3 ('Dual MMP inhibition ... granulation:'); the page has 3 top-level bullets. Extra headed section 'Additional Information:' (after Indications) stored in other_sections. Image gallery has 3 slides: 2 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks, copied as shown. Source wording copied as shown: 'carboxyl methylcellulose'. No subtitle line under the H1. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Sales Sheet PDF is the same file as on the dermacol-ag page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_Dressing.png",
+          "alt": "DermaCol™ Collagen Matrix Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_4x4.png",
+          "alt": "DermaCol™ Collagen Matrix Dressing / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermacol-100",
@@ -1359,7 +1528,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol-100-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Image gallery has 3 slides: 2 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. SOURCE ODDITY: this is the POWDER page but the embedded video is titled '...DermaCol 100 Sheet Wound Dressing'; copied as shown. No subtitle line under the H1. H1 has no ™ ('DermaCol 100 ...'); breadcrumb short name is 'DermaCol™ 100' and the description text uses 'DermaCol™ 100'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'."
+      "sourceNotes": "Image gallery has 3 slides: 2 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. SOURCE ODDITY: this is the POWDER page but the embedded video is titled '...DermaCol 100 Sheet Wound Dressing'; copied as shown. No subtitle line under the H1. H1 has no ™ ('DermaCol 100 ...'); breadcrumb short name is 'DermaCol™ 100' and the description text uses 'DermaCol™ 100'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_100_powder1.png",
+          "alt": "DermaCol 100 Type 1 Bovine Collagen Powder Wound Filler / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_100.png",
+          "alt": "DermaCol 100 Type 1 Bovine Collagen Powder Wound Filler / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermacol-100-gel",
@@ -1434,7 +1613,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2026/07/DermaCol-Gel-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Layout differs from the standard page. (1) H1 is the short name only ('DermaCol™ 100 Gel'); the descriptive line '100% Collagen Wound Gel' is a subtitle under the H1, stored in other_sections. (2) Only ONE download link (Sales Sheet); no SDS link on the page. (3) Extra headed section 'Key Features:' sits before 'Key Benefits:', stored in other_sections. (4) 'Indications:' has a list but no intro paragraph. (5) 'Additional Information:' has two paragraphs. (6) 'Surgical Dressings Insurance Guidelines' is a separate block AFTER 'Purchase Options For:' with a one-item list (code 'A6011') followed by a disclaimer paragraph; in other_sections the item is the list and the paragraph is the text that follows it on the page. Bold lead-ins on the page (bold shown here in *asterisks* only in this note, not in the stored text): Key Features - '*100% non-hydrolyzed* type 1 bovine native collagen', '*Viscous gel*', '*Proprietary process* retains ...'; Key Benefits - '*Viscous gel* is easy to apply', '*More native triple helical protein structure* provides ...'; Additional Information - '*Wear Time:* Daily, or ...'. The space between each bold lead-in and the text after it is assumed (snapshot gives them as separate runs). Source oddities: description says 'all four phases of wound healing' while the 2nd Key Benefit says 'all phases of wound healing'; browser page title reads 'DermaCol 100 Gel 00331 - ...' while the Reorder cell on the page is '003311'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol™ - 'Collagen Matrix Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'."
+      "sourceNotes": "Layout differs from the standard page. (1) H1 is the short name only ('DermaCol™ 100 Gel'); the descriptive line '100% Collagen Wound Gel' is a subtitle under the H1, stored in other_sections. (2) Only ONE download link (Sales Sheet); no SDS link on the page. (3) Extra headed section 'Key Features:' sits before 'Key Benefits:', stored in other_sections. (4) 'Indications:' has a list but no intro paragraph. (5) 'Additional Information:' has two paragraphs. (6) 'Surgical Dressings Insurance Guidelines' is a separate block AFTER 'Purchase Options For:' with a one-item list (code 'A6011') followed by a disclaimer paragraph; in other_sections the item is the list and the paragraph is the text that follows it on the page. Bold lead-ins on the page (bold shown here in *asterisks* only in this note, not in the stored text): Key Features - '*100% non-hydrolyzed* type 1 bovine native collagen', '*Viscous gel*', '*Proprietary process* retains ...'; Key Benefits - '*Viscous gel* is easy to apply', '*More native triple helical protein structure* provides ...'; Additional Information - '*Wear Time:* Daily, or ...'. The space between each bold lead-in and the text after it is assumed (snapshot gives them as separate runs). Source oddities: description says 'all four phases of wound healing' while the 2nd Key Benefit says 'all phases of wound healing'; browser page title reads 'DermaCol 100 Gel 00331 - ...' while the Reorder cell on the page is '003311'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol™ - 'Collagen Matrix Dressing'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'; DermaCol™ 100 Sheet - 'Type 1 Bovine Collagen Wound Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/07/dermacol-gel-2-scaled.png",
+          "alt": "DermaCol™ 100 Gel / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/07/DermaCol-Gel-scaled.png",
+          "alt": "DermaCol™ 100 Gel / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermacol-100-sheet",
@@ -1503,7 +1692,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol-100-Family-Sell-Sheet_7.2.19-DR.pdf"
         }
       ],
-      "sourceNotes": "Extra headed section 'Additional Information:' (after Indications) stored in other_sections. SOURCE TYPO copied exactly: indications item 5 reads 'Trama and Surgical wounds' (sic, 'Trama'). Source oddities: the SDS link points to the same PDF as the dermacol-100 (powder) page ('Dermacol-100.pdf'); this Sheet page has NO video in its gallery (3 photos), while the dermacol-100 powder page embeds a video titled for the Sheet. Size cells use curly quotes (”) as inch marks, copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaCol™ 100 Sheet'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'."
+      "sourceNotes": "Extra headed section 'Additional Information:' (after Indications) stored in other_sections. SOURCE TYPO copied exactly: indications item 5 reads 'Trama and Surgical wounds' (sic, 'Trama'). Source oddities: the SDS link points to the same PDF as the dermacol-100 (powder) page ('Dermacol-100.pdf'); this Sheet page has NO video in its gallery (3 photos), while the dermacol-100 powder page embeds a video titled for the Sheet. Size cells use curly quotes (”) as inch marks, copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaCol™ 100 Sheet'. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaCol™ - 'Collagen Matrix Dressing'; DermaCol™ 100 - 'Type 1 Bovine Collagen Powder Wound Filler Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_100-Sheet-dressing_isolated.png",
+          "alt": "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_Sheet-4x4-1.png",
+          "alt": "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaCol_100_sheet_wet.png",
+          "alt": "DermaCol 100 Sheet Type 1 Bovine Collagen Wound Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermadress",
@@ -1579,7 +1782,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaDress-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No 'Indications:' section on this page: the use statement sits under the heading 'Additional Information:' and is stored in other_sections (indications fields left empty). Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks, copied as shown. Reorder number for 4”x10” is '12410' (different format from the other rows, copied as shown). No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaDress™'. Only one related item. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaView II™ Island - 'Transparent Film Dressing with Pad'."
+      "sourceNotes": "No 'Indications:' section on this page: the use statement sits under the heading 'Additional Information:' and is stored in other_sections (indications fields left empty). Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks, copied as shown. Reorder number for 4”x10” is '12410' (different format from the other rows, copied as shown). No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaDress™'. Only one related item. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaView II™ Island - 'Transparent Film Dressing with Pad'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaDress_dressing.png",
+          "alt": "DermaDress Waterproof Composite Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaDress-6x8-copy.png",
+          "alt": "DermaDress Waterproof Composite Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaDress_6x6.png",
+          "alt": "DermaDress Waterproof Composite Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermafilm",
@@ -1667,7 +1884,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFilm-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "NO 'You may also like' section on this page (related left empty); the page goes from 'Purchase Options For:' straight to 'Recently viewed items'. Image gallery has 8 slides: 7 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. The Size column holds variant name + size in one cell (e.g. 'High Density HD 4”x4”'). Mixed quote characters copied exactly: row 2 uses straight quotes ('Thin with Border 2\"x2\"'), all other rows use curly quotes (”). Source oddities: description mentions specialty shapes for 'the sacrum and heel/elbow' but the sizes table has a Sacral row and no heel/elbow row; indications list items are lowercase; 'low exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ®; breadcrumb short name is 'DermaFilm®'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot."
+      "sourceNotes": "NO 'You may also like' section on this page (related left empty); the page goes from 'Purchase Options For:' straight to 'Recently viewed items'. Image gallery has 8 slides: 7 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. The Size column holds variant name + size in one cell (e.g. 'High Density HD 4”x4”'). Mixed quote characters copied exactly: row 2 uses straight quotes ('Thin with Border 2\"x2\"'), all other rows use curly quotes (”). Source oddities: description mentions specialty shapes for 'the sacrum and heel/elbow' but the sizes table has a Sacral row and no heel/elbow row; indications list items are lowercase; 'low exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ®; breadcrumb short name is 'DermaFilm®'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot.",
+      "images": []
     },
     {
       "id": "dermafoam",
@@ -1727,7 +1945,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-Comp.-SS.pdf"
         }
       ],
-      "sourceNotes": "SOURCE ODDITY in Key Benefits, copied exactly as the page shows it: items 4 and 5 ('Absorption, support and cushioning help manage' / 'hypergranulation tissue') are TWO separate list items on the page but read as one sentence broken across two bullets; not merged. 'Indications:' is a single paragraph with no list, stored in indications_intro. 'Not made with natural rubber latex' appears here as a Key Benefits bullet, not as a description paragraph. Size cells use curly quotes (”) as inch marks; row 4 size is the text 'Heel/Elbow' with no dimensions. 'highly exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaFoam™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "SOURCE ODDITY in Key Benefits, copied exactly as the page shows it: items 4 and 5 ('Absorption, support and cushioning help manage' / 'hypergranulation tissue') are TWO separate list items on the page but read as one sentence broken across two bullets; not merged. 'Indications:' is a single paragraph with no list, stored in indications_intro. 'Not made with natural rubber latex' appears here as a Key Benefits bullet, not as a description paragraph. Size cells use curly quotes (”) as inch marks; row 4 size is the text 'Heel/Elbow' with no dimensions. 'highly exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaFoam™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam.jpg",
+          "alt": "DermaFoam Waterproof Foam Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-2x2-copy.png",
+          "alt": "DermaFoam Waterproof Foam Wound Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-4x4.25.jpg",
+          "alt": "DermaFoam Waterproof Foam Wound Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermafoam-tracheostomy",
@@ -1779,7 +2011,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-Comp.-SS.pdf"
         }
       ],
-      "sourceNotes": "SOURCE ERROR in Key Benefits item 4, copied exactly as the page delivers it: the bullet is a garbled paste that reads 'Absorption, support and cushioning help manage [U+0083] Excellent exudate management to minimize maceration [U+0083] Supports normalization of wound bed temperature hypergranulation tissue' - it contains two invisible control characters (U+0083, kept in the stored string as raw characters) and repeats bullets 2 and 3 inside the sentence 'Absorption, support and cushioning help manage ... hypergranulation tissue'. NOT cleaned up; needs a human decision before reuse (compare the dermafoam page, where the same sentence is split over two bullets). 'Indications:' is a single paragraph with no list, stored in indications_intro. Subtitle line under the H1 ('With Key-Hole Opening') stored in other_sections. Description says 'key hole opening' (two words) while the subtitle says 'Key-Hole'. Sales Sheet PDF is the same file as on the dermafoam page. Size cell uses curly quotes (”). H1 has no ™; breadcrumb short name is 'DermaFoam™ Tracheostomy'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "SOURCE ERROR in Key Benefits item 4, copied exactly as the page delivers it: the bullet is a garbled paste that reads 'Absorption, support and cushioning help manage [U+0083] Excellent exudate management to minimize maceration [U+0083] Supports normalization of wound bed temperature hypergranulation tissue' - it contains two invisible control characters (U+0083, kept in the stored string as raw characters) and repeats bullets 2 and 3 inside the sentence 'Absorption, support and cushioning help manage ... hypergranulation tissue'. NOT cleaned up; needs a human decision before reuse (compare the dermafoam page, where the same sentence is split over two bullets). 'Indications:' is a single paragraph with no list, stored in indications_intro. Subtitle line under the H1 ('With Key-Hole Opening') stored in other_sections. Description says 'key hole opening' (two words) while the subtitle says 'Key-Hole'. Sales Sheet PDF is the same file as on the dermafoam page. Size cell uses curly quotes (”). H1 has no ™; breadcrumb short name is 'DermaFoam™ Tracheostomy'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-Trach-1.png",
+          "alt": "DermaFoam Tracheostomy Foam Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaFoam-Trach-Box.png",
+          "alt": "DermaFoam Tracheostomy Foam Wound Dressing / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermagauze",
@@ -1836,7 +2078,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGauze-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "'Indications:' is a single paragraph with no list, stored in indications_intro. Source spacing copied exactly: 'wounds/ ulcers' (space after the slash). Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use straight quotes (\") as inch marks on this page. Breadcrumb subcategory is 'Gauzes' although the product is a hydrogel-impregnated gauze (aquaderm page lists it as related under Hydrogels). 'minimally exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaGauze™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; Bordered Gauze - 'Gauze Dressing with Adhesive Border'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+      "sourceNotes": "'Indications:' is a single paragraph with no list, stored in indications_intro. Source spacing copied exactly: 'wounds/ ulcers' (space after the slash). Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use straight quotes (\") as inch marks on this page. Breadcrumb subcategory is 'Gauzes' although the product is a hydrogel-impregnated gauze (aquaderm page lists it as related under Hydrogels). 'minimally exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ™; breadcrumb short name is 'DermaGauze™'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; Bordered Gauze - 'Gauze Dressing with Adhesive Border'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'.",
+      "images": []
     },
     {
       "id": "dermaginate",
@@ -1917,7 +2160,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinate-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks; rows 4 and 5 are rope formats ('12” Rope', '12” Fluffy Rope'). Table row order copied as shown (00275E before 00274E). 'Not made with natural rubber latex' appears here as a Key Benefits bullet. H1 reads '... Calcium Alginate Dressing' while the browser page title reads '... Calcium Alginate Wound Dressing'. 'highly exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ®; breadcrumb short name is 'DermaGinate®'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'."
+      "sourceNotes": "Image gallery has 4 slides: 3 photos plus an embedded YouTube video (thumbnail alt 'YouTube Icon'); video title and watch URL as shown in the embedded player are stored in other_sections. Size cells use curly quotes (”) as inch marks; rows 4 and 5 are rope formats ('12” Rope', '12” Fluffy Rope'). Table row order copied as shown (00275E before 00274E). 'Not made with natural rubber latex' appears here as a Key Benefits bullet. H1 reads '... Calcium Alginate Dressing' while the browser page title reads '... Calcium Alginate Wound Dressing'. 'highly exudating wounds' copied as shown. No subtitle line under the H1. H1 has no ®; breadcrumb short name is 'DermaGinate®'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinate-2x2-copy-e1761049655774.png",
+          "alt": "DermaGinate Calcium Alginate Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinate_4x4.png",
+          "alt": "DermaGinate Calcium Alginate Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinate-Rope.png",
+          "alt": "DermaGinate Calcium Alginate Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermaginate-ag",
@@ -1976,7 +2233,21 @@
       ],
       "otherSections": [],
       "downloads": [],
-      "sourceNotes": "NO download links on this page (no SDS Sheet, no Sales Sheet link in the content area); downloads left empty. Naming differs within the page, copied as shown: H1 'DermaGinate Ag Alginate Dressing with Silver', description 'DermaGinate/Ag' (with slash), breadcrumb 'DermaGinate® Ag', browser page title '... Alginate Dressing with Antibacterial Silver'. Breadcrumb subcategory is 'Alginates' (other silver products sit under 'Silver Dressings'). Indications list items are lowercase. Size cells use curly quotes (”); row 4 is '12” Rope'. Table row order copied as shown (00535E before 00530E). 'highly exudating' / 'heavily exudating' copied as shown. No subtitle line under the H1. No video in the gallery. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® - 'Calcium Alginate Dressing'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "NO download links on this page (no SDS Sheet, no Sales Sheet link in the content area); downloads left empty. Naming differs within the page, copied as shown: H1 'DermaGinate Ag Alginate Dressing with Silver', description 'DermaGinate/Ag' (with slash), breadcrumb 'DermaGinate® Ag', browser page title '... Alginate Dressing with Antibacterial Silver'. Breadcrumb subcategory is 'Alginates' (other silver products sit under 'Silver Dressings'). Indications list items are lowercase. Size cells use curly quotes (”); row 4 is '12” Rope'. Table row order copied as shown (00535E before 00530E). 'highly exudating' / 'heavily exudating' copied as shown. No subtitle line under the H1. No video in the gallery. Patients & Caregivers link goes to the DermaRite Amazon store page, not a product listing. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® - 'Calcium Alginate Dressing'; HydraLock™ SA - 'Super Absorbent Dressing With Non-Adherent Contact Layer & Waterproof Backing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinateAG_dressing.png",
+          "alt": "DermaGinate Ag Alginate Dressing with Silver / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaGinate_AG1.png",
+          "alt": "DermaGinate Ag Alginate Dressing with Silver / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/silver-infused.png",
+          "alt": "DermaGinate Ag Alginate Dressing with Silver / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermahoney-border",
@@ -2165,7 +2436,21 @@
           "url": "https://ebook.dermaritemedical.com/dermahoney-ebook/"
         }
       ],
-      "sourceNotes": "LONG-FORMAT PAGE, structure differs a lot from the standard page. (1) H1 is the short name only; descriptive line is a subtitle under the H1 (other_sections). (2) Downloads: Sales Sheet plus an 'Access E-BOOK' link (ebook subdomain); NO SDS link. (3) 'Key Features:' section before 'Key Benefits:' (other_sections). (4) NESTED LISTS, stored flat in page order. Key Features nesting levels for the 12 stored items: 1,1,2,3,3,3,1,2,2,1,1,1 (item 3 'Vitamins C & E...' is a sub-bullet of item 2 'Faster healing...'; items 4-6 are sub-bullets of item 3; items 8-9 are sub-bullets of item 7). key_benefits nesting levels for the 5 stored items: 1,1,2,2,1 (items 3-4 are sub-bullets of 'Hydrogel-honey pad consisting of'). (5) 'Indications:' in the main block is a 2-item list with no intro (stored in indications); a second, fuller section 'INDICATIONS FOR USE' appears lower on the page (other_sections). (6) After 'Purchase Options For:' there is a long instructions block, all stored in other_sections in page order: INDICATIONS FOR USE, CONTRAINDICATIONS, DIRECTIONS, TO APPLY: (a level-3 sub-heading under DIRECTIONS), CHANGING THE DRESSING:, PRECAUTIONS, STORAGE PRECAUTIONS, OTHER INFORMATION, Surgical Dressings Insurance Guidelines*:. In each entry 'paragraphs' and 'items' are separate fields; on the page the order is: paragraph then list for INDICATIONS FOR USE / CONTRAINDICATIONS / DIRECTIONS; list then paragraph(s) for OTHER INFORMATION and Surgical Dressings Insurance Guidelines. (7) 'Frequently Asked Questions' has 4 collapsed accordion items numbered 01-04; only the QUESTIONS are in the snapshot (stored as items) - the ANSWERS were NOT readable without clicking (clicking not allowed), so they are missing. Bold text on the page (not marked in stored strings): lead-in of each Key Features / Key Benefits top-level bullet (e.g. 'Enhancements make it more effective', 'Faster healing', 'Vitamins C & E', 'Hydrogel-honey pad supports moist wound healing', 'Showerproof adhesive border', 'Addresses concerns of cytotoxicity and pain', 'Low pH inhibits bacterial growth', 'Sterile, semi-permeable wound dressing', 'Hydrogel-honey pad consisting of', 'Not made with natural rubber latex'); the DIRECTIONS paragraph; 'up to five days'; 'Each dressing is for single use. Do not use after expiry date.'; 'Store at room temperature between 5°C and 25°C/41°-77°F.'; both 'CAUTION:' labels; 'A6245'. Spaces between a bold run and the following text are assumed (separate runs in the snapshot). SOURCE TYPOS/ODDITIES copied exactly: size cell reads '4x”4' (inch mark misplaced; browser page title says '4x4'); footnote marker '¹' after 'honey alone' has no footnote text on the page; punctuation in the INDICATIONS FOR USE list ('Fungating wounds,' ends with a comma, first item bundles 'Pressure injuries; Superficial and partial thickness burns;'); CONTRAINDICATIONS item 1 bundles two entries; 'devitalised' (British spelling); last TO APPLY item has no full stop; '12 per month 3/per week'; '16sq in'. The short 'Indications:' list is identical to the one on the dermacol-100-gel page. Description calls the product 'prescription (Rx)' while the Patients & Caregivers option links to the DermaRite Amazon store page. Breadcrumb short name 'DermaHoney Border' has no ™/®. No video in the gallery. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaHoney Soft - 'Medical Grade Honey Wound Gel'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'; L-Mesitran® Honey Soft - 'Medical Grade Honey Wound Gel'."
+      "sourceNotes": "LONG-FORMAT PAGE, structure differs a lot from the standard page. (1) H1 is the short name only; descriptive line is a subtitle under the H1 (other_sections). (2) Downloads: Sales Sheet plus an 'Access E-BOOK' link (ebook subdomain); NO SDS link. (3) 'Key Features:' section before 'Key Benefits:' (other_sections). (4) NESTED LISTS, stored flat in page order. Key Features nesting levels for the 12 stored items: 1,1,2,3,3,3,1,2,2,1,1,1 (item 3 'Vitamins C & E...' is a sub-bullet of item 2 'Faster healing...'; items 4-6 are sub-bullets of item 3; items 8-9 are sub-bullets of item 7). key_benefits nesting levels for the 5 stored items: 1,1,2,2,1 (items 3-4 are sub-bullets of 'Hydrogel-honey pad consisting of'). (5) 'Indications:' in the main block is a 2-item list with no intro (stored in indications); a second, fuller section 'INDICATIONS FOR USE' appears lower on the page (other_sections). (6) After 'Purchase Options For:' there is a long instructions block, all stored in other_sections in page order: INDICATIONS FOR USE, CONTRAINDICATIONS, DIRECTIONS, TO APPLY: (a level-3 sub-heading under DIRECTIONS), CHANGING THE DRESSING:, PRECAUTIONS, STORAGE PRECAUTIONS, OTHER INFORMATION, Surgical Dressings Insurance Guidelines*:. In each entry 'paragraphs' and 'items' are separate fields; on the page the order is: paragraph then list for INDICATIONS FOR USE / CONTRAINDICATIONS / DIRECTIONS; list then paragraph(s) for OTHER INFORMATION and Surgical Dressings Insurance Guidelines. (7) 'Frequently Asked Questions' has 4 collapsed accordion items numbered 01-04; only the QUESTIONS are in the snapshot (stored as items) - the ANSWERS were NOT readable without clicking (clicking not allowed), so they are missing. Bold text on the page (not marked in stored strings): lead-in of each Key Features / Key Benefits top-level bullet (e.g. 'Enhancements make it more effective', 'Faster healing', 'Vitamins C & E', 'Hydrogel-honey pad supports moist wound healing', 'Showerproof adhesive border', 'Addresses concerns of cytotoxicity and pain', 'Low pH inhibits bacterial growth', 'Sterile, semi-permeable wound dressing', 'Hydrogel-honey pad consisting of', 'Not made with natural rubber latex'); the DIRECTIONS paragraph; 'up to five days'; 'Each dressing is for single use. Do not use after expiry date.'; 'Store at room temperature between 5°C and 25°C/41°-77°F.'; both 'CAUTION:' labels; 'A6245'. Spaces between a bold run and the following text are assumed (separate runs in the snapshot). SOURCE TYPOS/ODDITIES copied exactly: size cell reads '4x”4' (inch mark misplaced; browser page title says '4x4'); footnote marker '¹' after 'honey alone' has no footnote text on the page; punctuation in the INDICATIONS FOR USE list ('Fungating wounds,' ends with a comma, first item bundles 'Pressure injuries; Superficial and partial thickness burns;'); CONTRAINDICATIONS item 1 bundles two entries; 'devitalised' (British spelling); last TO APPLY item has no full stop; '12 per month 3/per week'; '16sq in'. The short 'Indications:' list is identical to the one on the dermacol-100-gel page. Description calls the product 'prescription (Rx)' while the Patients & Caregivers option links to the DermaRite Amazon store page. Breadcrumb short name 'DermaHoney Border' has no ™/®. No video in the gallery. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaHoney Soft - 'Medical Grade Honey Wound Gel'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'; L-Mesitran® Honey Soft - 'Medical Grade Honey Wound Gel'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Border-1-scaled.webp",
+          "alt": "DermaHoney Border / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Border-scaled.webp",
+          "alt": "DermaHoney Border / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Family-scaled.webp",
+          "alt": "DermaHoney Border / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermahoney-soft",
@@ -2358,7 +2643,21 @@
           "url": "https://ebook.dermaritemedical.com/dermahoney-ebook/"
         }
       ],
-      "sourceNotes": "LONG-FORMAT PAGE (same template as dermahoney-border), structure differs a lot from the standard page. (1) H1 is the short name only; descriptive line is a subtitle under the H1 (other_sections). (2) Downloads: Sales Sheet plus an 'Access E-BOOK' link (same e-book URL as dermahoney-border); NO SDS link. (3) 'Key Features:' section before 'Key Benefits:' (other_sections). (4) NESTED LISTS, stored flat in page order. Key Features nesting levels for the 4 stored items: 1,2,2,2 (items 2-4 are sub-bullets of '40% Medical Grade Honey, enhanced with'). key_benefits nesting levels for the 10 stored items: 1,1,2,3,3,3,1,1,1,1 (item 3 'Vitamins C & E...' is a sub-bullet of item 2 'Faster healing...'; items 4-6 are sub-bullets of item 3). (5) 'Indications:' in the main block is a 2-item list with no intro (stored in indications); a fuller 'INDICATIONS FOR USE' section appears lower on the page (other_sections). (6) After 'Purchase Options For:' there is a long instructions block, all stored in other_sections in page order: INDICATIONS FOR USE, CONTRAINDICATIONS, DIRECTIONS, OPEN THE TUBE:, TO APPLY:, CHANGING THE DRESSING: (these three are level-3 sub-headings under DIRECTIONS), PRECAUTIONS, STORAGE PRECAUTIONS, OTHER INFORMATION, Surgical Dressings Insurance Guidelines*:. Page order inside entries that have both fields: INDICATIONS FOR USE = paragraph 1, then the list, then paragraph 2 (bold); CONTRAINDICATIONS = paragraph then list; CHANGING THE DRESSING = two paragraphs then the list. On this page the two CAUTION lines under OTHER INFORMATION are LIST ITEMS (on dermahoney-border they are paragraphs), and the insurance code line is a PARAGRAPH (on dermahoney-border it is a list item). (7) 'Frequently Asked Questions' has 6 collapsed accordion items numbered 01-06; only the QUESTIONS are in the snapshot (stored as items) - the ANSWERS were NOT readable without clicking (clicking not allowed), so they are missing. Bold text on the page (not marked in stored strings): lead-ins '40% Medical Grade Honey', 'Enhancements make it more effective', 'Faster healing', 'Vitamins C & E' (in Key Benefits), 'Medical-grade lanolin, PEG-4000 and propylene glycol', 'Osmotic action of Medical Grade Honey', 'Enhanced formulation', 'Low pH inhibits bacterial growth', 'Dressing change frequency'; the whole sentences 'DermaHoney Soft is to be used in conjunction with other secondary dressings.', '(Please use under the guidance of a healthcare professional.)', 'Consult a healthcare professional if you see signs of infection, ...', 'Store at room temperature between 5°C and 25°C/41°-77°F.'; both 'CAUTION:' labels; 'A6250'. Spaces between a bold run and the following text are assumed where the snapshot gives separate runs. SOURCE ODDITIES copied exactly: 'Additional Information:' says 'Reapply when L-Mesitran Honey Soft Gel is no longer visible' (names the L-Mesitran product) while the CHANGING THE DRESSING section says 'Reapply when DermaHoney Soft gel is no longer visible'; footnote markers '¹˒²' after 'honey alone' (superscript 1, a modifier comma character U+02D2, superscript 2) have no footnote text on the page; 'PEG 4000' in the description vs 'PEG-4000' elsewhere; 'heavily exudating'; 'Sealant Skin, protectant, moisturizer, ointment, any size'; 'yellow – brown'. The short 'Indications:' list is identical to the ones on dermahoney-border and dermacol-100-gel. Description calls the product 'prescription (Rx)' while the Patients & Caregivers option links to the DermaRite Amazon store page. Breadcrumb short name 'DermaHoney Soft' has no ™/®. No video in the gallery. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'; L-Mesitran® Honey Soft - 'Medical Grade Honey Wound Gel'."
+      "sourceNotes": "LONG-FORMAT PAGE (same template as dermahoney-border), structure differs a lot from the standard page. (1) H1 is the short name only; descriptive line is a subtitle under the H1 (other_sections). (2) Downloads: Sales Sheet plus an 'Access E-BOOK' link (same e-book URL as dermahoney-border); NO SDS link. (3) 'Key Features:' section before 'Key Benefits:' (other_sections). (4) NESTED LISTS, stored flat in page order. Key Features nesting levels for the 4 stored items: 1,2,2,2 (items 2-4 are sub-bullets of '40% Medical Grade Honey, enhanced with'). key_benefits nesting levels for the 10 stored items: 1,1,2,3,3,3,1,1,1,1 (item 3 'Vitamins C & E...' is a sub-bullet of item 2 'Faster healing...'; items 4-6 are sub-bullets of item 3). (5) 'Indications:' in the main block is a 2-item list with no intro (stored in indications); a fuller 'INDICATIONS FOR USE' section appears lower on the page (other_sections). (6) After 'Purchase Options For:' there is a long instructions block, all stored in other_sections in page order: INDICATIONS FOR USE, CONTRAINDICATIONS, DIRECTIONS, OPEN THE TUBE:, TO APPLY:, CHANGING THE DRESSING: (these three are level-3 sub-headings under DIRECTIONS), PRECAUTIONS, STORAGE PRECAUTIONS, OTHER INFORMATION, Surgical Dressings Insurance Guidelines*:. Page order inside entries that have both fields: INDICATIONS FOR USE = paragraph 1, then the list, then paragraph 2 (bold); CONTRAINDICATIONS = paragraph then list; CHANGING THE DRESSING = two paragraphs then the list. On this page the two CAUTION lines under OTHER INFORMATION are LIST ITEMS (on dermahoney-border they are paragraphs), and the insurance code line is a PARAGRAPH (on dermahoney-border it is a list item). (7) 'Frequently Asked Questions' has 6 collapsed accordion items numbered 01-06; only the QUESTIONS are in the snapshot (stored as items) - the ANSWERS were NOT readable without clicking (clicking not allowed), so they are missing. Bold text on the page (not marked in stored strings): lead-ins '40% Medical Grade Honey', 'Enhancements make it more effective', 'Faster healing', 'Vitamins C & E' (in Key Benefits), 'Medical-grade lanolin, PEG-4000 and propylene glycol', 'Osmotic action of Medical Grade Honey', 'Enhanced formulation', 'Low pH inhibits bacterial growth', 'Dressing change frequency'; the whole sentences 'DermaHoney Soft is to be used in conjunction with other secondary dressings.', '(Please use under the guidance of a healthcare professional.)', 'Consult a healthcare professional if you see signs of infection, ...', 'Store at room temperature between 5°C and 25°C/41°-77°F.'; both 'CAUTION:' labels; 'A6250'. Spaces between a bold run and the following text are assumed where the snapshot gives separate runs. SOURCE ODDITIES copied exactly: 'Additional Information:' says 'Reapply when L-Mesitran Honey Soft Gel is no longer visible' (names the L-Mesitran product) while the CHANGING THE DRESSING section says 'Reapply when DermaHoney Soft gel is no longer visible'; footnote markers '¹˒²' after 'honey alone' (superscript 1, a modifier comma character U+02D2, superscript 2) have no footnote text on the page; 'PEG 4000' in the description vs 'PEG-4000' elsewhere; 'heavily exudating'; 'Sealant Skin, protectant, moisturizer, ointment, any size'; 'yellow – brown'. The short 'Indications:' list is identical to the ones on dermahoney-border and dermacol-100-gel. Description calls the product 'prescription (Rx)' while the Patients & Caregivers option links to the DermaRite Amazon store page. Breadcrumb short name 'DermaHoney Soft' has no ™/®. No video in the gallery. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items have no URLs in the snapshot. Image alts list the main gallery images; thumbnails repeat them as '... / Photo Preview N'. Related subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'; L-Mesitran® Honey Soft - 'Medical Grade Honey Wound Gel'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Soft_11105-scaled.png",
+          "alt": "DermaHoney Soft / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Soft_11107-scaled.png",
+          "alt": "DermaHoney Soft / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Family-scaled.webp",
+          "alt": "DermaHoney Soft / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermahoney-tulle",
@@ -2542,7 +2841,21 @@
           "url": "https://ebook.dermaritemedical.com/dermahoney-ebook/"
         }
       ],
-      "sourceNotes": "Subtitle under H1 is two lines ('Non-adherent Fine Mesh' / 'Impregnated with DermaHoney Soft'), stored as two paragraphs. Page has 'Key Features:' (stored in other_sections) in addition to 'Key Benefits:'. Nested lists stored flat: Key Features - items 3-5 ('Vitamins C & E', 'Medilan™ hypoallergenic medical grade lanolin', 'PEG-4000 and propylene glycol') are level-2 sub-items of '40% Medical Grade Honey, enhanced with'. Key Benefits - 'Vitamins C & E enhance the healing effect of honey' is a level-2 sub-item of 'Faster healing compared to honey alone¹˒²', and 'Anti-inflammatory benefits', 'Supports collagen synthesis and tensile strength', 'Promotes better epithelial cell migration' are level-3 sub-items under that 'Vitamins C & E...' item. Bold lead-ins on the page (joined with the following plain text here): the first phrase of each Key Features/Key Benefits top-level item, 'Dressing change frequency', 'CAUTION:', 'A4649', and the sentence 'Store at room temperature between 5°C and 25°C (41°-77°F).'. Source oddity copied as-is: Key Features says 'impregnated with L-Mesitran Honey Soft' while the subtitle and description say 'DermaHoney Soft'. Superscript reference marks '¹˒²' in Key Benefits have no footnote text on the page. Long-format section below Purchase Options: INDICATIONS FOR USE (the bold paragraph 'DermaHoney Tulle is to be used in conjunction...' comes after the list), CONTRAINDICATIONS, DIRECTIONS with H3 sub-headings 'TO APPLY:' and 'CHANGING THE DRESSING:' (stored as separate other_sections entries, in page order), PRECAUTIONS, STORAGE PRECAUTIONS, OTHER INFORMATION, Surgical Dressings Insurance Guidelines*. FAQ is a collapsed accordion: 4 numbered questions visible, answers not in the snapshot. Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related cards are not links; subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Soft - 'Medical Grade Honey Wound Gel'; L-Mesitran® Honey Soft - 'Medical Grade Honey Wound Gel'. No SDS download on this page."
+      "sourceNotes": "Subtitle under H1 is two lines ('Non-adherent Fine Mesh' / 'Impregnated with DermaHoney Soft'), stored as two paragraphs. Page has 'Key Features:' (stored in other_sections) in addition to 'Key Benefits:'. Nested lists stored flat: Key Features - items 3-5 ('Vitamins C & E', 'Medilan™ hypoallergenic medical grade lanolin', 'PEG-4000 and propylene glycol') are level-2 sub-items of '40% Medical Grade Honey, enhanced with'. Key Benefits - 'Vitamins C & E enhance the healing effect of honey' is a level-2 sub-item of 'Faster healing compared to honey alone¹˒²', and 'Anti-inflammatory benefits', 'Supports collagen synthesis and tensile strength', 'Promotes better epithelial cell migration' are level-3 sub-items under that 'Vitamins C & E...' item. Bold lead-ins on the page (joined with the following plain text here): the first phrase of each Key Features/Key Benefits top-level item, 'Dressing change frequency', 'CAUTION:', 'A4649', and the sentence 'Store at room temperature between 5°C and 25°C (41°-77°F).'. Source oddity copied as-is: Key Features says 'impregnated with L-Mesitran Honey Soft' while the subtitle and description say 'DermaHoney Soft'. Superscript reference marks '¹˒²' in Key Benefits have no footnote text on the page. Long-format section below Purchase Options: INDICATIONS FOR USE (the bold paragraph 'DermaHoney Tulle is to be used in conjunction...' comes after the list), CONTRAINDICATIONS, DIRECTIONS with H3 sub-headings 'TO APPLY:' and 'CHANGING THE DRESSING:' (stored as separate other_sections entries, in page order), PRECAUTIONS, STORAGE PRECAUTIONS, OTHER INFORMATION, Surgical Dressings Insurance Guidelines*. FAQ is a collapsed accordion: 4 numbered questions visible, answers not in the snapshot. Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related cards are not links; subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Soft - 'Medical Grade Honey Wound Gel'; L-Mesitran® Honey Soft - 'Medical Grade Honey Wound Gel'. No SDS download on this page.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-tulle.png",
+          "alt": "DermaHoney Tulle / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Tulle-1.png",
+          "alt": "DermaHoney Tulle / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Family-scaled.webp",
+          "alt": "DermaHoney Tulle / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermaklenz-plus",
@@ -2636,7 +2949,13 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaKlenzPlus_6.27.24.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaKlenz PLUS ...') while breadcrumb and body text use 'DermaKlenz™ PLUS' - copied as shown. Image gallery has 1 photo plus a YouTube video slide (thumbnail alt 'YouTube Icon'); video title and watch URL stored in other_sections. Indications is a single paragraph (stored in indications_intro). In 'Directions for Use' and 'Warnings & Side Effects' each section is one paragraph containing a line break; the break is kept as '\\n' inside the single string. The last line under 'Storage, Handling & Disposal' ('Reorder #00257 | UPC ...') is a separate paragraph with no heading of its own. FAQ is a collapsed accordion: 5 numbered questions visible, answers not in the snapshot. No 'You may also like' section on this page (only 'Recently viewed items', which is browser-session content and was not recorded). Purchase options: only Patients & Caregivers has a link."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaKlenz PLUS ...') while breadcrumb and body text use 'DermaKlenz™ PLUS' - copied as shown. Image gallery has 1 photo plus a YouTube video slide (thumbnail alt 'YouTube Icon'); video title and watch URL stored in other_sections. Indications is a single paragraph (stored in indications_intro). In 'Directions for Use' and 'Warnings & Side Effects' each section is one paragraph containing a line break; the break is kept as '\\n' inside the single string. The last line under 'Storage, Handling & Disposal' ('Reorder #00257 | UPC ...') is a separate paragraph with no heading of its own. FAQ is a collapsed accordion: 5 numbered questions visible, answers not in the snapshot. No 'You may also like' section on this page (only 'Recently viewed items', which is browser-session content and was not recorded). Purchase options: only Patients & Caregivers has a link.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermaklenz-Plus-scaled-1.jpg",
+          "alt": "DermaKlenz PLUS Antimicrobial Wound Cleanser / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "dermalevin",
@@ -2664,7 +2983,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaLevin-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Sparse page: NO 'Available Sizes' table, NO 'Key Benefits', NO 'Indications' and no other headed sections in the snapshot - only H1, 2 photos, one description paragraph, 2 downloads, purchase options and related products. No subtitle under the H1. H1 has no ® ('DermaLevin Waterproof Adhesive Foam Island Dressing') while the breadcrumb shows 'DermaLevin®'; the browser page title omits 'Island' ('DermaLevin Waterproof Adhesive Foam Dressing | DermaRite Medical'). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 11 cards, not links; subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortGauze™ Border - 'Gauze Dressing with Gentle Silicone Adhesive Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'."
+      "sourceNotes": "Sparse page: NO 'Available Sizes' table, NO 'Key Benefits', NO 'Indications' and no other headed sections in the snapshot - only H1, 2 photos, one description paragraph, 2 downloads, purchase options and related products. No subtitle under the H1. H1 has no ® ('DermaLevin Waterproof Adhesive Foam Island Dressing') while the breadcrumb shows 'DermaLevin®'; the browser page title omits 'Island' ('DermaLevin Waterproof Adhesive Foam Dressing | DermaRite Medical'). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 11 cards, not links; subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortGauze™ Border - 'Gauze Dressing with Gentle Silicone Adhesive Border'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; HydraFoam™ - 'Hydrophilic Foam Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaLevin.png",
+          "alt": "DermaLevin Waterproof Adhesive Foam Island Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaLevin-6x6-1.jpg",
+          "alt": "DermaLevin-6x6"
+        }
+      ]
     },
     {
       "id": "dermaprep",
@@ -2720,7 +3049,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaPrep-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaPrep Liquid Barrier Skin Prep Protectant') while the breadcrumb shows 'DermaPrep™'; the description says 'DermaPrep Liquid Barrier Skin Protectant' (without 'Prep') - copied as shown. Image gallery has 2 photos plus a YouTube video slide (thumbnail alt 'YouTube Icon'); video title and watch URL stored in other_sections. Packaging cell reads '50/Box 1000/Case' as a single cell in the snapshot (probably two lines on the page: '50/Box' and '1000/Case'). Indications has a list only, no intro paragraph. Purchase options: only Patients & Caregivers has a link. Related card is not a link; subtitle: StingFree™ - 'Alcohol-Free Liquid Skin Prep & Shield'."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaPrep Liquid Barrier Skin Prep Protectant') while the breadcrumb shows 'DermaPrep™'; the description says 'DermaPrep Liquid Barrier Skin Protectant' (without 'Prep') - copied as shown. Image gallery has 2 photos plus a YouTube video slide (thumbnail alt 'YouTube Icon'); video title and watch URL stored in other_sections. Packaging cell reads '50/Box 1000/Case' as a single cell in the snapshot (probably two lines on the page: '50/Box' and '1000/Case'). Indications has a list only, no intro paragraph. Purchase options: only Patients & Caregivers has a link. Related card is not a link; subtitle: StingFree™ - 'Alcohol-Free Liquid Skin Prep & Shield'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaPrep_DressingExposedB.png",
+          "alt": "DermaPrep Liquid Barrier Skin Prep Protectant / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaPrep-1.png",
+          "alt": "DermaPrep Liquid Barrier Skin Prep Protectant / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermasyn-ag",
@@ -2769,7 +3108,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaSyn-Ag-Sell-Sheet-old.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. Product name is written three ways on the page, copied as shown: H1 'DermaSyn Ag ...' (no ®), breadcrumb 'DermaSyn® Ag', description 'DermaSyn/Ag ...'. Sales Sheet download filename ends in '-old.pdf' (DermaSyn-Ag-Sell-Sheet-old.pdf). Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related ('You may also like') has 9 cards, not links; subtitles: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'."
+      "sourceNotes": "No subtitle under the H1. Product name is written three ways on the page, copied as shown: H1 'DermaSyn Ag ...' (no ®), breadcrumb 'DermaSyn® Ag', description 'DermaSyn/Ag ...'. Sales Sheet download filename ends in '-old.pdf' (DermaSyn-Ag-Sell-Sheet-old.pdf). Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related ('You may also like') has 9 cards, not links; subtitles: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; SilverDerm 7® - 'Antimicrobial Wound Contact Silver Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaSyn_Ag-scaled-1.jpg",
+          "alt": "DermaSyn Ag Antibacterial Silver Wound Gel / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/silver-infused.png",
+          "alt": "DermaSyn Ag Antibacterial Silver Wound Gel / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "dermaview-ii",
@@ -2835,7 +3184,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaView-II-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaView II ...') while the breadcrumb shows 'DermaView II™'. Sizes use straight double quotes (\") on this page. Indications list items are lowercase on the page; only the third Key Benefits item ends with a period - copied as shown. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ Island - 'Transparent Film Dressing with Pad'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner' (related card spells it 'Dermaview' with lowercase v)."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaView II ...') while the breadcrumb shows 'DermaView II™'. Sizes use straight double quotes (\") on this page. Indications list items are lowercase on the page; only the third Key Benefits item ends with a period - copied as shown. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ Island - 'Transparent Film Dressing with Pad'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner' (related card spells it 'Dermaview' with lowercase v).",
+      "images": []
     },
     {
       "id": "dermaview-ii-island",
@@ -2904,7 +3254,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaView-II-Island-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaView II Island ...') while the breadcrumb shows 'DermaView II™ Island'. Breadcrumb subcategory is 'Composite Dressings' (not Transparent Films). Sizes use straight double quotes (\"); the first size is written with a capital X ('2\"X2.75\"') while the others use lowercase x - copied as shown. Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'; DermaDress™ - 'Waterproof Composite Dressing'."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaView II Island ...') while the breadcrumb shows 'DermaView II™ Island'. Breadcrumb subcategory is 'Composite Dressings' (not Transparent Films). Sizes use straight double quotes (\"); the first size is written with a capital X ('2\"X2.75\"') while the others use lowercase x - copied as shown. Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'; DermaDress™ - 'Waterproof Composite Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaViewII_Island_Dressing.jpg",
+          "alt": "DermaView II Island Transparent Film Dressing with Pad / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaViewII_Island_6x6.png",
+          "alt": "DermaView II Island Transparent Film Dressing with Pad / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaView-II-Island-3.5x4-Isolated-1.png",
+          "alt": "DermaView II Island Transparent Film Dressing with Pad / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "dermaview",
@@ -2955,7 +3319,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaView-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaView Transparent ...') while the breadcrumb and description show 'DermaView™'. Sizes use straight double quotes (\"). Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView II™ Island - 'Transparent Film Dressing with Pad'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ ('DermaView Transparent ...') while the breadcrumb and description show 'DermaView™'. Sizes use straight double quotes (\"). Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView II™ Island - 'Transparent Film Dressing with Pad'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'.",
+      "images": []
     },
     {
       "id": "dermaviewtm-roll",
@@ -3003,7 +3368,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Dermaview-4.22.21-updated.pdf"
         }
       ],
-      "sourceNotes": "Sparse page: NO 'Key Benefits', NO 'Indications' and no other headed sections - only H1 + subtitle, 2 photos, sizes table, two description paragraphs, one download, purchase options and related products. Only an SDS download (no Sales Sheet); the SDS URL is the same file as on the DermaView page (Dermaview-4.22.21-updated.pdf). Spelling 'Dermaview' (lowercase v) is used in the H1, breadcrumb and image alts on this page; H1 has no ™ while the breadcrumb shows 'Dermaview™ Roll'. URL slug is 'dermaviewtm-roll'. Sizes use straight double quotes (\"). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 9 cards, not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView II™ Island - 'Transparent Film Dressing with Pad'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+      "sourceNotes": "Sparse page: NO 'Key Benefits', NO 'Indications' and no other headed sections - only H1 + subtitle, 2 photos, sizes table, two description paragraphs, one download, purchase options and related products. Only an SDS download (no Sales Sheet); the SDS URL is the same file as on the DermaView page (Dermaview-4.22.21-updated.pdf). Spelling 'Dermaview' (lowercase v) is used in the H1, breadcrumb and image alts on this page; H1 has no ™ while the breadcrumb shows 'Dermaview™ Roll'. URL slug is 'dermaviewtm-roll'. Sizes use straight double quotes (\"). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 9 cards, not links; subtitles: DermaView II™ - 'Transparent Semipermeable Adhesive Film Dressing'; DermaView II™ Island - 'Transparent Film Dressing with Pad'; DermaView™ - 'Transparent Semipermeable Adhesive Film Dressing'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaView_Roll_Dressing.png",
+          "alt": "Dermaview Roll Semipermeable Transparent Adhesive Film Roll / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/DermaViewRoll_2x11.png",
+          "alt": "Dermaview Roll Semipermeable Transparent Adhesive Film Roll / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "fiberheal",
@@ -3054,7 +3429,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/FiberHeal_2pg_11.19.pdf"
         }
       ],
-      "sourceNotes": "Medical Foods page: same template as wound care. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, alt text is just '... / Photo 2', content not transcribed). No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. Source oddity kept as-is: key benefit 'Contains FOS* ...' has an asterisk but no footnote explaining it appears in the page text. H1 has no ® while the breadcrumb shows 'FiberHeal®'. No subtitle line under the H1. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'."
+      "sourceNotes": "Medical Foods page: same template as wound care. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, alt text is just '... / Photo 2', content not transcribed). No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. Source oddity kept as-is: key benefit 'Contains FOS* ...' has an asterisk but no footnote explaining it appears in the page text. H1 has no ® while the breadcrumb shows 'FiberHeal®'. No subtitle line under the H1. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/FiberHeal_NewBottle_2018-1.png",
+          "alt": "FiberHeal Liquid Fiber Medical Food / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/FiberHeal-Nutrition-Information-12.19.png",
+          "alt": "FiberHeal Liquid Fiber Medical Food / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "flexpress-2-lite",
@@ -3100,7 +3485,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-Lite-2_1.6.20_DR.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'FlexPress 2 Lite™'. Size cell is literally '--' on the page. The second description paragraph is one paragraph with line breaks: bold 'Includes:' then the two Layer lines; the breaks are kept as '\\n' inside the single string. Source wording copied as-is and possibly a typo: 'Layer 2 – Compression Bandage (4”x 5.5yds.) (10cm x 5m) – stretched Provides gentle compression.' Dimensions use a curly quote (”) with a space after the x ('4”x 3.8yds.'). Indications is a single paragraph (stored in indications_intro). SDS filename is 'FlexpressPress-2Lite-2-Layers-Bandage.pdf'. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite™ - 'Unna Boot Dressing with Zinc'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'FlexPress 2 Lite™'. Size cell is literally '--' on the page. The second description paragraph is one paragraph with line breaks: bold 'Includes:' then the two Layer lines; the breaks are kept as '\\n' inside the single string. Source wording copied as-is and possibly a typo: 'Layer 2 – Compression Bandage (4”x 5.5yds.) (10cm x 5m) – stretched Provides gentle compression.' Dimensions use a curly quote (”) with a space after the x ('4”x 3.8yds.'). Indications is a single paragraph (stored in indications_intro). SDS filename is 'FlexpressPress-2Lite-2-Layers-Bandage.pdf'. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite™ - 'Unna Boot Dressing with Zinc'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-2-Lite_bandages.png",
+          "alt": "FlexPress 2 Lite Two Layer Compression Bandage System / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-2-Lite_B-scaled-1.jpg",
+          "alt": "FlexPress 2 Lite Two Layer Compression Bandage System / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-2-Lite.png",
+          "alt": "FlexPress 2 Lite Two Layer Compression Bandage System / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "flexpress2",
@@ -3148,7 +3547,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-2_6.17.20_DR.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. Name is written 'FlexPress2' (no space, no ™) in the H1, 'FlexPress2™' in the breadcrumb and 'FlexPress 2' (with space) in the description - copied as shown. The Size cell of the single table row is EMPTY on the page (stored as empty string). The second description paragraph is one paragraph with line breaks: bold 'Includes:' then the two Layer lines; the breaks are kept as '\\n' inside the single string. Source wording copied as-is and possibly a typo: '... (10cm x 8.2m) – stretched Provides additional compression ...'. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'; UnnaRite™ - 'Unna Boot Dressing with Zinc'."
+      "sourceNotes": "No subtitle under the H1. Name is written 'FlexPress2' (no space, no ™) in the H1, 'FlexPress2™' in the breadcrumb and 'FlexPress 2' (with space) in the description - copied as shown. The Size cell of the single table row is EMPTY on the page (stored as empty string). The second description paragraph is one paragraph with line breaks: bold 'Includes:' then the two Layer lines; the breaks are kept as '\\n' inside the single string. Source wording copied as-is and possibly a typo: '... (10cm x 8.2m) – stretched Provides additional compression ...'. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'; UnnaRite™ - 'Unna Boot Dressing with Zinc'.",
+      "images": []
     },
     {
       "id": "flexpress4",
@@ -3193,7 +3593,13 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-4-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'FlexPress4™'. Only 1 photo. The Size cell of the single table row is EMPTY on the page (stored as empty string). The second description paragraph is ONE paragraph on the page: plain 'Includes:' followed by four entries whose lead-ins are bold ('Layer 1 – Padding Bandage', 'Layer 2 – Conforming Bandage', 'Layer 3 – Compression Bandage', 'Layer 4 – Cohesive Bandage'), each followed by plain text; it is stored as a single string with '\\n' before each Layer entry - the exact line-break positions are inferred from the snapshot structure, the words are exact. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'; UnnaRite™ - 'Unna Boot Dressing with Zinc'. (FlexPress2™ is not among this page's related cards.)"
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'FlexPress4™'. Only 1 photo. The Size cell of the single table row is EMPTY on the page (stored as empty string). The second description paragraph is ONE paragraph on the page: plain 'Includes:' followed by four entries whose lead-ins are bold ('Layer 1 – Padding Bandage', 'Layer 2 – Conforming Bandage', 'Layer 3 – Compression Bandage', 'Layer 4 – Cohesive Bandage'), each followed by plain text; it is stored as a single string with '\\n' before each Layer entry - the exact line-break positions are inferred from the snapshot structure, the words are exact. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'; UnnaRite™ - 'Unna Boot Dressing with Zinc'. (FlexPress2™ is not among this page's related cards.)",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/FlexPress-4.png",
+          "alt": "FlexPress4 Four Layer Compression Bandage System / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "hydrafoam",
@@ -3247,7 +3653,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/HydraFoam-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'HydraFoam™'. Sizes use curly double quotes (”) on this page. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 11 cards, not links; subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'."
+      "sourceNotes": "No subtitle under the H1. H1 has no ™ while the breadcrumb shows 'HydraFoam™'. Sizes use curly double quotes (”) on this page. Indications is a single paragraph (stored in indications_intro). Purchase options: only Patients & Caregivers has a link. Related ('You may also like') has 11 cards, not links; subtitles: ComfortFoam® - 'Self-Adherent Soft Silicone Foam Dressing'; ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam® Border - 'Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam® Border Lite - 'Thin Self-Adherent Soft Silicone Foam Dressing with Border'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; Bordered Foam™ - 'Waterproof Bordered Foam Dressing'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaFoam™ - 'Waterproof Foam Wound Dressing'; DermaFoam™ Tracheostomy - 'Waterproof Foam Wound Dressing with Key-Hole Opening'; DermaLevin® - 'Waterproof Adhesive Foam Island Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/HydraFoam.png",
+          "alt": "HydraFoam Hydrophilic Foam Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/HydraFoam_4x4.25.png",
+          "alt": "HydraFoam Hydrophilic Foam Dressing / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "hydralock-sa",
@@ -3323,7 +3739,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/HydraLock_SA-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "The product title is split on the page: the H1 is 'HydraLock SA Super Absorbent Dressing with Non-Adherent' and the subtitle line under it continues 'Contact Layer & Waterproof Backing' (stored in other_sections); image alts use the truncated H1 text. H1 has no ™ while the breadcrumb shows 'HydraLock™ SA'. Sizes have NO unit marks on the page ('3x3', '4x4', '6x10', '7.87x7.87') - copied as shown. Download labels differ from other pages: 'Download MSDS Sheet' and 'Download Sell Sheet'; the MSDS filename is 'HydraLocks-SA.pdf' and both files are under /2025/09/. Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® - 'Calcium Alginate Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'."
+      "sourceNotes": "The product title is split on the page: the H1 is 'HydraLock SA Super Absorbent Dressing with Non-Adherent' and the subtitle line under it continues 'Contact Layer & Waterproof Backing' (stored in other_sections); image alts use the truncated H1 text. H1 has no ™ while the breadcrumb shows 'HydraLock™ SA'. Sizes have NO unit marks on the page ('3x3', '4x4', '6x10', '7.87x7.87') - copied as shown. Download labels differ from other pages: 'Download MSDS Sheet' and 'Download Sell Sheet'; the MSDS filename is 'HydraLocks-SA.pdf' and both files are under /2025/09/. Indications list items are lowercase on the page. Purchase options: only Patients & Caregivers has a link. Related cards are not links; subtitles: AquaRite Extra CMC™ - 'CMC Wound Dressing'; DermaGinate® - 'Calcium Alginate Dressing'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'.",
+      "images": []
     },
     {
       "id": "l-mesitran-honey-soft",
@@ -3402,7 +3819,21 @@
           "url": "https://ebook.dermaritemedical.com/dermahoney-ebook/"
         }
       ],
-      "sourceNotes": "H1 is the short name with ® ('L-Mesitran® Honey Soft'); subtitle under it stored in other_sections. Page has 'Key Features:' (stored in other_sections) in addition to 'Key Benefits:'. Nested list stored flat: in Key Features the single top-level item is '40% Medical Grade Honey, enhanced with' and the next three items ('Vitamins C & E', 'Medilan™ hypoallergenic medical grade lanolin', 'PEG-4000 and propylene glycol') are its level-2 sub-items. Bold lead-ins on the page (joined with the following plain text here): '40% Medical Grade Honey', and in Key Benefits 'Faster Healing', 'Anti-inflammatory benefits', 'Easy to apply', 'Hypoallergenic medical grade lanolin', 'Diabetic Use', 'Enhanced formulation reduces pain', 'Low pH'. Superscript reference marks '¹˒²' have no footnote text on the page. Indications is a list of two full-sentence items with no intro paragraph (both stored in indications). 'Additional Information:' is a single bold sentence with no final period. No SDS download on this page (Sales Sheet + E-BOOK only). No long-format section and no FAQ on this page (unlike DermaHoney Tulle). Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related cards are not links; subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Soft - 'Medical Grade Honey Wound Gel'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'."
+      "sourceNotes": "H1 is the short name with ® ('L-Mesitran® Honey Soft'); subtitle under it stored in other_sections. Page has 'Key Features:' (stored in other_sections) in addition to 'Key Benefits:'. Nested list stored flat: in Key Features the single top-level item is '40% Medical Grade Honey, enhanced with' and the next three items ('Vitamins C & E', 'Medilan™ hypoallergenic medical grade lanolin', 'PEG-4000 and propylene glycol') are its level-2 sub-items. Bold lead-ins on the page (joined with the following plain text here): '40% Medical Grade Honey', and in Key Benefits 'Faster Healing', 'Anti-inflammatory benefits', 'Easy to apply', 'Hypoallergenic medical grade lanolin', 'Diabetic Use', 'Enhanced formulation reduces pain', 'Low pH'. Superscript reference marks '¹˒²' have no footnote text on the page. Indications is a list of two full-sentence items with no intro paragraph (both stored in indications). 'Additional Information:' is a single bold sentence with no final period. No SDS download on this page (Sales Sheet + E-BOOK only). No long-format section and no FAQ on this page (unlike DermaHoney Tulle). Purchase options: only Patients & Caregivers has a link (Amazon DermaRite store page, not a product page). Related cards are not links; subtitles: DermaHoney Border - 'Medical Grade Honey Gel Sheet With Border'; DermaHoney Soft - 'Medical Grade Honey Wound Gel'; DermaHoney Tulle - 'Non-adherent Fine Mesh Impregnated with DermaHoney Soft'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/L-Mesitran-Honey-Soft-.5oz-scaled.png",
+          "alt": "L-Mesitran® Honey Soft / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/L-Mesitran-Honey-Soft-1.75oz-scaled.png",
+          "alt": "L-Mesitran® Honey Soft / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/05/DermaHoney-Family-scaled.webp",
+          "alt": "L-Mesitran® Honey Soft / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "oil-emulsion-wound-dressing",
@@ -3461,7 +3892,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Oil-Emulsion-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No 'Key Benefits' section on this page. No subtitle line under the H1. Sizes are shown without inch marks (e.g. '3x3'), copied as on the page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+      "sourceNotes": "No 'Key Benefits' section on this page. No subtitle line under the H1. Sizes are shown without inch marks (e.g. '3x3'), copied as on the page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/oil_emulsion-scaled.png",
+          "alt": "Oil Emulsion Nonadherent Wound Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Oil_Emulsion_3x8-scaled-1.jpg",
+          "alt": "Oil Emulsion Nonadherent Wound Dressing / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "petrolatum-gauze",
@@ -3514,7 +3955,13 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Petrolatum-Gauze-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No 'Key Benefits' and no 'Indications' section on this page - content area has only the description paragraph and two downloads. No subtitle line under the H1. Sizes use curly inch marks (”) as on the page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+      "sourceNotes": "No 'Key Benefits' and no 'Indications' section on this page - content area has only the description paragraph and two downloads. No subtitle line under the H1. Sizes use curly inch marks (”) as on the page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Petrolatum_3x18-scaled-1.jpg",
+          "alt": "Petrolatum Gauze Dressing / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "prevadrm-vitamin-repair",
@@ -3574,7 +4021,13 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2026/10/PrevaDRM-Vitamin-Repair-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "PrevaDRM Skin Care page: same template as wound care, no drug facts / ingredients / directions sections on the page. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/prevadrm-skin-care/. Last breadcrumb item is in capitals ('PREVADRM™ Vitamin Repair') while the H1 is 'PrevaDRM™ Vitamin Repair'. There is NO description paragraph on this page (description empty) - the content area starts with the Sales Sheet download; the only prose is the subtitle under the H1, stored in other_sections. Only ONE download (Sales Sheet); no SDS Sheet link. Page order of headed sections: Key Features: (other_sections), Key Benefits:, Indications: (list only, no intro paragraph). There is NO 'You may also like' section on this page (related empty). The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot."
+      "sourceNotes": "PrevaDRM Skin Care page: same template as wound care, no drug facts / ingredients / directions sections on the page. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/prevadrm-skin-care/. Last breadcrumb item is in capitals ('PREVADRM™ Vitamin Repair') while the H1 is 'PrevaDRM™ Vitamin Repair'. There is NO description paragraph on this page (description empty) - the content area starts with the Sales Sheet download; the only prose is the subtitle under the H1, stored in other_sections. Only ONE download (Sales Sheet); no SDS Sheet link. Page order of headed sections: Key Features: (other_sections), Key Benefits:, Indications: (list only, no intro paragraph). There is NO 'You may also like' section on this page (related empty). The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/10/PrevaDRM-Vitamin-Repair-Ointment-Tube.png",
+          "alt": "PrevaDRM™ Vitamin Repair / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "proheal-critical-care",
@@ -3635,7 +4088,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/ProHeal_CC_2pg_11.19_web.pdf"
         }
       ],
-      "sourceNotes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). The flavor is not stated in the page text; it appears only in the SDS file name ('Cherry-Splash') and on the bottle image. No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. H1 has no ® while the breadcrumb shows 'ProHeal® Critical Care'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'."
+      "sourceNotes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). The flavor is not stated in the page text; it appears only in the SDS file name ('Cherry-Splash') and on the bottle image. No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. H1 has no ® while the breadcrumb shows 'ProHeal® Critical Care'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/ProHealCC_NewBottle_2018.png",
+          "alt": "ProHeal Critical Care Liquid Protein / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/ProHeal_CC-Nutrition-Information-12.19.png",
+          "alt": "ProHeal Critical Care Liquid Protein / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "proheal-protein-supplement",
@@ -3695,7 +4158,8 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/ProHeal_2pg_11.19_web.pdf"
         }
       ],
-      "sourceNotes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). The flavor is not stated in the page text; it appears only in the SDS file name ('Cherry-Splash') and on the bottle image. No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. H1 has no ® while the breadcrumb shows 'ProHeal® Protein Supplement'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'."
+      "sourceNotes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). The flavor is not stated in the page text; it appears only in the SDS file name ('Cherry-Splash') and on the bottle image. No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. H1 has no ® while the breadcrumb shows 'ProHeal® Protein Supplement'. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; UTIHeal® - 'Liquid Cranberry - Helps Promote Urinary Tract Health'.",
+      "images": []
     },
     {
       "id": "safewash",
@@ -3758,7 +4222,13 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Safewash-Saline-Comp.-SS.pdf"
         }
       ],
-      "sourceNotes": "Page order of headed sections: Key Features: (in other_sections), Key Benefits:, Indications:, Additional Information: (in other_sections). Indications is a single paragraph with no list, stored in indications_intro. Source oddity kept as-is: description ends 'Contains no CFC`s.' with a backtick instead of an apostrophe. H1 has no ™ ('SafeWash Sterile Saline Wound Wash') while the breadcrumb and body text show 'SafeWash™'. Breadcrumb subcategory label is 'Cleansers' but its URL slug is /wound-care/wound-cleansers/. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related item (1 card) has no URL in the snapshot; its subtitle is: Adhesive Tape Remover Pads - 'Removes Medical Adhesive Tape & Residue Easily'."
+      "sourceNotes": "Page order of headed sections: Key Features: (in other_sections), Key Benefits:, Indications:, Additional Information: (in other_sections). Indications is a single paragraph with no list, stored in indications_intro. Source oddity kept as-is: description ends 'Contains no CFC`s.' with a backtick instead of an apostrophe. H1 has no ™ ('SafeWash Sterile Saline Wound Wash') while the breadcrumb and body text show 'SafeWash™'. Breadcrumb subcategory label is 'Cleansers' but its URL slug is /wound-care/wound-cleansers/. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related item (1 card) has no URL in the snapshot; its subtitle is: Adhesive Tape Remover Pads - 'Removes Medical Adhesive Tape & Residue Easily'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/SafeWash-Saline.png",
+          "alt": "SafeWash Sterile Saline Wound Wash / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "silverderm-7",
@@ -3821,7 +4291,21 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/SilverDerm-7-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Description is three paragraphs. H1 has no ® ('SilverDerm 7 ...') while the breadcrumb and first paragraph show 'SilverDerm 7®'. Source grammar kept as-is: 'The silver ions kill ... and provides an antimicrobial barrier'. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (8 cards) have no URLs in the snapshot; their subtitles are: ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; ComfiTel™ - 'Silicone Contact Layer Dressing'."
+      "sourceNotes": "Description is three paragraphs. H1 has no ® ('SilverDerm 7 ...') while the breadcrumb and first paragraph show 'SilverDerm 7®'. Source grammar kept as-is: 'The silver ions kill ... and provides an antimicrobial barrier'. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (8 cards) have no URLs in the snapshot; their subtitles are: ComfortFoam/Ag™ - 'Foam Wound Dressing with Soft Silicone Adhesive and Silver'; ComfortFoam/Ag™ Border - 'Bordered Foam Wound Dressing with Soft Silicone Adhesive and Silver'; DermaBlue+™ Foam - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaBlue+™ Foam Transfer - 'Antimicrobial Foam Wound Dressing With Methylene Blue, Gentian Violet, and Silver'; DermaCol/Ag™ - 'Collagen Matrix Dressing with Silver'; DermaGinate® Ag - 'Alginate Dressing with Antibacterial Silver'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'; ComfiTel™ - 'Silicone Contact Layer Dressing'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/SilverDerm_dressing.png",
+          "alt": "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/SilverDerm_7.png",
+          "alt": "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/silver-infused.png",
+          "alt": "SilverDerm 7 Antimicrobial Wound Contact Silver Dressing / Photo Preview 3"
+        }
+      ]
     },
     {
       "id": "sterile-bordered-gauze",
@@ -3903,7 +4387,25 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Sterile-Bordered-Gauze-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "Indications is a single paragraph with no list, stored in indications_intro. Sizes use curly inch marks (”) as on the page. H1 has no ™ while the breadcrumb shows 'Sterile Bordered Gauze™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (5 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'."
+      "sourceNotes": "Indications is a single paragraph with no list, stored in indications_intro. Sizes use curly inch marks (”) as on the page. H1 has no ™ while the breadcrumb shows 'Sterile Bordered Gauze™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (5 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Xeroform - 'Gauze Dressing Impregnated with Xeroform and Petrolatum'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Sterile-Bordered-Gauze.jpg",
+          "alt": "Sterile Bordered Gauze Adhesive Dressing / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/SterileBordered_3.6x41-scaled-1.jpg",
+          "alt": "Sterile Bordered Gauze Adhesive Dressing / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/SterileBordered_2x3.75A.jpg",
+          "alt": "Sterile Bordered Gauze Adhesive Dressing / Photo Preview 3"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/SterileBordered_6x6-scaled-1.jpg",
+          "alt": "Sterile Bordered Gauze Adhesive Dressing / Photo Preview 4"
+        }
+      ]
     },
     {
       "id": "stingfree",
@@ -3977,7 +4479,29 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/StingFree-Sell-Sheet_5.20.21_DR.pdf"
         }
       ],
-      "sourceNotes": "Gallery has 6 slides: 5 photos plus a YouTube video as slide 6 (thumbnail alt 'YouTube Icon'); the video title and watch URL are in other_sections. In the description the words 'New formulation' are bold (strong) on the page; the space between 'New formulation' and the dash is assumed from the snapshot's element boundary. Indications has a list only, no intro paragraph. Sizes table mixes formats (spray, pads, wands); the Pads packaging cell reads '50/Box 500/Case' in one cell (may be two lines on the page). H1 has no ™ while the breadcrumb shows 'StingFree™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related item (1 card) has no URL in the snapshot; its subtitle is: DermaPrep™ - 'Liquid Barrier Skin Prep/Protectant'."
+      "sourceNotes": "Gallery has 6 slides: 5 photos plus a YouTube video as slide 6 (thumbnail alt 'YouTube Icon'); the video title and watch URL are in other_sections. In the description the words 'New formulation' are bold (strong) on the page; the space between 'New formulation' and the dash is assumed from the snapshot's element boundary. Indications has a list only, no intro paragraph. Sizes table mixes formats (spray, pads, wands); the Pads packaging cell reads '50/Box 500/Case' in one cell (may be two lines on the page). H1 has no ™ while the breadcrumb shows 'StingFree™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related item (1 card) has no URL in the snapshot; its subtitle is: DermaPrep™ - 'Liquid Barrier Skin Prep/Protectant'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/rStingFree-family_B.jpg",
+          "alt": "StingFree Alcohol-Free Liquid Skin Prep / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Sting-free-3-and-1ml-Wand_transparent_B.png",
+          "alt": "StingFree Alcohol-Free Liquid Skin Prep / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/StingFree-2oz-1.17.png",
+          "alt": "StingFree Alcohol-Free Liquid Skin Prep / Photo Preview 3"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/StingFree_pouch-and-dressing.jpeg",
+          "alt": "StingFree Alcohol-Free Liquid Skin Prep / Photo Preview 4"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Stingfree-Pads1.png",
+          "alt": "StingFree Alcohol-Free Liquid Skin Prep / Photo Preview 5"
+        }
+      ]
     },
     {
       "id": "unnarite-c",
@@ -4033,7 +4557,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRite-and-UnnaRite-C-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "The 'Indications:' section has two paragraphs and no list: the first is in indications_intro; the second is a contraindication statement with no heading of its own, stored in other_sections under a bracketed pseudo-heading. Description text says 'UnnaRite Unna Boot with Zinc and Calamine' (without the 'C') as on the page. H1 has no ™ while the breadcrumb shows 'UnnaRite C™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite™ - 'Unna Boot Dressing with Zinc'."
+      "sourceNotes": "The 'Indications:' section has two paragraphs and no list: the first is in indications_intro; the second is a contraindication statement with no heading of its own, stored in other_sections under a bracketed pseudo-heading. Description text says 'UnnaRite Unna Boot with Zinc and Calamine' (without the 'C') as on the page. H1 has no ™ while the breadcrumb shows 'UnnaRite C™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite™ - 'Unna Boot Dressing with Zinc'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRite_Calamine-scaled-1.jpg",
+          "alt": "UnnaRite C Unna Boot with Zinc and Calamine / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRiteCalamine_Together.jpg",
+          "alt": "UnnaRite C Unna Boot with Zinc and Calamine / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "unnarite",
@@ -4089,7 +4623,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRite-and-UnnaRite-C-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "The 'Indications:' section is ONE paragraph with a line break and no list: line 1 is in indications_intro; line 2 is a contraindication statement with no heading of its own, stored in other_sections under a bracketed pseudo-heading (same split as unnarite-c, where the two lines are separate paragraphs). The contraindication line mentions 'calamine – UnnaRite C' on this zinc-only product page, copied as shown. The Sales Sheet PDF is the same file as on the UnnaRite C page. H1 has no ™ while the breadcrumb shows 'UnnaRite™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'."
+      "sourceNotes": "The 'Indications:' section is ONE paragraph with a line break and no list: line 1 is in indications_intro; line 2 is a contraindication statement with no heading of its own, stored in other_sections under a bracketed pseudo-heading (same split as unnarite-c, where the two lines are separate paragraphs). The contraindication line mentions 'calamine – UnnaRite C' on this zinc-only product page, copied as shown. The Sales Sheet PDF is the same file as on the UnnaRite C page. H1 has no ™ while the breadcrumb shows 'UnnaRite™'. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FlexPress 2 Lite™ - 'Two Layer Compression Bandage System'; FlexPress4™ - 'Four Layer Compression Bandage System'; UnnaRite C™ - 'Unna Boot with Zinc and Calamine'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRite-scaled-1.jpg",
+          "alt": "UnnaRite Unna Boot Dressing with Zinc / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/UnnaRite_Together-scaled-1.jpg",
+          "alt": "UnnaRite Unna Boot Dressing with Zinc / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "utiheal",
@@ -4145,7 +4689,17 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/09/UtiHeal_2pg_11.19_web.pdf"
         }
       ],
-      "sourceNotes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. Source oddity kept as-is: the description writes the name as two words, 'UTI Heal', while the H1 and breadcrumb write 'UTIHeal' / 'UTIHeal®'; the description uses curly single quotes around ‘unfriendly’. H1 has no ®. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'."
+      "sourceNotes": "Medical Foods page: same template as wound care. Subtitle line under the H1 stored in other_sections. No nutrition facts, ingredients, flavors or serving directions appear as TEXT in the content area - gallery Photo 2 appears to be an image of the nutrition facts panel (image only, content not transcribed). No 'Indications' section. Breadcrumb has only 4 items (no subcategory level), so subcategory and subcategory_url are empty; category URL is https://dermaritemedical.com/medical-foods/. Source oddity kept as-is: the description writes the name as two words, 'UTI Heal', while the H1 and breadcrumb write 'UTIHeal' / 'UTIHeal®'; the description uses curly single quotes around ‘unfriendly’. H1 has no ®. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: FiberHeal® - 'Liquid Fiber'; ProHeal® Critical Care - 'Liquid Protein Advanced Wound Recovery Formula'; ProHeal® Protein Supplement - 'Liquid Protein Wound Recovery Formula'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/UTIHeal_NewBottle_2018.png",
+          "alt": "UTIHeal Liquid Cranberry Urinary Tract Health / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/09/UTI_Heal-Nutrition-Information-12.19.png",
+          "alt": "UTIHeal Liquid Cranberry Urinary Tract Health / Photo Preview 2"
+        }
+      ]
     },
     {
       "id": "wound-gel",
@@ -4212,7 +4766,13 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2026/08/Wound-Gel-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "This page has a subtitle line under the H1 ('Carbomer, Paraben & CHG free'), stored in other_sections. Only ONE download on this page (Sales Sheet); there is no SDS Sheet link. Page order of headed sections: Key Features: (other_sections), Key Benefits:, Indications: (list only, no intro paragraph), Additional Information: (other_sections). In Additional Information the label 'Wear Time:' is bold (strong) on the page; the space after the colon is assumed from the snapshot's element boundary. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'."
+      "sourceNotes": "This page has a subtitle line under the H1 ('Carbomer, Paraben & CHG free'), stored in other_sections. Only ONE download on this page (Sales Sheet); there is no SDS Sheet link. Page order of headed sections: Key Features: (other_sections), Key Benefits:, Indications: (list only, no intro paragraph), Additional Information: (other_sections). In Additional Information the label 'Wear Time:' is bold (strong) on the page; the space after the colon is assumed from the snapshot's element boundary. The Patients & Caregivers link goes to the DermaRite Amazon store page, not a product (/dp/) page. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (3 cards) have no URLs in the snapshot; their subtitles are: AquaDerm™ - 'Hydrogel Sheet Dressing'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; DermaSyn® Ag - 'Antibacterial Silver Wound Gel'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2026/08/WoundGel-scaled.png",
+          "alt": "Wound Gel / Photo Preview 1"
+        }
+      ]
     },
     {
       "id": "xeroform",
@@ -4280,7 +4840,25 @@
           "url": "https://dermaritemedical.com/wp-content/uploads/2025/10/Xeroform-Sell-Sheet.pdf"
         }
       ],
-      "sourceNotes": "No 'Key Benefits' section on this page. Gallery has 5 slides: 4 photos plus a YouTube video as slide 5 (thumbnail alt 'YouTube Icon'); the video title and watch URL are in other_sections (the video title spells it 'XeroForm'). Sizes use curly inch marks (”) as on the page. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'."
+      "sourceNotes": "No 'Key Benefits' section on this page. Gallery has 5 slides: 4 photos plus a YouTube video as slide 5 (thumbnail alt 'YouTube Icon'); the video title and watch URL are in other_sections (the video title spells it 'XeroForm'). Sizes use curly inch marks (”) as on the page. No subtitle line under the H1. Healthcare Providers and Industry Supply Partners purchase options have no link URL in the snapshot. Related items (9 cards) have no URLs in the snapshot; their subtitles are: Bordered Gauze - 'Gauze Dressing with Adhesive Border'; DermaGauze™ - 'Hydrogel Impregnated Gauze Dressing'; Oil Emulsion Wound Dressing - 'Nonadherent Wound Dressing Impregnated With An Oil Emulsion Blend'; Petrolatum Gauze - 'Gauze Dressing Impregnated with Petrolatum'; Sterile Bordered Gauze™ - 'Sterile Gauze Dressing with Adhesive Border'; ComfiTape™ Silicone Adhesive Tape - 'Silicone Adhesive Tape'; RiteFix™ - 'Non-Woven Dressing Retention Tape with Easy Release Curve Liner'; StayStrips™ - 'Wound Closure Strips'; Dermaview™ Roll - 'Semipermeable Transparent Adhesive Film Roll With Grid And Easy Release Liner'.",
+      "images": [
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/XeroForm-scaled-1.jpg",
+          "alt": "Xeroform Gauze Dressing with Petrolatum / Photo Preview 1"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/XeroForm-4x4-scaled-1.jpg",
+          "alt": "Xeroform Gauze Dressing with Petrolatum / Photo Preview 2"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/Xeroform_5x9-scaled-1.jpg",
+          "alt": "Xeroform Gauze Dressing with Petrolatum / Photo Preview 3"
+        },
+        {
+          "src": "https://dermaritemedical.com/wp-content/uploads/2025/10/XeroForm-1x8-copy.png",
+          "alt": "Xeroform Gauze Dressing with Petrolatum / Photo Preview 4"
+        }
+      ]
     }
   ]
 }

@@ -30,6 +30,21 @@ All of these are in `src/theme.ts`.
 - Category bars in the section colour.
 - White header and white cards on the light grey page background.
 
+## Product photos and logo (12 December 2026)
+
+- 117 product photo addresses for 49 of the 60 site products are in `content/site-catalog.draft.json`
+  (`images` on each product, and `imagesNote`). They were collected by a page reader, partly from stored
+  copies of the pages, so they are not checked against the live pages. Three of them were opened in a
+  browser on 12 December 2026 and loaded. 11 products have none yet: bordered-foam, bordered-gauze,
+  comfortfoam-border-lite, comfortfoam-border, dermafilm, dermagauze, dermaview-ii, dermaview,
+  flexpress2, hydralock-sa, proheal-protein-supplement.
+- The app shows them from their site addresses: a thumbnail in the product list and a gallery at the
+  top of the product page, in white cards with the site's one large rounded corner. Before release the
+  files should be bundled from originals that DermaRite supplies, with confirmed rights.
+- Logo on the site, header: `/wp-content/uploads/2025/12/DermaRite-Medical-Logo-e1770985684452.png`
+  (1441x223, opened and loaded). Footer: `DermaRite-Medical-Logo_sionbrands-300x68.png`
+  ("a division of SION BRANDS"). The app keeps a text header until DermaRite supplies the logo files.
+
 ## Fonts - not verified
 
 The style sheets could not be read, so the font names are not known. Headings look like a
